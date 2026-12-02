@@ -64,11 +64,11 @@ For a lot of owners, the real decision isn't tax optimization, it's how much per
 
 
 
-**Can I deduct a loss if I rent out my second home**?Only if the property qualifies as a rental under the IRS use test, meaning your personal use stayed at or below 14 days or 10 percent of rental days, whichever is greater. If personal use exceeds that limit, your rental deductions are capped at your rental income and no loss is allowed, even if your actual expenses were higher.
 
-**Does renting my second home change it from a second home to an investment property for tax purposes**?It can, but the label your mortgage lender uses doesn't control it. The IRS looks strictly at personal-use days versus rental days each year, so the same property could be a personal residence one year and a rental property the next, depending on how it was actually used.
 
-**Do family members who stay for free count as personal-use days**?Yes, in most cases. Days used by you, your family, or anyone paying less than fair rental value count as personal use, with a narrow exception for family members who pay fair rent and use the home as their primary residence. Keeping a written log of who stayed and when protects your rental classification if the IRS ever questions it.
+
+
+
 
 If you're weighing a second-home purchase, thinking about renting one out for the first time, or trying to sort out how a property you already own should be classified, our team can walk through your use-day count with you and help you plan ahead. [Reach out through our contact page](/contact) and our team will go through your situation with you.
 
