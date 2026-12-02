@@ -15,6 +15,7 @@ secondary_keywords: ["service animal tax deduction", "guard dog business expense
 canonical_url: https://pryorcpa.com/resources/unless-its-working-for-you-your-dog-isnt-a-tax-deduction
 schema_markup: "FAQPage"
 answer_block: "Pet expenses are generally not tax deductible because the IRS treats them as personal costs. Narrow exceptions exist for trained guard dogs protecting business property, legitimate dog breeding operations run for profit, and service animals trained to assist with a diagnosed disability, which can qualify as an itemized medical expense under IRS Publication 502."
+faq_block: [{"question":"Can I deduct my dog's food and vet bills if I work from home?","answer":"Generally no. Owning a dog while running a home-based business doesn't make pet care a business expense. The dog would need a specific, documented business function, like guarding inventory or equipment, before its costs could be considered under IRS Publication 535. A tax professional can review your situation."},{"question":"Can a guard dog at a construction site be a business expense?","answer":"It may be, if the dog is trained for security work, is actually stationed at the property, and the business has a real need for that protection, such as equipment or materials left on site overnight. Keeping a simple log of the dog's hours and location is a helpful habit."},{"question":"What's the difference between a service dog and a therapy dog for tax purposes?","answer":"A service animal trained for a specific task tied to a diagnosed disability may qualify as a medical expense under IRS Publication 502. A therapy dog or emotional support animal generally does not, unless specific medical documentation shows prescribed training tied to a diagnosed condition."},{"question":"Can breeding dogs be treated as a business?","answer":"It can be, when the activity is run as an actual business with a genuine profit motive and reported on Schedule C. If it functions more like a hobby, losses generally aren't deductible. Consistent record keeping and a real effort to operate profitably are important factors."},{"question":"Can a bar or restaurant deduct the cost of a dog that greets customers?","answer":"Usually not. A dog that adds to the atmosphere is more of a marketing choice than a security or medical need, so it generally doesn't meet the ordinary-and-necessary standard. If you own a bar, pub, or restaurant, our team can talk through expense questions with you."},{"question":"What records should I keep for a dog-related deduction?","answer":"It depends on the situation. For a guard dog, a log of hours and location plus training records can help. For a breeding activity, keep income and expense records. For a service animal, keep medical and training documentation with your itemized medical records."}]
 ---
 
 *By Stephen P. Pryor, CPA, Port Chester accountant providing accounting, tax and advisory services to businesses and individuals throughout New York, New Jersey, Connecticut and across the country.*
@@ -64,3 +65,24 @@ Dog-related deductions that hold up share one thing: a paper trail. For a guard 
 **Can I deduct expenses for breeding dogs as a business**?Yes, if you're running it as an actual business with a genuine profit motive, reported on Schedule C, and not simply claiming losses on what functions as a hobby. Consistent record keeping and a track record of trying to turn a profit matter more here than any single expense.
 
 If you have a dog-related expense and want to understand how the rules apply to your situation, our team is here to help. [Contact Stephen P. Pryor, CPA](/contact) to talk it through.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Can I deduct my dog's food and vet bills if I work from home?**
+A: Generally no. Owning a dog while running a home-based business doesn't make pet care a business expense. The dog would need a specific, documented business function, like guarding inventory or equipment, before its costs could be considered under IRS Publication 535. A tax professional can review your situation.
+
+**Q: Can a guard dog at a construction site be a business expense?**
+A: It may be, if the dog is trained for security work, is actually stationed at the property, and the business has a real need for that protection, such as equipment or materials left on site overnight. Keeping a simple log of the dog's hours and location is a helpful habit.
+
+**Q: What's the difference between a service dog and a therapy dog for tax purposes?**
+A: A service animal trained for a specific task tied to a diagnosed disability may qualify as a medical expense under IRS Publication 502. A therapy dog or emotional support animal generally does not, unless specific medical documentation shows prescribed training tied to a diagnosed condition.
+
+**Q: Can breeding dogs be treated as a business?**
+A: It can be, when the activity is run as an actual business with a genuine profit motive and reported on Schedule C. If it functions more like a hobby, losses generally aren't deductible. Consistent record keeping and a real effort to operate profitably are important factors.
+
+**Q: Can a bar or restaurant deduct the cost of a dog that greets customers?**
+A: Usually not. A dog that adds to the atmosphere is more of a marketing choice than a security or medical need, so it generally doesn't meet the ordinary-and-necessary standard. If you own a bar, pub, or restaurant, our team can talk through expense questions with you.
+
+**Q: What records should I keep for a dog-related deduction?**
+A: It depends on the situation. For a guard dog, a log of hours and location plus training records can help. For a breeding activity, keep income and expense records. For a service animal, keep medical and training documentation with your itemized medical records.
