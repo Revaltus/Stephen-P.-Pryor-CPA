@@ -15,6 +15,7 @@ secondary_keywords: ["volunteer expenses tax deductible", "charitable mileage de
 canonical_url: https://pryorcpa.com/resources/your-time-is-priceless-but-the-irs-wont-deduct-it-what-you-c
 schema_markup: "FAQPage"
 answer_block: "The IRS doesn't allow a deduction for the value of your time or services when you volunteer, but unreimbursed out-of-pocket costs directly tied to that volunteer work, like mileage, supplies, and required uniforms, may be deductible for itemizers under IRS Publication 526. Keep receipts for every expense and request written acknowledgment from the organization when your contributions reach the IRS threshold."
+faq_block: [{"question":"Can I deduct the value of my time when I volunteer?","answer":"No. The IRS does not allow a deduction for the value of services or time donated to a charity, regardless of your normal hourly rate or professional expertise. Only unreimbursed, out-of-pocket costs directly connected to the volunteer work may be deductible, and only if the organization is a qualified charity and you itemize."},{"question":"Can I deduct mileage for driving to volunteer activities?","answer":"Yes. You can deduct actual gas and oil costs directly tied to the volunteer driving, or use the standard charitable mileage rate set out in IRS Publication 526. Parking fees and tolls can be added on top of either method. Keep a written log with the date, organization, and miles driven."},{"question":"Do I need a receipt for every volunteer expense?","answer":"For any single expense, yes. Keep a receipt or canceled check showing the amount and date. If your contributions to one organization reach the threshold in IRS Publication 526, you also need written acknowledgment from that organization confirming the amount and that you received nothing in return."},{"question":"Can my business deduct donated materials or discounted services?","answer":"A business can generally deduct the cost basis of materials donated to a qualified charity, but not the retail value or the value of labor performed for free. Details on qualifying organizations and documentation are available through the IRS Charities and Nonprofits resource hub, and your CPA can help you apply them."},{"question":"What volunteer expenses can a nonprofit board member deduct?","answer":"Typical qualifying costs include mileage or actual driving costs to meetings, parking, unreimbursed conference or training fees tied to the board role, and materials bought for the organization's use. The value of your professional advice during meetings does not qualify, even if you would normally bill a client for it."},{"question":"Do volunteer deductions go on my personal or business return?","answer":"Volunteer expenses belong on your personal return as itemized charitable contributions, not on your business return, even if the nonprofit work overlaps with your professional expertise. Keeping that line clean matters if you are ever asked to substantiate the deduction, so save your receipts, mileage logs, and acknowledgments together."}]
 ---
 
 *By Stephen P. Pryor, CPA, Port Chester accountant providing accounting, tax and advisory services to businesses and individuals throughout New York, New Jersey, Connecticut and across the country.*
@@ -79,3 +80,24 @@ For business owners balancing quarterly estimates and payroll deadlines, a simpl
 **Can my business deduct donated materials or discounted services**?A business can generally deduct the cost basis of materials donated to a qualified charity, but not the retail value or the value of labor performed for free. Details on qualifying organizations and documentation are available through the [IRS Charities and Nonprofits resource hub](https://www.irs.gov/charities-non-profits).
 
 If you volunteer regularly, sit on a nonprofit board, or your construction, real estate, or hospitality business donates materials or space to local causes, it's worth walking through your specific situation with a tax professional who can help you understand what may qualify and what documentation to keep. [Contact our team](/contact) to talk through your volunteer and charitable deductions before you file.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Can I deduct the value of my time when I volunteer?**
+A: No. The IRS does not allow a deduction for the value of services or time donated to a charity, regardless of your normal hourly rate or professional expertise. Only unreimbursed, out-of-pocket costs directly connected to the volunteer work may be deductible, and only if the organization is a qualified charity and you itemize.
+
+**Q: Can I deduct mileage for driving to volunteer activities?**
+A: Yes. You can deduct actual gas and oil costs directly tied to the volunteer driving, or use the standard charitable mileage rate set out in IRS Publication 526. Parking fees and tolls can be added on top of either method. Keep a written log with the date, organization, and miles driven.
+
+**Q: Do I need a receipt for every volunteer expense?**
+A: For any single expense, yes. Keep a receipt or canceled check showing the amount and date. If your contributions to one organization reach the threshold in IRS Publication 526, you also need written acknowledgment from that organization confirming the amount and that you received nothing in return.
+
+**Q: Can my business deduct donated materials or discounted services?**
+A: A business can generally deduct the cost basis of materials donated to a qualified charity, but not the retail value or the value of labor performed for free. Details on qualifying organizations and documentation are available through the IRS Charities and Nonprofits resource hub, and your CPA can help you apply them.
+
+**Q: What volunteer expenses can a nonprofit board member deduct?**
+A: Typical qualifying costs include mileage or actual driving costs to meetings, parking, unreimbursed conference or training fees tied to the board role, and materials bought for the organization's use. The value of your professional advice during meetings does not qualify, even if you would normally bill a client for it.
+
+**Q: Do volunteer deductions go on my personal or business return?**
+A: Volunteer expenses belong on your personal return as itemized charitable contributions, not on your business return, even if the nonprofit work overlaps with your professional expertise. Keeping that line clean matters if you are ever asked to substantiate the deduction, so save your receipts, mileage logs, and acknowledgments together.
