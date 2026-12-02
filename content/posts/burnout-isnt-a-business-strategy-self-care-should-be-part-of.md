@@ -64,20 +64,6 @@ That kind of support doesn't replace rest. It removes some of the reasons owners
 
 The habit worth building isn't a spa day. It's a standing block of time, every week, where you're not the one doing the accounting labor, so you can actually think about the business instead of just surviving inside it. Owners who build this habit can find it easier to review pricing regularly and plan for taxes ahead of time instead of reacting to them.
 
-## Common Questions
-
-**Is self-care really a financial issue, or is this just wellness advice dressed up for business owners?**
-It's financial. Decision fatigue from chronic overwork leads to specific, measurable costs: missed billings, late tax payments, pricing errors, and compliance mistakes. Framing rest as a business input rather than a personal luxury is what makes it something owners actually act on.
-
-**How much does delegating bookkeeping and payroll actually help with burnout?**
-Significantly, because those two tasks are the ones most likely to get pushed to nights and weekends. Handing them to a CPA firm on a fixed monthly fee removes a recurring source of after-hours work and gives owners real-time visibility instead of a pile of tasks to dread.
-
-**What's a realistic first step for an owner who feels completely maxed out?**
-Start with whichever financial task currently eats the most personal time, whether that's payroll, reconciliations, or tax prep, and get it off your plate first. Small, specific delegation tends to work better than a vague goal to "work less."
-
-**Does this apply to a one-person or very small business, not just companies with staff?**
-Yes. Solo contractors and small bar or restaurant owners are often the most at risk, because there's no one else to catch the mistake when fatigue causes one. Fixed-fee, year-round support scales down to a one-person operation just as well as it scales up.
-
 If you're running your construction, real estate, or hospitality business on fumes and want a financial setup that doesn't require you to be exhausted to keep it running, [get in touch with our Port Chester team](/contact) and let's talk about what a fixed-fee, year-round arrangement could take off your plate.
 
 <!-- block: faq-accordion -->
