@@ -1,5 +1,5 @@
 ---
-title: "Labor Market Tax Strategy for Port Chester Small Businesses: Plan Hiring and Payroll Before Wages Move"
+title: "Labor Market Tax Strategy for Small Businesses: Plan Hiring and Payroll Before Wages Move"
 slug: the-labor-market-is-rebalancing-5-tax-and-cash-flow-moves-sm
 date: 2026-12-02
 content_type: blog
