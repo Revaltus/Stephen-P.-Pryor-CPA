@@ -74,16 +74,6 @@ This doesn't require a broker meeting to start. A rough pass looks like this:
 
 Steps 1 through 3 are only as useful as the bookkeeping and financial data behind them. That's one reason this topic fits naturally into our year-round advisory support. With access to your financial data through our secure online platform, our team can help you organize these details in a single working session.
 
-## Common Questions
-
-**How much insurance coverage do I actually need**?There's no flat dollar figure that applies to everyone. The right amount is whatever closes the gap between your net worth and your current liability limits, plus enough income replacement and disability coverage to protect your household if you couldn't work. For most people with a home and $500,000 or more in combined assets, that means an umbrella policy of at least $1 million on top of standard auto and homeowner's limits.
-
-**What's the difference between insuring my business for what I own versus what I could lose**?Insuring for what you own means covering the replacement cost of equipment, inventory, or property. Insuring for what you could lose means covering the financial consequence of a lawsuit, an injury claim, or months of lost income, which is almost always a bigger number. Most underinsurance problems show up in the second category, not the first.
-
-**Is business insurance tax deductible**?Generally, yes. Premiums for insurance that's ordinary and necessary for running your business, including liability, property, and workers' compensation coverage, are deductible business expenses under IRS guidance in [Publication 535](https://www.irs.gov/publications/p535). Coverage decisions should still be based on risk exposure first, since deductibility only affects the after-tax cost, not whether the coverage is the right size.
-
-**How often should I revisit my coverage limits**?At minimum, any time your net worth changes materially, you add a property, your payroll grows, or you open a new location. For most construction, real estate, and hospitality businesses, an annual review alongside tax planning catches the changes that matter most, since revenue growth and asset purchases are often the same events that widen a liability gap.
-
 If you'd like help organizing your net worth, income, and business risks before you talk with an insurance professional, [reach out to our team](/contact) and we'll work through it together.
 
 <!-- block: faq-accordion -->
