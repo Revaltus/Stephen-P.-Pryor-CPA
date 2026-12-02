@@ -16,6 +16,7 @@ secondary_keywords: ["year-end bonus tax withholding", "company car personal use
 canonical_url: https://pryorcpa.com/resources/year-end-payroll-traps-how-to-handle-bonuses-company-cars-an
 schema_markup: "FAQPage"
 answer_block: "A year-end payroll checklist for construction companies covers three areas: how bonuses are withheld (flat rate or aggregate method), personal use of company trucks reported as taxable wages, and verified employee data for W-2s due in late January. Reviewing these before the year closes is easier than issuing corrected forms afterward."
+faq_block: [{"question":"How are year-end bonuses taxed?","answer":"Bonuses are taxable wages. Employers generally use either the flat rate method, where the bonus is identified separately, or the aggregate method, where it is combined with regular pay. Social Security, Medicare, and state withholding also apply. Withholding is not the final tax, which is settled on the employee's personal return."},{"question":"Do I have to report personal use of a company truck on a W-2?","answer":"Generally yes. When an employee uses an employer-provided vehicle for personal driving, the value of that use is typically taxable wages and is reported in Boxes 1, 3, and 5. A mileage log or written vehicle policy helps support the reported value. Our team can talk through your situation."},{"question":"When are W-2s due?","answer":"W-2s must be given to employees and filed with the Social Security Administration by the end of January. Penalties can apply per form for late or incorrect filings. Confirming names, Social Security numbers, and addresses before year-end helps avoid the need for corrected forms."},{"question":"Can a bonus affect certified payroll on a public works job?","answer":"It can. If a bonus goes to workers on a prevailing wage project, it may need to be reflected in the certified payroll reporting for that job. Our certified payroll and prevailing wage compliance support helps contractors keep payroll and public contract reporting consistent."},{"question":"What should be on a W-2 preparation checklist?","answer":"Start with employee names, Social Security numbers, and addresses. Then compare payroll totals to quarterly filings, review fringe benefits such as vehicle use, check Box 12 codes, confirm state wage allocation, and collect a W-9 for every 1099 payee. One person owning the final review keeps it organized."},{"question":"How does payroll work for crews in New York, New Jersey, and Connecticut?","answer":"Employees who work in more than one state may need wages allocated to each state, and state unemployment and withholding registrations should match. Construction companies near Port Chester often have crews across the tri-state area, so our team helps keep multi-state payroll tax filings organized."}]
 ---
 Year-end is a busy stretch for contractors. Crews are racing the weather, payroll gets handled between job walks, and the admin work can slide. A short review before the year closes can make January a lot calmer.
 
@@ -115,3 +116,24 @@ W-2s must be given to employees and filed with the Social Security Administratio
 ## Get your payroll reviewed before December
 
 If you want a second set of eyes on your bonuses, company vehicles, and employee records before the year closes, our team can walk through your payroll register with you and talk through what to update before the year closes. [Contact our Port Chester office](/contact) to set up a year-end payroll review.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: How are year-end bonuses taxed?**
+A: Bonuses are taxable wages. Employers generally use either the flat rate method, where the bonus is identified separately, or the aggregate method, where it is combined with regular pay. Social Security, Medicare, and state withholding also apply. Withholding is not the final tax, which is settled on the employee's personal return.
+
+**Q: Do I have to report personal use of a company truck on a W-2?**
+A: Generally yes. When an employee uses an employer-provided vehicle for personal driving, the value of that use is typically taxable wages and is reported in Boxes 1, 3, and 5. A mileage log or written vehicle policy helps support the reported value. Our team can talk through your situation.
+
+**Q: When are W-2s due?**
+A: W-2s must be given to employees and filed with the Social Security Administration by the end of January. Penalties can apply per form for late or incorrect filings. Confirming names, Social Security numbers, and addresses before year-end helps avoid the need for corrected forms.
+
+**Q: Can a bonus affect certified payroll on a public works job?**
+A: It can. If a bonus goes to workers on a prevailing wage project, it may need to be reflected in the certified payroll reporting for that job. Our certified payroll and prevailing wage compliance support helps contractors keep payroll and public contract reporting consistent.
+
+**Q: What should be on a W-2 preparation checklist?**
+A: Start with employee names, Social Security numbers, and addresses. Then compare payroll totals to quarterly filings, review fringe benefits such as vehicle use, check Box 12 codes, confirm state wage allocation, and collect a W-9 for every 1099 payee. One person owning the final review keeps it organized.
+
+**Q: How does payroll work for crews in New York, New Jersey, and Connecticut?**
+A: Employees who work in more than one state may need wages allocated to each state, and state unemployment and withholding registrations should match. Construction companies near Port Chester often have crews across the tri-state area, so our team helps keep multi-state payroll tax filings organized.
