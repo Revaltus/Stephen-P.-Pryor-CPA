@@ -74,16 +74,6 @@ Here are a few hypothetical examples, not recommendations for any specific situa
 
 Neither option is universally better. It depends on how many miles you drive, how long you keep vehicles, what type of vehicle you need, and how your business handles cash flow month to month. Our team is happy to talk it through with you before you sign anything.
 
-## Common Questions
-
-**Is it better to lease or buy a car for tax purposes**?It depends on the vehicle and how it's used. Leasing lets you deduct the business-use portion of your monthly payment every year. Buying can allow a larger first-year deduction through Section 179 and bonus depreciation, particularly for trucks and SUVs over 6,000 pounds gross vehicle weight, as outlined in [IRS Publication 946](https://www.irs.gov/publications/p946). Passenger cars face annual depreciation caps regardless of which option you choose.
-
-**Can I deduct a car lease as a business expense**?Yes, if the vehicle is used for business. You deduct the business-use percentage of your lease payment, along with related costs like fuel, insurance, and maintenance tied to that same percentage. Keeping a mileage log is essential to support the deduction if the IRS asks.
-
-**Does Section 179 apply to leased vehicles**?No. Section 179 is a depreciation deduction, which only applies to vehicles you own. If you lease, you deduct the payments themselves as an operating expense instead, spread across the lease term rather than taken upfront.
-
-**How many miles a year makes buying the better choice**?There's no single number, but once you're consistently driving more than the 10,000 to 15,000 miles a year typical lease caps allow, the penalties for excess mileage start eating into the savings leasing offered in the first place. High-mileage drivers, including many real estate agents and contractors, tend to come out ahead buying.
-
 If you're weighing a vehicle purchase or lease for your construction, real estate, or hospitality business, [schedule a vehicle tax planning conversation](/contact) and our team will walk through your situation with you.
 
 <!-- block: faq-accordion -->
