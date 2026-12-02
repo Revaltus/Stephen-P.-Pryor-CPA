@@ -4,77 +4,75 @@ slug: strategically-balancing-your-investment-portfolio-why-set-it
 date: 2026-08-31
 content_type: blog
 author: "Stephen P. Pryor, CPA"
-excerpt: "A balanced investment portfolio doesn't stay balanced on its own. Here's why drift, risk tolerance changes, and rebalancing taxes need a CPA's attention, not a once-a-decade check-in."
+excerpt: "A balanced investment portfolio can shift over time. Here's how drift, changing goals, and the tax side of rebalancing fit into a year-round planning conversation with your CPA."
 image: reviewing-investment-portfolio-documents.jpg
 image_alt: "Person reviewing investment portfolio statements and charts at a desk"
 tags: ["investment portfolio", "tax planning", "advisory services"]
 meta_title: "Balanced Investment Portfolio: A CPA's Rebalancing Guide"
-meta_description: "Learn why a balanced investment portfolio needs active management, not set-it-and-forget-it investing, and how tax-efficient rebalancing protects your returns."
+meta_description: "Learn why a balanced investment portfolio benefits from regular check-ins, and how coordinating rebalancing with your CPA keeps the tax side in view."
 target_keyword: "balanced investment portfolio"
 secondary_keywords: ["asset allocation strategy", "portfolio diversification", "risk tolerance investing", "portfolio rebalancing"]
 canonical_url: https://pryorcpa.com/resources/strategically-balancing-your-investment-portfolio-why-set-it
 schema_markup: "BlogPosting"
-answer_block: "A balanced investment portfolio requires periodic rebalancing because market gains and losses shift your asset mix away from your original target over time. Rebalancing resets that mix, but doing it without a tax plan can trigger unnecessary capital gains, which is why coordinating with a CPA on timing and account location matters as much as the trade itself."
+answer_block: "A balanced investment portfolio can drift from its original target as markets move, so many people revisit their mix from time to time. Because selling investments can have tax consequences, it helps to coordinate timing and account location with your CPA and your investment advisor."
 ---
 
-*By Stephen P. Pryor, CPA — Port Chester accountant providing accounting, tax and advisory services to businesses and individuals throughout New York, New Jersey, Connecticut and across the country.*
+*By Stephen P. Pryor, CPA. Port Chester accountant providing accounting, tax and advisory services to businesses and individuals throughout New York, New Jersey, Connecticut and across the country.*
 
-A slow cooker rewards you for walking away. A stock portfolio doesn't. Leave a 401(k) or brokerage account untouched for five years and the mix of stocks, bonds, and cash you started with stops being the mix you actually have. One sector runs hot, another stalls, and by the time you glance at a statement, a portfolio built for moderate risk has quietly turned aggressive. That drift is the real cost of set-it-and-forget-it investing. It doesn't show up as a bill you can see. It shows up as risk you never agreed to.
+A slow cooker rewards you for walking away. A portfolio works a little differently. Over time, the mix of stocks, bonds, and cash you started with can shift as markets move. One sector runs hot, another stalls, and a portfolio built for moderate risk can gradually become more aggressive. That drift doesn't show up as a bill. It shows up as a risk level that may no longer match what you intended.
 
-For business owners in Port Chester and across Westchester County, this matters more than it might seem. Most people in their 40s and 50s aren't checking their asset allocation strategy every quarter. They're running a restaurant, managing a construction crew, or closing on a rental property. Investments sit in the background until a life event, a market swing, or a tax return forces a second look. By then, the portfolio has usually drifted further than anyone realized.
+For business owners in Port Chester and across Westchester County, investments often sit in the background while you focus on running a restaurant, managing a construction crew, or closing on a rental property. That's completely understandable. A life event, a market swing, or a tax return is often what prompts a fresh look at your asset allocation strategy, and our team is glad to help you take it.
 
 ## Why your portfolio drifts even when you never touch it
 
-Say you built a 70% stocks, 30% bonds portfolio in 2019 because that felt like the right risk level at the time. Stocks have a strong run over the next five years while bonds trade sideways. Without a single trade, that 70/30 split can quietly become 82/18. Nobody decided to take on more risk. The market decided for you.
+Imagine an investor who sets up a mix of stocks and bonds that feels right at the time. If stocks have a strong run while bonds move sideways, the mix can shift toward stocks without a single trade. Nobody decided to take on more risk. The market did it gradually.
 
-This is the part most people miss about portfolio rebalancing: it's not about picking better investments. It's about periodically resetting the mix back to what you actually intended, so a good run in one asset class doesn't accidentally concentrate your risk. Left alone, winners keep growing as a share of the portfolio and losers keep shrinking, until the account no longer reflects the risk tolerance you started with.
+That's the idea behind portfolio rebalancing. It isn't about picking better investments. It's about periodically resetting the mix to match what you intended, so a good run in one asset class doesn't concentrate your risk.
 
 ## Your risk tolerance changes even if your portfolio doesn't
 
-Risk tolerance investing isn't a one-time questionnaire you fill out when you open an account. It shifts with your life. A 38-year-old building a bar and grill with three years of runway left on a loan can absorb more volatility than a 58-year-old who just sold that same business and is living off the proceeds. A new rental property purchase changes your liquidity needs. A child heading to college in two years changes your time horizon.
+Risk tolerance investing is more than a one-time questionnaire. It can shift with your life. For example, a business owner still building a bar and grill may feel differently about volatility than someone who has just sold a business and is relying on the proceeds. A new rental property can change your liquidity needs. A child heading to college can change your time horizon.
 
-The Federal Reserve's research on household finance and investment behavior points to something worth sitting with: household decisions around saving and investing often lag real changes in financial circumstances by years, not months (see the [Federal Reserve's Notes on Household Finance and Investment Behavior](https://www.federalreserve.gov/econres/notes/feds-notes/default.htm)). People keep investing the way they did five years ago because that's the plan they set up, not because it still fits. A portfolio that made sense when you were building your business doesn't automatically make sense once the business is stable, sold, or handed to a partner.
+It's natural to revisit a plan as your life changes. A portfolio that fit while you were building your business may look different once the business is stable, sold, or handed to a partner.
 
-## Rebalancing triggers a tax bill if you don't plan for it
+## Rebalancing can have tax consequences
 
-Here's where a lot of DIY rebalancing goes wrong. Selling appreciated stock to bring an allocation back in line feels like housekeeping, but in a taxable brokerage account, it's a taxable event. Sell a position you've held for over a year and you owe long-term capital gains tax. Sell something held less than a year, and it's taxed as ordinary income, often a much bigger hit.
+In a taxable brokerage account, selling an investment to bring your mix back in line can be a taxable event, and how long you held it can affect how it's taxed. Retirement accounts are treated differently. Every situation is unique, so these are helpful topics to talk through with your CPA before making changes:
 
-There are ways around this that most people never use because nobody tells them:
+- Which accounts to rebalance in first
+- Whether new contributions could go toward the underweighted asset class
+- How gains and losses across the portfolio fit together in the same calendar year
+- Whether the timing of larger trades fits your income for the year
 
-- Rebalance inside a 401(k) or IRA first, where trades don't trigger a current tax bill.
-- Direct new contributions toward the underweighted asset class instead of selling the overweighted one.
-- Pair gains with tax-loss harvesting elsewhere in the portfolio in the same calendar year.
-- Time larger rebalancing trades around a lower-income year, if one is coming.
-
-This is exactly the kind of decision that belongs in a year-round tax planning conversation, not a scramble every April. 
+This kind of decision fits naturally into a year-round tax planning conversation. 
 
 ## Diversification and asset allocation solve different problems
 
-People use portfolio diversification and asset allocation interchangeably, but they answer different questions. Asset allocation is the big-picture split, stocks versus bonds versus cash versus real estate. Diversification is what happens inside each of those buckets, so a downturn in one company, sector, or property doesn't take the whole portfolio down with it.
+Portfolio diversification and asset allocation are often used interchangeably, but they answer different questions. Asset allocation is the big-picture split: stocks, bonds, cash, and real estate. Diversification is how your holdings are spread within each of those buckets.
 
-This gets more complicated for clients who already have real estate exposure through their business or personal holdings. If you own a rental property in Rye or Mamaroneck alongside a brokerage account, that property is part of your overall allocation, whether you think of it that way or not. A portfolio that looks diversified on a Schwab statement can still be overweighted in real estate once you count the rental income, the equity, and the mortgage risk sitting outside the brokerage entirely.
+This gets more nuanced for people who already have real estate through their business or personal holdings. If you own a rental property alongside a brokerage account, that property can be part of your overall allocation, whether or not you think of it that way. A portfolio that looks diversified on an investment statement may still carry significant real estate exposure once you count rental income, equity, and mortgage obligations.
 
 | Concept | What it controls | Example |
 |---|---|---|
-| Asset allocation | Overall mix of asset classes | 60% stocks, 30% bonds, 10% real estate |
-| Diversification | Spread within an asset class | 15 stocks across 6 sectors instead of 3 tech stocks |
+| Asset allocation | Overall mix of asset classes | Stocks, bonds, cash, and real estate |
+| Diversification | Spread within an asset class | Holding companies across a range of sectors |
 
 ## Where your CPA fits into the rebalancing conversation
 
-A CPA doesn't pick your stocks. What a CPA does well is the tax side of the decision: when a rebalancing trade makes sense given your bracket this year, how a sale interacts with your business income, and what a rental property sale or 1031 exchange does to the rest of your allocation.
+A CPA doesn't pick your investments. What a CPA brings is the tax perspective: how a rebalancing trade may fit with your tax picture this year, how a sale interacts with your business income, and how a rental property sale or 1031 exchange fits with the rest of your plan.
 
-The AICPA's personal financial planning resources describe this coordination well: a CPA who understands your full tax picture is often better positioned to catch the cost of a badly timed trade than an advisor who only sees the investment account (see the [AICPA Personal Financial Planning resources](https://www.aicpa-cima.com/topic/personal-financial-planning)). That's the gap our [advisory services](/services/advisory) are built to close, especially for construction, real estate, and hospitality business owners whose personal and business finances are more intertwined than a standard financial plan usually accounts for.
+That coordination works best alongside your investment advisor, with each focused on what they do best. It's what our [advisory services](/services/advisory) are built to support, especially for construction, real estate, and hospitality business owners whose personal and business finances are closely connected.
 
 Clients working with our firm get access to a secure online platform showing financial data, so a conversation about rebalancing doesn't start with three weeks of pulling statements together. It starts with the numbers already in front of both of you.
 
 ## Common Questions
 
-**How often should I rebalance my portfolio**?Most financial professionals suggest reviewing allocation at least once a year, or any time one asset class drifts more than 5 to 10 percentage points from its target. The right frequency depends on how volatile your holdings are and how much new money you're adding regularly.
+**How often should I review my portfolio?** Many people review their allocation on a regular schedule, such as annually, or after major life or market changes. The right rhythm depends on your goals, your holdings, and how often you add new money, so it's a good question for your CPA and investment advisor.
 
-**Does rebalancing always trigger capital gains tax**?Only in taxable accounts. Rebalancing inside a 401(k), IRA, or Roth account doesn't create a current tax bill. In a taxable brokerage account, selling appreciated positions to rebalance does trigger gains, which is why timing and tax-loss harvesting matter.
+**Does rebalancing have tax consequences?** It can, depending on the type of account. Rebalancing inside retirement accounts is generally treated differently than selling in a taxable brokerage account. Your CPA can walk through how this applies to your situation.
 
-**What's the real difference between diversification and asset allocation**?Asset allocation is your split across major categories like stocks, bonds, cash, and real estate. Diversification is how spread out your holdings are within each of those categories. You can have a diversified stock portfolio that's still badly allocated if it's 90% of your net worth.
+**What's the difference between diversification and asset allocation?** Asset allocation is your split across major categories like stocks, bonds, cash, and real estate. Diversification is how your holdings are spread within each category. Both help shape how a portfolio responds to market changes.
 
-**Can a CPA help me rebalance, or do I need a financial advisor**?Both roles matter, and they're not interchangeable. A financial advisor typically handles the trades and investment selection. A CPA handles the tax consequences of those trades and how they fit into your broader tax planning, business income, and year-end strategy.
+**Can a CPA help with rebalancing, or do I need an investment advisor?** Both roles matter and work well together. An investment advisor typically handles investment selection and trades. A CPA looks at the tax side of those decisions and how they fit with your tax planning, business income, and year-end strategy.
 
-If your portfolio hasn't had a real review in a while, or if a business sale, property purchase, or retirement is coming up, that's the moment allocation and tax planning need to be looked at together, not separately. [Contact Stephen P. Pryor, CPA](/contact) to talk through what a coordinated review would look like for your specific situation.
+If a business sale, property purchase, or retirement is on the horizon, it's a great time to look at allocation and tax planning together. [Book a tax planning conversation](/contact) and our team will talk through what a coordinated review could look like for your situation.
