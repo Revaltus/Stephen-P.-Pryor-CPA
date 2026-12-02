@@ -66,7 +66,7 @@ That coordination works best alongside your investment advisor, with each focuse
 
 Clients working with our firm get access to a secure online platform showing financial data, so a conversation about rebalancing doesn't start with three weeks of pulling statements together. It starts with the numbers already in front of both of you.
 
-## Common Questions
+## FAQs
 
 **How often should I review my portfolio?** Many people review their allocation on a regular schedule, such as annually, or after major life or market changes. The right rhythm depends on your goals, your holdings, and how often you add new money, so it's a good question for your CPA and investment advisor.
 
