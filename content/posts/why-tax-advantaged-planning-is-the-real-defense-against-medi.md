@@ -64,18 +64,6 @@ Here's what proactive medical expense planning actually looks like, in order:
 
 Business owners in construction, restaurants, and bars and pubs often have income that moves with the seasons or the project schedule, which can make it harder to decide how much to set aside. Payroll structure can also affect what is eligible for pre-tax treatment. If you run payroll for a crew or a restaurant staff, the plan decisions you make for your team can shape your own options too. Our team works with owners in these industries on payroll and tax planning, so the pieces line up.
 
-## FAQs
-
-**How much should I keep in cash versus an HSA for medical emergencies?** There's no single right answer, since it depends on your health plan, income, and comfort level. Many people keep some cash for copays and non-qualified costs, and build the rest of their medical safety net through HSA contributions if they're eligible. A CPA can help you find a balance that fits your situation.
-
-**Can I deduct medical expenses if I don't itemize?** Generally, no. The medical expense deduction described in [IRS Publication 502](https://www.irs.gov/publications/p502) applies when you itemize deductions. Whether itemizing makes sense depends on how your total deductions compare to the standard deduction. Tracking expenses throughout the year keeps that option open.
-
-**What happens to unused HSA funds at the end of the year?** Generally, they stay in your account. Unlike an FSA, HSA balances roll over from year to year, which is why contributing consistently, even in years without major medical costs, can build a helpful reserve over time.
-
-**Is COBRA or a marketplace premium a deductible medical expense?** Health insurance premiums can qualify as medical expenses under IRS rules, including COBRA premiums in many cases, subject to the itemizing and income-based limits. Self-employed individuals may have a separate deduction available for health insurance premiums. A CPA can confirm what applies to you.
-
-**Can an emergency fund alone protect me from medical debt?** An emergency fund is a valuable foundation. Combining it with tools like an HSA, an FSA for predictable costs, and good record keeping for the medical expense deduction can add further protection and may reduce the tax cost of care.
-
 This article is general information, not tax or legal advice. If you'd like to talk through how your accounts, deductions, and payroll setup fit together, our team is happy to help. [Reach out through our contact page](/contact) and we'll walk through your situation.
 
 <!-- block: faq-accordion -->
