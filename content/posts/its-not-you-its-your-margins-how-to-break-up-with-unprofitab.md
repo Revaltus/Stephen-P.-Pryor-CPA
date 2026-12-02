@@ -16,6 +16,7 @@ secondary_keywords: ["renegotiate vendor contracts", "customer profitability ana
 canonical_url: https://pryorcpa.com/resources/its-not-you-its-your-margins-how-to-break-up-with-unprofitab
 schema_markup: "FAQPage"
 answer_block: "To fire an unprofitable customer, first calculate their true margin after office time, rework, and the cost of slow payment. If they fall below your minimum, try a price increase or tighter terms, then finish current work, stop bidding, and send a short written notice. Pair this with a vendor review to renegotiate pricing and payment terms."
+faq_block: [{"question":"How do I end a customer relationship without hurting my reputation?","answer":"Finish all work you have under contract, then stop bidding on new projects. Send a short, polite written note that you will not be taking future work and offer a referral if possible. A courteous, professional exit helps protect your standing in the community. Have an attorney review any contract or lien questions."},{"question":"How do I know if a construction customer is worth keeping?","answer":"Look at margin by customer, not just by job. Include office time, rework, and how long the customer takes to pay. Setting your own written guideline for minimum margin and payment behavior makes the decision easier. Your CPA can help you build a review that fits your business."},{"question":"What happens with an unpaid invoice from a customer I stopped working with?","answer":"The tax treatment of an unpaid invoice can depend on your accounting method and your specific facts. Keep collection emails, demand letters, and lien paperwork together, and talk with your CPA about how it applies to your situation."},{"question":"What can I ask my vendors for when renegotiating a contract?","answer":"Consider asking about volume pricing, early-payment discounts, price locks, delivery commitments, and payment terms that fit how quickly your customers pay you. Reviewing a year of spending by vendor helps you decide which conversations to have first."},{"question":"When should a contractor consider ending a vendor contract?","answer":"It may be time when problems repeat and the vendor is not able to fix them, such as rising prices, late deliveries, quality issues that create rework, or minimums you no longer meet. Check notice windows and exit fees first, and line up a replacement before giving notice."}]
 ---
 Picture a contractor with a customer who pays slowly, questions invoices, and sends late-night messages about changes that were only agreed to verbally. Keeping that job feels sensible, because revenue matters and the slow season is real. But revenue and profit are different things, and sometimes a customer costs more to serve than it first appears.
 
@@ -125,3 +126,21 @@ If you use accrual accounting and the debt is truly uncollectible, you may be ab
 ## Ready to see which customers and vendors are costing you margin?
 
 If you would like a clearer view of which customers and vendors support your margins, our team is glad to help. We can set up job-cost coding, review your numbers by customer, and talk through your options with you. [Book a margin review with our team](/contact) to get started. You run your business. We'll run your numbers.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: How do I end a customer relationship without hurting my reputation?**
+A: Finish all work you have under contract, then stop bidding on new projects. Send a short, polite written note that you will not be taking future work and offer a referral if possible. A courteous, professional exit helps protect your standing in the community. Have an attorney review any contract or lien questions.
+
+**Q: How do I know if a construction customer is worth keeping?**
+A: Look at margin by customer, not just by job. Include office time, rework, and how long the customer takes to pay. Setting your own written guideline for minimum margin and payment behavior makes the decision easier. Your CPA can help you build a review that fits your business.
+
+**Q: What happens with an unpaid invoice from a customer I stopped working with?**
+A: The tax treatment of an unpaid invoice can depend on your accounting method and your specific facts. Keep collection emails, demand letters, and lien paperwork together, and talk with your CPA about how it applies to your situation.
+
+**Q: What can I ask my vendors for when renegotiating a contract?**
+A: Consider asking about volume pricing, early-payment discounts, price locks, delivery commitments, and payment terms that fit how quickly your customers pay you. Reviewing a year of spending by vendor helps you decide which conversations to have first.
+
+**Q: When should a contractor consider ending a vendor contract?**
+A: It may be time when problems repeat and the vendor is not able to fix them, such as rising prices, late deliveries, quality issues that create rework, or minimums you no longer meet. Check notice windows and exit fees first, and line up a replacement before giving notice.
