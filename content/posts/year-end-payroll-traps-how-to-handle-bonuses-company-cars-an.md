@@ -99,20 +99,6 @@ The IRS also keeps a plain overview of [employment taxes for small businesses](h
 
 Part of why year-end feels like a scramble is that payroll, bookkeeping, and tax sit in three places. A bonus approved on the job site never reaches the person who files the quarterly return. Our [payroll compliance service](/what-we-do/outsourced-accounting/payroll) bundles bookkeeping, tax, and payroll filing into one fixed monthly fee, so the person who sees your bonus also sees the books and the filing calendar. If you work on public contracts, certified payroll and prevailing wage reports come from the same data. You can see how this fits contractors on our [construction page](/specialties/construction).
 
-## Common Questions
-
-**Is a year-end bonus taxed at 22%?**
-
-Only the federal income tax withholding may be 22%, and only if you use the flat rate method and the bonus is identified separately. Social Security and Medicare (7.65%) and state withholding apply too. The 22% is withholding, not the final tax. The employee's actual tax is settled on their return.
-
-**Do I have to put personal use of a company truck on a W-2?**
-
-Yes, if an employee uses an employer-provided vehicle for personal driving, including commuting beyond what the rules exclude, the value is taxable wages. It is reported in Boxes 1, 3, and 5. Keep a mileage log or written policy so the number you report is supportable if questioned.
-
-**When are W-2s due, and what happens if I am late?**
-
-W-2s must be given to employees and filed with the Social Security Administration by January 31. Penalties apply per form and increase the longer you wait. Errors like wrong names or SSNs can also trigger corrected forms, which is why verifying employee data in November is worth the time.
-
 ## Get your payroll reviewed before December
 
 If you want a second set of eyes on your bonuses, company vehicles, and employee records before the year closes, our team can walk through your payroll register with you and talk through what to update before the year closes. [Contact our Port Chester office](/contact) to set up a year-end payroll review.
