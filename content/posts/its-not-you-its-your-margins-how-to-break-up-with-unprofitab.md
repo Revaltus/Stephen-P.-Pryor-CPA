@@ -109,20 +109,6 @@ Before you cancel, check the notice window and any exit fee, and weigh it agains
 
 Finally, line up the replacement before you give notice. That way your crews are never left waiting on materials.
 
-## Common Questions
-
-**How do I fire unprofitable customers without hurting my reputation?**
-
-Finish all work you have under contract, then stop bidding on new projects. Send a short, polite written note that you will not be taking future work and offer a referral if possible. Skip the long explanations. A clean, professional exit rarely damages your standing, and it protects your payment and lien rights.
-
-**What is a good profit margin to keep a construction customer?**
-
-Many contractors set a floor of 10 to 12 percent true margin after office time, rework, and the cost of slow payment. Your number depends on your overhead and income goals. The key is to calculate it by customer, not just by job, so slow payers and high-maintenance accounts show up clearly.
-
-**Can I deduct an unpaid invoice from a customer I stopped working with?**
-
-If you use accrual accounting and the debt is truly uncollectible, you may be able to deduct it as a business bad debt, as long as you can show collection efforts. Cash-basis businesses generally cannot deduct unpaid invoices because the income was never recorded. Keep your demand letters and emails as support.
-
 ## Ready to see which customers and vendors are costing you margin?
 
 If you would like a clearer view of which customers and vendors support your margins, our team is glad to help. We can set up job-cost coding, review your numbers by customer, and talk through your options with you. [Book a margin review with our team](/contact) to get started. You run your business. We'll run your numbers.
