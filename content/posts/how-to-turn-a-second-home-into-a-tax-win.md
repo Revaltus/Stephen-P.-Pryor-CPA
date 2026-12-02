@@ -62,7 +62,7 @@ For a lot of owners, the real decision isn't tax optimization, it's how much per
 
 ## Common Questions
 
-**What is the IRS 14-day rule for a second home**?If you rent your second home for 14 days or fewer during the tax year, the rental income is tax-free and doesn't need to be reported at all, no matter how much you charged. Go over 14 days and you're required to report the income, and the deduction rules shift based on how much you personally used the property that year.
+
 
 **Can I deduct a loss if I rent out my second home**?Only if the property qualifies as a rental under the IRS use test, meaning your personal use stayed at or below 14 days or 10 percent of rental days, whichever is greater. If personal use exceeds that limit, your rental deductions are capped at your rental income and no loss is allowed, even if your actual expenses were higher.
 
