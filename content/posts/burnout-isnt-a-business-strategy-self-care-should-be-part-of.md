@@ -15,7 +15,6 @@ secondary_keywords: ["business owner burnout", "entrepreneur mental health", "wo
 canonical_url: https://pryorcpa.com/resources/burnout-isnt-a-business-strategy-self-care-should-be-part-of
 schema_markup: "FAQPage"
 answer_block: "Self-care matters for business owners because exhaustion and decision fatigue can contribute to costly financial oversights, like delayed billing, late tax payments, and pricing that goes unreviewed. Treating rest as a financial safeguard, not an indulgence, and delegating bookkeeping, payroll, and tax work to year-round support helps owners protect both their health and their profitability."
-faq_block: [{"question":"Is self-care really a financial issue, or is this just wellness advice for business owners?","answer":"It's both. Decision fatigue from chronic overwork can contribute to delayed billing, late tax payments, pricing that goes unreviewed, and compliance oversights. Treating rest as a business input, not a personal luxury, can make it easier to act on. This is general information, not individual advice."},{"question":"How can delegating bookkeeping and payroll help with burnout?","answer":"Those tasks often get pushed to nights and weekends. Handing them to a CPA team on a fixed monthly fee can remove a recurring source of after-hours work and give you real-time visibility through a secure online platform, instead of a pile of tasks to dread."},{"question":"What's a realistic first step for an owner who feels maxed out?","answer":"Start with the financial task that takes the most personal time, whether that's payroll, reconciliations, or tax prep, and hand it off first. Small, specific delegation often works better than a broad goal to work less."},{"question":"Does this apply to a one-person or very small business?","answer":"Yes. Solo contractors and small bar or restaurant owners can feel the pressure most, since there may be no one else to catch an oversight. Fixed-fee, year-round support can fit a one-person operation as well as a larger team."},{"question":"Can burnout show up in my finances before I notice it personally?","answer":"Sometimes. Late invoices, postponed reconciliations, delayed estimated tax payments, and last-minute payroll questions can be early clues. If a few sound familiar, it may help to adjust how the financial side of your business is handled."},{"question":"What does a fixed-fee, year-round CPA arrangement include?","answer":"Our clients get bookkeeping, payroll, tax, and advisory support bundled for one fixed monthly fee, with a secure online platform for financial data. Our team learns how your business runs during onboarding, so support is personalized for construction, real estate, and hospitality owners."}]
 ---
 
 *By Stephen P. Pryor, CPA, Port Chester accountant providing accounting, tax and advisory services to businesses and individuals throughout New York, New Jersey, and Connecticut.*
@@ -65,24 +64,3 @@ That kind of support doesn't replace rest. It removes some of the reasons owners
 The habit worth building isn't a spa day. It's a standing block of time, every week, where you're not the one doing the accounting labor, so you can actually think about the business instead of just surviving inside it. Owners who build this habit can find it easier to review pricing regularly and plan for taxes ahead of time instead of reacting to them.
 
 If you're running your construction, real estate, or hospitality business on fumes and want a financial setup that doesn't require you to be exhausted to keep it running, [get in touch with our Port Chester team](/contact) and let's talk about what a fixed-fee, year-round arrangement could take off your plate.
-
-<!-- block: faq-accordion -->
-## Frequently Asked Questions
-
-**Q: Is self-care really a financial issue, or is this just wellness advice for business owners?**
-A: It's both. Decision fatigue from chronic overwork can contribute to delayed billing, late tax payments, pricing that goes unreviewed, and compliance oversights. Treating rest as a business input, not a personal luxury, can make it easier to act on. This is general information, not individual advice.
-
-**Q: How can delegating bookkeeping and payroll help with burnout?**
-A: Those tasks often get pushed to nights and weekends. Handing them to a CPA team on a fixed monthly fee can remove a recurring source of after-hours work and give you real-time visibility through a secure online platform, instead of a pile of tasks to dread.
-
-**Q: What's a realistic first step for an owner who feels maxed out?**
-A: Start with the financial task that takes the most personal time, whether that's payroll, reconciliations, or tax prep, and hand it off first. Small, specific delegation often works better than a broad goal to work less.
-
-**Q: Does this apply to a one-person or very small business?**
-A: Yes. Solo contractors and small bar or restaurant owners can feel the pressure most, since there may be no one else to catch an oversight. Fixed-fee, year-round support can fit a one-person operation as well as a larger team.
-
-**Q: Can burnout show up in my finances before I notice it personally?**
-A: Sometimes. Late invoices, postponed reconciliations, delayed estimated tax payments, and last-minute payroll questions can be early clues. If a few sound familiar, it may help to adjust how the financial side of your business is handled.
-
-**Q: What does a fixed-fee, year-round CPA arrangement include?**
-A: Our clients get bookkeeping, payroll, tax, and advisory support bundled for one fixed monthly fee, with a secure online platform for financial data. Our team learns how your business runs during onboarding, so support is personalized for construction, real estate, and hospitality owners.
