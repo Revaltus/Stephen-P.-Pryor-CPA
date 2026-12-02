@@ -60,7 +60,7 @@ The tradeoff is the passive activity rules. Rental losses are generally passive,
 
 For a lot of owners, the real decision isn't tax optimization, it's how much personal use they're willing to give up for a bigger deduction. A family that treats the Jersey Shore house as a two-week-a-year retreat has very different options than one that visits every other weekend. Before deciding how heavily to rent a second home, it helps to weigh the tax benefits against the personal time you'd give up.
 
-## Common Questions
+
 
 
 
