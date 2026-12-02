@@ -64,7 +64,7 @@ Here's what proactive medical expense planning actually looks like, in order:
 
 Business owners in construction, restaurants, and bars and pubs often have income that moves with the seasons or the project schedule, which can make it harder to decide how much to set aside. Payroll structure can also affect what is eligible for pre-tax treatment. If you run payroll for a crew or a restaurant staff, the plan decisions you make for your team can shape your own options too. Our team works with owners in these industries on payroll and tax planning, so the pieces line up.
 
-## Common Questions
+## FAQs
 
 **How much should I keep in cash versus an HSA for medical emergencies?** There's no single right answer, since it depends on your health plan, income, and comfort level. Many people keep some cash for copays and non-qualified costs, and build the rest of their medical safety net through HSA contributions if they're eligible. A CPA can help you find a balance that fits your situation.
 
