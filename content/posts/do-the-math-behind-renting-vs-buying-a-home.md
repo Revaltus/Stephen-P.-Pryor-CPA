@@ -73,20 +73,6 @@ For many households, a home is the largest single asset. The [Federal Reserve Su
 
 Our team uses this same big-picture lens when business owners in construction, real estate, and hospitality weigh buying versus leasing space. For individuals, it helps to connect the decision to your broader tax planning. A home purchase can affect your deductions, your cash reserves, and your savings goals, which is why we like to talk it through as part of year-round tax planning and projections.
 
-## Common Questions
-
-**Is renting cheaper than buying in the New York area?**Monthly costs are often lower when renting, since owners also pay property taxes, insurance, and maintenance. Buying tends to pay off over a longer stay, once equity and possible appreciation offset those costs and the transaction fees. The answer depends on your specific property, loan, and plans.
-
-**How long should I plan to stay before buying makes sense?**There is no single number. Your break-even depends on your mortgage terms, local property taxes, rent trends, and buying and selling costs. A longer planned stay generally gives ownership more time to catch up, so it helps to estimate a range for your own situation.
-
-**Does the mortgage interest deduction make buying worth it by itself?**Not on its own. The deduction only helps if you itemize, and that depends on whether your itemized deductions exceed your standard deduction. Deduction amounts and limits change, so review current IRS guidance or talk with a tax professional.
-
-**What are the costs of owning besides the mortgage payment?**Plan for property taxes, homeowner's insurance, maintenance and repairs, utilities, any HOA or co-op fees, and closing and selling costs. Getting real quotes for the home you're considering gives you a more dependable picture than general estimates.
-
-**What should I do with my down payment savings while I decide?**Keep it somewhere that fits your timeline and comfort with risk. Savings you may need soon generally call for more stability. A financial professional can help you think through options for your own goals.
-
-**How does buying a home affect my taxes?**A purchase can change your deductions, cash reserves, and savings plans. Whether it changes your tax picture depends on your income, filing status, and current law. Our team can help you run projections as part of year-round tax planning.
-
 If you're weighing a purchase against renting and want a supportive second set of eyes, [book a home-buying tax planning conversation](/contact) with our team. We'll listen to your goals and talk through how the decision fits your tax picture.
 
 *This article is general information and not tax, legal, or financial advice. Rules and limits change, so confirm current requirements with the IRS or a qualified professional before making decisions.*
