@@ -4,62 +4,62 @@ slug: insuring-where-it-counts-avoid-over-insuring-in-the-wrong-pl
 date: 2026-08-31
 content_type: blog
 author: "Stephen P. Pryor, CPA"
-excerpt: "Insurance coverage should match your actual net worth, income, and business risk, not a generic checklist. Here's how a CPA sizes personal and business coverage before you call a broker."
+excerpt: "Insurance coverage works best when it reflects your net worth, income, and business risk. Here's how to think through personal and business coverage before you talk with a licensed insurance professional."
 image: family-reviewing-financial-documents-at-table.jpg
 image_alt: "A family reviewing financial and insurance documents together at a kitchen table"
 tags: ["insurance planning", "risk management", "financial planning", "business advisory"]
 meta_title: "How Much Insurance Coverage Do You Need? | CPA Guide"
-meta_description: "Learn how to size insurance coverage to your net worth, income, and business risk. A Port Chester, NY CPA breaks down personal and business risk analysis."
+meta_description: "Learn how to think about insurance coverage in terms of your net worth, income, and business risk. A Port Chester, NY CPA team explains a simple, risk-based approach."
 target_keyword: "how much insurance coverage do you need"
 secondary_keywords: ["types of insurance for financial protection", "business insurance coverage checklist", "insurance needs analysis", "personal risk management planning"]
 canonical_url: https://pryorcpa.com/resources/insuring-where-it-counts-avoid-over-insuring-in-the-wrong-pl
 schema_markup: "FAQPage"
-answer_block: "The right amount of insurance coverage equals the gap between your net worth and your current liability limits, plus enough income replacement and disability coverage to protect your household if you couldn't work. There's no flat dollar figure that fits everyone; it depends on your assets, income, and specific liability exposure."
+answer_block: "How much insurance coverage you need depends on what you would want to protect: your net worth, your income, and your business. There is no single answer that fits everyone, so start by listing your assets, income, and biggest exposures, then review them with a licensed insurance professional."
 ---
 
-*By Stephen P. Pryor, CPA — Port Chester accountant providing accounting, tax and advisory services to businesses and individuals throughout New York, New Jersey, Connecticut and across the country.*
+*By Stephen P. Pryor, CPA, Port Chester accountant providing accounting, tax and advisory services to businesses and individuals throughout New York, New Jersey, Connecticut and across the country.*
 
-Insurance conversations usually start backward. Someone asks what policies they should buy, and the honest answer is: it depends on what you'd lose if things went wrong, not what a broker has on a rate sheet this month. Buying a policy because your friend has one, or adding an umbrella because someone mentioned it at a networking event, isn't a strategy. It's a guess dressed up as prudence.
+Insurance conversations often begin with a simple question: what policies should I buy? A helpful place to start is a different one: what would I want protected if something went wrong?
 
-The better question is what would actually hurt you financially, how likely is that event, and what's the cheapest way to transfer that risk instead of carrying it yourself. That's a calculation tied to your net worth, your cash flow, and the specific exposures in your business or household. It isn't a checklist copied from a template, and it isn't a list of every insurance product that exists.
+From there, it helps to consider what would affect you financially, how likely it is, and how you would like to handle that risk. The answers connect to your net worth, your cash flow, and the specific exposures in your business or household.
 
-We're CPAs and accountants, not licensed insurance brokers, and this isn't a pitch to sell you a policy. What we do is sit down with your actual financials, entity structure, and cash position and work out where the real gaps are before you ever call a broker. That conversation tends to save money in two ways. It keeps you from over-insuring low-probability risks out of worry, and it catches the one exposure, usually liability or income interruption, that could truly be catastrophic.
+Our team is made up of CPAs and accountants, not licensed insurance brokers, and this isn't a pitch to sell you a policy. What we can do is walk through your financials, entity structure, and cash position with you, so you feel prepared when you talk with a licensed insurance professional. This article is general education, not insurance, legal, or tax advice.
 
 ## What insurance is really protecting
 
-Insurance doesn't protect stuff. It protects net worth and future earning power. A $6,000 kitchen renovation isn't what an umbrella policy exists for. A slip-and-fall lawsuit against a bar owner with $900,000 in home equity and a rental property is exactly what it exists for.
+Insurance is less about protecting individual items and more about protecting your net worth and your ability to earn income in the future. Think of a hypothetical bar owner who also owns a home and a rental property. A liability claim could reach well beyond the business itself, which is why the conversation is about the whole picture.
 
-Imagine a contractor that carries $500,000 in general liability, has $380,000 in business equipment, and personally guarantees a truck lease. If a subcontractor's employee is injured on a job-site and the claim runs past that $500,000 limit, the excess doesn't disappear. It becomes a claim against the contractor's personal assets, including a house that may have $400,000 in equity. That's the gap an umbrella policy is built to close, and it usually costs $300 to $500 a year for the first $1 million in coverage. Compare that to the premium some owners pay for a low-deductible property policy that would only ever pay out a few thousand dollars, and the money is clearly going to the wrong place.
+Or picture a hypothetical contractor with general liability coverage, business equipment, and a personally guaranteed truck lease. If someone is injured on a job site and a claim exceeds policy limits, the difference may fall on the contractor's personal assets. Excess or umbrella liability coverage exists to address that kind of gap, and it's worth discussing with a licensed insurance professional.
 
-The same logic applies to individuals. A $50 deductible on a homeowner's policy sounds protective, but it adds hundreds of dollars a year in premium to avoid a cost most households could cover out of a checking account. Meanwhile, a self-employed 42-year-old with no disability insurance is exposed to something far bigger: losing income for a year with nothing to replace it. Coverage decisions should follow severity and probability, not comfort.
+The same thinking applies to individuals. Low deductibles can feel reassuring, but it's worth weighing what they add to your premium against what your household could comfortably cover on its own. Meanwhile, a self-employed person without disability coverage may face a much larger exposure: a stretch of time with no income. Coverage decisions work best when they follow how serious and how likely a risk is.
 
-## Personal coverage comes down to three numbers
+## Personal coverage comes down to three questions
 
-For individuals and households, the analysis usually reduces to three figures.
+For individuals and households, the conversation usually centers on three areas.
 
-First, income replacement. If you have dependents or a mortgage, the standard planning range is 8 to 12 times annual income in term life coverage, adjusted for existing savings and debt. A 45-year-old earning $150,000 with a $400,000 mortgage balance and two kids needs a materially different policy than a 55-year-old with the mortgage paid off and grown children.
+**Income replacement.** If you have dependents or a mortgage, consider what your household would need if your income stopped. A family with young children and a large mortgage has different needs than one with the mortgage paid off and grown children.
 
-Second, the liability gap. Take your net worth, including home equity, investment accounts, and business interests, and subtract the liability limits on your auto and homeowner's policies. Whatever's left is exposed. That's the number an umbrella policy is sized to cover, and for most households in the $500,000 to $2 million net worth range, $1 million to $2 million in umbrella coverage closes it affordably.
+**Liability exposure.** Compare your net worth, including home equity, investment accounts, and business interests, with the liability limits on your auto and homeowner's policies. Any difference is worth discussing with your insurance professional, who can advise on options such as umbrella coverage.
 
-Third, disability income. Social Security disability rarely replaces more than a fraction of pre-disability earnings, and the approval process can take a year or more. For a self-employed individual or a small business owner drawing a salary, an individual disability policy replacing 60% of income is often the most underfunded piece of the entire plan, and the one people skip because it feels less urgent than life insurance. If long-term care is part of that same conversation, particularly for clients thinking ahead to aging parents or their own later years, our [long-term care planning guide](/resources/long-term-care-how-you-can-financially-prepare-for-the-expen) walks through how those costs and coverage options fit together.
+**Disability income.** For a self-employed individual or a small business owner, income is often the biggest asset. It's worth asking how your household would manage if you couldn't work for a while, and what coverage options exist to help.
 
 ## Construction, real estate, and bars carry different exposure profiles
 
 Business coverage should be sized to how the business actually operates, not to an industry-generic list. A landlord's risk profile has almost nothing in common with a bar owner's, even though both might buy a policy labeled "general liability."
 
-| Industry | Highest-severity exposure | Coverage that usually matters most | Coverage that's often overbought |
+| Industry | Key exposures | Coverage areas to discuss | Areas to review for overlap |
 |---|---|---|---|
 | Construction | Jobsite injury, subcontractor liability, equipment loss | Workers' comp with a managed EMR, commercial umbrella, builder's risk | Low-deductible tool and equipment riders |
 | Real estate | Tenant injury, property damage, loss of rental income | Landlord liability, business interruption/loss of rents, umbrella | Redundant coverage across multiple small policies per property |
 | Bars and restaurants | Liquor liability, cash handling exposure, kitchen fire | Liquor liability, property with replacement cost valuation, business interruption | Extended warranties on kitchen equipment |
 
-A construction company's workers' compensation experience modification rate (EMR) drives premium more than almost anything else on the policy, and it's tied directly to how claims are managed and how payroll is classified, which is exactly the kind of detail that shows up in clean, current books.
+A construction company's workers' compensation experience modification rate (EMR) is tied to how claims are managed and how payroll is classified. That's exactly the kind of detail that shows up in clean, current books.
 
-For real estate owners, the bigger risk is often underinsured loss of rents, not property damage itself. If a fire takes a four-unit building offline for eight months, the mortgage doesn't pause. Business interruption coverage sized to actual rent roll, not a rough estimate, is what keeps that gap from becoming a cash flow crisis.
+For real estate owners, loss of rental income is an important consideration alongside property damage. If a building were out of service for a period of time, the mortgage payments would still continue. Accurate rent roll information helps your insurance professional discuss business interruption options.
 
-For bars and restaurants, liquor liability is the exposure most owners underestimate until there's a claim, and it's frequently excluded from a standard general liability policy entirely, requiring a separate endorsement. Given New York's dram shop exposure, that's not a place to shop for the cheapest option.
+For bars and restaurants, liquor liability deserves careful attention. Coverage terms vary, and it may be handled separately from a standard general liability policy, so it's a good topic to review closely with a licensed insurance professional.
 
-On the tax side, business insurance premiums are generally deductible as ordinary and necessary business expenses, which the IRS outlines in [Publication 535](https://www.irs.gov/publications/p535). That deductibility doesn't change whether a policy is the right size, but it does mean the after-tax cost of adequate coverage is usually lower than owners assume when they're deciding whether to bump up a limit.
+On the tax side, some business insurance premiums may be deductible as ordinary and necessary business expenses. The IRS discusses this in [Publication 535](https://www.irs.gov/publications/p535), and your tax advisor can confirm how it applies to your situation.
 
 ## Running your own insurance needs analysis
 
@@ -68,10 +68,10 @@ This doesn't require a broker meeting to start. A rough pass looks like this:
 1. List total net worth: cash, investments, home equity, business equity.
 2. List annual income that would need replacing if you or a co-owner couldn't work.
 3. List your current liability limits across auto, home, and business policies.
-4. Subtract step 3 from step 1. That gap is your umbrella or excess liability need.
-5. For a business, list the single event that would cost the most: a jobsite injury, a tenant lawsuit, a liquor liability claim, a fire that closes the kitchen for six months. Price out what that event would actually cost in lost income and legal exposure, then compare it to current limits.
+4. Compare step 1 with step 3 and note any differences to review with a licensed insurance professional.
+5. For a business, list the single event that would cost the most: a jobsite injury, a tenant lawsuit, a liquor liability claim, a fire that closes the kitchen. Think through what that event could mean in lost income and legal exposure, then compare it to your current coverage.
 
-The numbers behind steps 1 through 3 are only as good as the bookkeeping and financial data behind them, which is part of why this conversation tends to happen naturally during a firm's year-round advisory work rather than as a once-a-year checklist. When the firm has real-time visibility into a client's cash position and entity structure through its secure online platform, sizing these numbers takes a working session, not weeks of document gathering.
+Steps 1 through 3 are only as useful as the bookkeeping and financial data behind them. That's one reason this topic fits naturally into our year-round advisory support. With access to your financial data through our secure online platform, our team can help you organize these details in a single working session.
 
 ## Common Questions
 
@@ -83,4 +83,4 @@ The numbers behind steps 1 through 3 are only as good as the bookkeeping and fin
 
 **How often should I revisit my coverage limits**?At minimum, any time your net worth changes materially, you add a property, your payroll grows, or you open a new location. For most construction, real estate, and hospitality businesses, an annual review alongside tax planning catches the changes that matter most, since revenue growth and asset purchases are often the same events that widen a liability gap.
 
-If you want a clear picture of where your coverage actually stands against your net worth, income, and business risk, before you call a broker with a guess instead of a number, [reach out to Stephen P. Pryor, CPA](/contact) and we'll work through it together.
+If you'd like help organizing your net worth, income, and business risks before you talk with an insurance professional, [reach out to our team](/contact) and we'll work through it together.
