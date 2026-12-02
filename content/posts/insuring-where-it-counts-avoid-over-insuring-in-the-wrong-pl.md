@@ -15,6 +15,7 @@ secondary_keywords: ["types of insurance for financial protection", "business in
 canonical_url: https://pryorcpa.com/resources/insuring-where-it-counts-avoid-over-insuring-in-the-wrong-pl
 schema_markup: "FAQPage"
 answer_block: "How much insurance coverage you need depends on what you would want to protect: your net worth, your income, and your business. There is no single answer that fits everyone, so start by listing your assets, income, and biggest exposures, then review them with a licensed insurance professional."
+faq_block: [{"question":"How much insurance coverage do I need?","answer":"There's no single answer that fits everyone. A useful starting point is listing your assets, income, and biggest exposures, then asking what you would want protected if something went wrong. A licensed insurance professional can then recommend coverage types and limits that fit your situation. Our team can help you organize the financial picture first."},{"question":"What's the difference between insuring what I own and what I could lose?","answer":"Insuring what you own means covering the replacement of equipment, inventory, or property. Insuring against what you could lose means considering the financial effect of a lawsuit, an injury claim, or time without income. Looking at both helps you see the full picture before discussing options with an insurance professional."},{"question":"Is business insurance tax deductible?","answer":"Some business insurance premiums may be deductible as ordinary and necessary business expenses. The IRS discusses this in Publication 535. Whether and how it applies depends on your situation, so confirm with your tax advisor. Deductibility is a tax question, so coverage decisions should still start with the risks you want to protect against."},{"question":"How often should I revisit my coverage?","answer":"It's a good idea to review coverage whenever something significant changes, such as adding a property, growing payroll, or opening a new location. For construction, real estate, and hospitality businesses, many owners pair a yearly review with tax planning, since growth and new purchases can change their exposures."},{"question":"Can a CPA firm tell me which policies to buy?","answer":"No. Our team consists of CPAs and accountants, not licensed insurance brokers, so we don't recommend specific policies or limits. What we can do is help you organize your financials, entity structure, and cash position so your conversation with a licensed insurance professional is well informed."},{"question":"Why do construction, real estate, and bar owners think about insurance differently?","answer":"Each business faces different exposures. Construction owners often focus on job site risk and payroll classification, real estate owners on tenant and rental income concerns, and bar and restaurant owners on liquor liability and property. Reviewing your own operations helps you ask your insurance professional the right questions."}]
 ---
 
 *By Stephen P. Pryor, CPA, Port Chester accountant providing accounting, tax and advisory services to businesses and individuals throughout New York, New Jersey, Connecticut and across the country.*
@@ -84,3 +85,24 @@ Steps 1 through 3 are only as useful as the bookkeeping and financial data behin
 **How often should I revisit my coverage limits**?At minimum, any time your net worth changes materially, you add a property, your payroll grows, or you open a new location. For most construction, real estate, and hospitality businesses, an annual review alongside tax planning catches the changes that matter most, since revenue growth and asset purchases are often the same events that widen a liability gap.
 
 If you'd like help organizing your net worth, income, and business risks before you talk with an insurance professional, [reach out to our team](/contact) and we'll work through it together.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: How much insurance coverage do I need?**
+A: There's no single answer that fits everyone. A useful starting point is listing your assets, income, and biggest exposures, then asking what you would want protected if something went wrong. A licensed insurance professional can then recommend coverage types and limits that fit your situation. Our team can help you organize the financial picture first.
+
+**Q: What's the difference between insuring what I own and what I could lose?**
+A: Insuring what you own means covering the replacement of equipment, inventory, or property. Insuring against what you could lose means considering the financial effect of a lawsuit, an injury claim, or time without income. Looking at both helps you see the full picture before discussing options with an insurance professional.
+
+**Q: Is business insurance tax deductible?**
+A: Some business insurance premiums may be deductible as ordinary and necessary business expenses. The IRS discusses this in Publication 535. Whether and how it applies depends on your situation, so confirm with your tax advisor. Deductibility is a tax question, so coverage decisions should still start with the risks you want to protect against.
+
+**Q: How often should I revisit my coverage?**
+A: It's a good idea to review coverage whenever something significant changes, such as adding a property, growing payroll, or opening a new location. For construction, real estate, and hospitality businesses, many owners pair a yearly review with tax planning, since growth and new purchases can change their exposures.
+
+**Q: Can a CPA firm tell me which policies to buy?**
+A: No. Our team consists of CPAs and accountants, not licensed insurance brokers, so we don't recommend specific policies or limits. What we can do is help you organize your financials, entity structure, and cash position so your conversation with a licensed insurance professional is well informed.
+
+**Q: Why do construction, real estate, and bar owners think about insurance differently?**
+A: Each business faces different exposures. Construction owners often focus on job site risk and payroll classification, real estate owners on tenant and rental income concerns, and bar and restaurant owners on liquor liability and property. Reviewing your own operations helps you ask your insurance professional the right questions.
