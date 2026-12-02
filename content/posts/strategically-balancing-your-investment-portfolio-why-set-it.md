@@ -17,7 +17,7 @@ schema_markup: "BlogPosting"
 answer_block: "A balanced investment portfolio can drift from its original target as markets move, so many people revisit their mix from time to time. Because selling investments can have tax consequences, it helps to coordinate timing and account location with your CPA and your investment advisor."
 ---
 
-*By Stephen P. Pryor, CPA. Port Chester accountant providing accounting, tax and advisory services to businesses and individuals throughout New York, New Jersey, Connecticut and across the country.*
+*By Stephen P. Pryor, CPA, Port Chester accountant providing accounting, tax and advisory services to businesses and individuals throughout New York, New Jersey, Connecticut and across the country.*
 
 A slow cooker rewards you for walking away. A portfolio works a little differently. Over time, the mix of stocks, bonds, and cash you started with can shift as markets move. One sector runs hot, another stalls, and a portfolio built for moderate risk can gradually become more aggressive. That drift doesn't show up as a bill. It shows up as a risk level that may no longer match what you intended.
 
