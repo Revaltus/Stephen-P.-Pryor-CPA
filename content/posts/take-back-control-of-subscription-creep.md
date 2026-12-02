@@ -15,6 +15,7 @@ secondary_keywords: ["managing subscription costs", "recurring expenses budget",
 canonical_url: https://pryorcpa.com/resources/take-back-control-of-subscription-creep
 schema_markup: "FAQPage"
 answer_block: "Subscription creep is the gradual buildup of small recurring charges, such as software, memberships, and service add-ons, that go unreviewed until they become a meaningful monthly cost. A helpful approach is a regular review: gather several months of statements, list every recurring charge, sort each by how much you use it, and give someone ownership of upcoming renewals."
+faq_block: [{"question":"What exactly counts as subscription creep?","answer":"It's the gradual accumulation of recurring charges, such as software licenses, memberships, and service add-ons, that individually seem small but collectively grow without a regular check on whether they're still needed. The defining feature isn't the cost of any one subscription. It's the lack of a set point to decide whether to keep it."},{"question":"How often should a business review its recurring expenses?","answer":"Many businesses find that tying the review to the monthly bookkeeping close works well, since the transactions are already in front of you. Bars, restaurants, construction companies, and real estate businesses each have different software needs, so the right schedule depends on how often your tools and vendors change."},{"question":"Can reviewing subscriptions affect my taxes?","answer":"The tax treatment of any expense depends on your specific situation, so it's best to talk with your CPA about how a change fits your return. A review can also give you a clearer view of your business expenses, which is helpful context for tax planning throughout the year."},{"question":"Can my accounting team help with subscription reviews?","answer":"Yes. A review fits naturally into ongoing bookkeeping and advisory support, where our team is already looking at your transactions each month. We can point out a new or repeated charge as it appears, so nothing quietly piles up between conversations."}]
 ---
 
 *By Stephen P. Pryor, CPA, Port Chester accountant providing accounting, tax and advisory services to businesses and individuals throughout New York, New Jersey, Connecticut and across the country.*
@@ -66,3 +67,18 @@ Consistency matters more than frequency. A restaurant owner who reviews software
 **Can my accounting team help with subscription reviews?** Yes. A review fits naturally into ongoing bookkeeping and advisory support, where our team is already looking at your transactions each month and can point out a new or repeated charge as it appears.
 
 If you'd like a partner keeping an eye on recurring costs throughout the year, our team is glad to help. [Talk with us about a monthly financial review](/contact) for your business or household.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: What exactly counts as subscription creep?**
+A: It's the gradual accumulation of recurring charges, such as software licenses, memberships, and service add-ons, that individually seem small but collectively grow without a regular check on whether they're still needed. The defining feature isn't the cost of any one subscription. It's the lack of a set point to decide whether to keep it.
+
+**Q: How often should a business review its recurring expenses?**
+A: Many businesses find that tying the review to the monthly bookkeeping close works well, since the transactions are already in front of you. Bars, restaurants, construction companies, and real estate businesses each have different software needs, so the right schedule depends on how often your tools and vendors change.
+
+**Q: Can reviewing subscriptions affect my taxes?**
+A: The tax treatment of any expense depends on your specific situation, so it's best to talk with your CPA about how a change fits your return. A review can also give you a clearer view of your business expenses, which is helpful context for tax planning throughout the year.
+
+**Q: Can my accounting team help with subscription reviews?**
+A: Yes. A review fits naturally into ongoing bookkeeping and advisory support, where our team is already looking at your transactions each month. We can point out a new or repeated charge as it appears, so nothing quietly piles up between conversations.
