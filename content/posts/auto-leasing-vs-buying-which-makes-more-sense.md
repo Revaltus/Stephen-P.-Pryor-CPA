@@ -15,6 +15,7 @@ secondary_keywords: ["car leasing tax deductions", "Section 179 vehicle deductio
 canonical_url: https://pryorcpa.com/resources/auto-leasing-vs-buying-which-makes-more-sense
 schema_markup: "FAQPage"
 answer_block: "Whether to lease or buy a car depends on your mileage, how long you keep vehicles, and how the vehicle is used in your business. Leasing often suits lower annual mileage and steady cash flow, while buying often suits high-mileage drivers and heavier vehicles that may qualify for Section 179 deductions. Confirm current rules in IRS Publication 946 and with your tax advisor."
+faq_block: [{"question":"Is it better to lease or buy a car for tax purposes?","answer":"It depends on the vehicle and how it's used. Leasing generally lets you deduct the business-use portion of your payments. Buying may allow depreciation deductions, including Section 179 and bonus depreciation where eligible, particularly for heavier vehicles. Passenger cars face annual depreciation limits. Review current rules in IRS Publication 946 and confirm with your tax advisor."},{"question":"Can I deduct a car lease as a business expense?","answer":"Generally yes, for the business-use portion of the vehicle. You typically deduct that share of your lease payment, along with related costs like fuel, insurance, and maintenance. A mileage log is important to support your business-use percentage, and specific rules can apply, so confirm your situation with your tax advisor."},{"question":"Does Section 179 apply to leased vehicles?","answer":"Generally, no. Section 179 is a depreciation-related deduction for property you own. If you lease, you typically deduct the business-use portion of your lease payments over the lease term instead. Because special situations exist, review current IRS guidance and talk with your tax advisor."},{"question":"How many miles a year makes buying the better choice?","answer":"There's no single answer. Most leases include an annual mileage cap, and driving past it usually brings per-mile charges. If you regularly drive more than a typical lease allows, buying may fit better. Compare the mileage terms of any lease offer against your actual driving."},{"question":"How does vehicle type affect the lease vs. buy decision?","answer":"Passenger cars are subject to annual depreciation limits, while heavier trucks and SUVs can be treated differently under IRS rules. Limits and bonus depreciation rules change over time, so check the current-year guidance in IRS Publication 946 and with your tax advisor before choosing."},{"question":"Do interest rates change whether leasing or buying makes sense?","answer":"They can. When financing costs more, the comparison between a purchase loan and a lease can shift. The Federal Reserve's Consumer Credit (G.19) report tracks consumer credit trends. Get current quotes for both options so you're comparing today's terms."},{"question":"What records should I keep for a business vehicle?","answer":"Keep a mileage log showing business and personal use, plus records of fuel, insurance, maintenance, and your lease or loan documents. These support your business-use percentage and your deductions. Bookkeeping that tracks vehicle costs throughout the year makes tax time much simpler."}]
 ---
 
 *By Stephen P. Pryor, CPA, Port Chester accountant providing accounting, tax and advisory services to businesses and individuals throughout New York, New Jersey, Connecticut and across the country.*
@@ -84,3 +85,27 @@ Neither option is universally better. It depends on how many miles you drive, ho
 **How many miles a year makes buying the better choice**?There's no single number, but once you're consistently driving more than the 10,000 to 15,000 miles a year typical lease caps allow, the penalties for excess mileage start eating into the savings leasing offered in the first place. High-mileage drivers, including many real estate agents and contractors, tend to come out ahead buying.
 
 If you're weighing a vehicle purchase or lease for your construction, real estate, or hospitality business, [schedule a vehicle tax planning conversation](/contact) and our team will walk through your situation with you.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Is it better to lease or buy a car for tax purposes?**
+A: It depends on the vehicle and how it's used. Leasing generally lets you deduct the business-use portion of your payments. Buying may allow depreciation deductions, including Section 179 and bonus depreciation where eligible, particularly for heavier vehicles. Passenger cars face annual depreciation limits. Review current rules in IRS Publication 946 and confirm with your tax advisor.
+
+**Q: Can I deduct a car lease as a business expense?**
+A: Generally yes, for the business-use portion of the vehicle. You typically deduct that share of your lease payment, along with related costs like fuel, insurance, and maintenance. A mileage log is important to support your business-use percentage, and specific rules can apply, so confirm your situation with your tax advisor.
+
+**Q: Does Section 179 apply to leased vehicles?**
+A: Generally, no. Section 179 is a depreciation-related deduction for property you own. If you lease, you typically deduct the business-use portion of your lease payments over the lease term instead. Because special situations exist, review current IRS guidance and talk with your tax advisor.
+
+**Q: How many miles a year makes buying the better choice?**
+A: There's no single answer. Most leases include an annual mileage cap, and driving past it usually brings per-mile charges. If you regularly drive more than a typical lease allows, buying may fit better. Compare the mileage terms of any lease offer against your actual driving.
+
+**Q: How does vehicle type affect the lease vs. buy decision?**
+A: Passenger cars are subject to annual depreciation limits, while heavier trucks and SUVs can be treated differently under IRS rules. Limits and bonus depreciation rules change over time, so check the current-year guidance in IRS Publication 946 and with your tax advisor before choosing.
+
+**Q: Do interest rates change whether leasing or buying makes sense?**
+A: They can. When financing costs more, the comparison between a purchase loan and a lease can shift. The Federal Reserve's Consumer Credit (G.19) report tracks consumer credit trends. Get current quotes for both options so you're comparing today's terms.
+
+**Q: What records should I keep for a business vehicle?**
+A: Keep a mileage log showing business and personal use, plus records of fuel, insurance, maintenance, and your lease or loan documents. These support your business-use percentage and your deductions. Bookkeeping that tracks vehicle costs throughout the year makes tax time much simpler.
