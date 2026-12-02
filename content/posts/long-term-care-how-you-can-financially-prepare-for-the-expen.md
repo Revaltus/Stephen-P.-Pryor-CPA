@@ -56,14 +56,6 @@ Many families find it helpful to treat long-term care the way a business owner t
 
 A lot of the worry around long-term care comes from the unknowns. Once the funding options are laid out clearly, the decision tends to feel a lot less overwhelming.
 
-## Common Questions
-
-**Is long-term care insurance worth it if I'm already in my early 60s**?It depends on your health and assets. Premiums are higher than they'd be at 55, but a policy bought at 62 or 63 can still be cheaper than self-funding two or three years of nursing home care outright. The math changes based on your specific health history, which is why it's worth running the numbers before assuming you've missed the window.
-
-**Can I get VA benefits and still use my personal savings for care**?Yes. The VA Aid and Attendance benefit is designed to supplement other funding sources, not replace them. Most families who qualify use it alongside savings, a pension, or an insurance payout to cover the full cost of care.
-
-**Are long-term care insurance premiums tax deductible**?Qualified long-term care insurance premiums are deductible as medical expenses up to age-based limits set by the IRS, and they count toward the same 7.5% of adjusted gross income threshold as other medical costs. [IRS Publication 502](https://www.irs.gov/publications/p502) has the current limits by age.
-
 If long-term care costs are on your mind for yourself or a parent, it's worth working through the numbers before a health event forces the decision. [Reach out to our Port Chester office](/contact) and we'll walk through your options together.
 
 <!-- block: faq-accordion -->
