@@ -62,7 +62,7 @@ Here are hypothetical examples of how the questions differ by industry:
 - **Real estate:** A building's regular maintenance help may be set up differently from an outside vendor who serves many properties.
 - **Restaurants, bars, and pubs:** Kitchen, bar, and floor staff, including tipped employees, each come with their own payroll and reporting requirements.
 
-A helpful step is to review each working relationship, keep current insurance certificates and W-9s for true outside vendors, and document your reasoning. Our team can walk through this with you. If you work on public jobs, [payroll compliance support](/what-we-do/outsourced-accounting/payroll) includes certified payroll and prevailing wage reporting.
+A helpful step is to review each working relationship, keep current insurance certificates and W-9s for true outside vendors, and document your reasoning. Our team can walk through this with you.
 
 ## Budget payroll as a cash flow line
 
@@ -77,7 +77,7 @@ A workable payroll budget includes:
 - Prevailing wage rate updates for contractors on public jobs
 - A rolling cash forecast that shows when payroll goes out compared with when money comes in
 
-That last item often matters most. Contractors fund payroll weekly while progress payments arrive on someone else's schedule. Restaurants and pubs see busy seasons and slower stretches. Real estate owners wait on rent cycles and closings. Our [cash management work](/what-we-do/advisory/cash-management) is built around this kind of forecasting, so payroll is planned for instead of a surprise.
+That last item often matters most. Contractors fund payroll weekly while progress payments arrive on someone else's schedule. Restaurants and pubs see busy seasons and slower stretches. Real estate owners wait on rent cycles and closings.
 
 ## Use retention benefits to keep the team you trained
 
