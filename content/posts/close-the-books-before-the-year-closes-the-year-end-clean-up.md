@@ -68,8 +68,6 @@ Here is a practical way to handle it in December:
 
 Owners with more than one entity, such as an operating company plus an LLC that holds a building or equipment, have an extra layer to watch. Money moving between entities needs a paper trail, and multi-entity planning is something Shawn Wilson, CPA, works through with owners regularly.
 
-If you are still deciding how your business should be structured in the first place, our [entity type analysis](/what-we-do/advisory/entity-type-analysis) can help sort out what belongs where.
-
 ## Fix the miscategorized transactions that distort your numbers
 
 Bad categories cost you twice. They muddy the tax return, and they hide which parts of your business actually make money. Open your profit and loss report and look for these red flags:
