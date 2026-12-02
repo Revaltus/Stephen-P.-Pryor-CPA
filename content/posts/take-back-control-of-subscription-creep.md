@@ -56,16 +56,6 @@ For businesses, consider tying the review to your bookkeeping close. If your boo
 
 Consistency matters more than frequency. A restaurant owner who reviews software costs on a regular schedule, or a household that checks recurring charges at tax time, is in a good position to notice overlap early. The right rhythm is the one you'll keep.
 
-## Common Questions
-
-**What exactly counts as subscription creep?** It's the gradual accumulation of recurring charges, such as software licenses, memberships, and service add-ons, that individually seem small but collectively grow without a regular check on whether they're still needed. The defining feature isn't the cost of any one subscription, it's the lack of a set point to decide whether to keep it.
-
-**How often should a business review its recurring expenses?** Many businesses find that tying the review to the monthly bookkeeping close works well, since the transactions are already in front of you. Bars, restaurants, construction companies, and real estate businesses each have different software needs, so the right schedule depends on how often your tools and vendors change.
-
-**Can reviewing subscriptions affect my taxes?** The tax treatment of any expense depends on your specific situation, so it's best to talk with your CPA about how a change fits your return. A review can also give you a clearer view of your business expenses, which is helpful context for tax planning.
-
-**Can my accounting team help with subscription reviews?** Yes. A review fits naturally into ongoing bookkeeping and advisory support, where our team is already looking at your transactions each month and can point out a new or repeated charge as it appears.
-
 If you'd like a partner keeping an eye on recurring costs throughout the year, our team is glad to help. [Talk with us about a monthly financial review](/contact) for your business or household.
 
 <!-- block: faq-accordion -->
