@@ -54,16 +54,6 @@ What tends to hold up is documentation showing the animal was trained for a spec
 
 Dog-related deductions that hold up share one thing: a paper trail. For a guard dog, that means a log of hours and location, training records, and a clear business reason the property needs protecting. For a breeding operation, it means running the numbers like a real business, with income, expenses, and a documented profit motive, rather than only in years with a loss. For a service animal, it means medical documentation connecting the animal's training to a diagnosed condition, kept alongside your other itemized medical records. If you're weighing a dog-related deduction and you're not sure which bucket it falls into, that's a great question to bring to a tax professional before you file. This article is general information, not tax advice for your situation.
 
-## Common Questions
-
-**Can I deduct my dog's food and vet bills if I work from home**?No. Owning a dog while running a home-based business doesn't make pet care a business expense. The dog would need a specific, documented business function, like guarding inventory or equipment, before any of its costs could qualify under [IRS Publication 535](https://www.irs.gov/publications/p535).
-
-**Is a guard dog at my construction site really deductible**?It can be, if the dog is trained for security work, actually stationed at the property, and the business has a real need for that protection, such as equipment or materials left on site overnight. Keep a log of the dog's hours and location, since that's the documentation that matters most if it's ever questioned.
-
-**What's the difference between a service dog and a therapy dog for tax purposes**?A service dog trained for a specific task tied to a diagnosed disability can qualify as a medical expense deduction under [IRS Publication 502](https://www.irs.gov/publications/p502). A therapy dog or emotional support animal generally doesn't qualify unless there's specific medical documentation showing prescribed training tied to a diagnosed condition.
-
-**Can I deduct expenses for breeding dogs as a business**?Yes, if you're running it as an actual business with a genuine profit motive, reported on Schedule C, and not simply claiming losses on what functions as a hobby. Consistent record keeping and a track record of trying to turn a profit matter more here than any single expense.
-
 If you have a dog-related expense and want to understand how the rules apply to your situation, our team is here to help. [Contact Stephen P. Pryor, CPA](/contact) to talk it through.
 
 <!-- block: faq-accordion -->
