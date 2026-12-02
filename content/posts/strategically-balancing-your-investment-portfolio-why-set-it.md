@@ -66,16 +66,6 @@ That coordination works best alongside your investment advisor, with each focuse
 
 Clients working with our firm get access to a secure online platform showing financial data, so a conversation about rebalancing doesn't start with three weeks of pulling statements together. It starts with the numbers already in front of both of you.
 
-## FAQs
-
-**How often should I review my portfolio?** Many people review their allocation on a regular schedule, such as annually, or after major life or market changes. The right rhythm depends on your goals, your holdings, and how often you add new money, so it's a good question for your CPA and investment advisor.
-
-**Does rebalancing have tax consequences?** It can, depending on the type of account. Rebalancing inside retirement accounts is generally treated differently than selling in a taxable brokerage account. Your CPA can walk through how this applies to your situation.
-
-**What's the difference between diversification and asset allocation?** Asset allocation is your split across major categories like stocks, bonds, cash, and real estate. Diversification is how your holdings are spread within each category. Both help shape how a portfolio responds to market changes.
-
-**Can a CPA help with rebalancing, or do I need an investment advisor?** Both roles matter and work well together. An investment advisor typically handles investment selection and trades. A CPA looks at the tax side of those decisions and how they fit with your tax planning, business income, and year-end strategy.
-
 If a business sale, property purchase, or retirement is on the horizon, it's a great time to look at allocation and tax planning together. [Book a tax planning conversation](/contact) and our team will talk through what a coordinated review could look like for your situation.
 
 <!-- block: faq-accordion -->
