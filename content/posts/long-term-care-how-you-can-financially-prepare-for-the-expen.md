@@ -15,6 +15,7 @@ secondary_keywords: ["long-term care insurance vs self-funding", "veterans aid a
 canonical_url: https://pryorcpa.com/resources/long-term-care-how-you-can-financially-prepare-for-the-expen
 schema_markup: "FAQPage"
 answer_block: "Long-term care planning means preparing for future care costs through a mix of long-term care insurance, the VA Aid and Attendance benefit for eligible veterans, and personal savings, rather than waiting until a health event forces the decision. Starting early gives families more options."
+faq_block: [{"question":"Is long-term care insurance worth considering if I'm already in my early 60s?","answer":"It can be. Premiums are generally lower the earlier you apply, but coverage in your early 60s may still be worth comparing against self-funding care. The answer depends on your health, assets, and goals, so it helps to review your full picture with your insurance agent and tax advisor before deciding."},{"question":"Can I get VA benefits and still use my personal savings for care?","answer":"Yes. The VA Aid and Attendance benefit is designed to supplement other funding sources, not replace them. Many eligible families use it alongside savings, a pension, or an insurance benefit. Eligibility depends on service, medical need, income, and asset rules, so review the VA requirements carefully."},{"question":"Are long-term care insurance premiums tax deductible?","answer":"Qualified long-term care insurance premiums may be deductible as medical expenses, subject to age-based limits set by the IRS, and they count toward the same adjusted gross income threshold as other medical costs. IRS Publication 502 has the current details, and your tax advisor can explain how they apply to you."},{"question":"Does Medicare pay for long-term care?","answer":"Medicare generally does not cover custodial care, which is help with bathing, dressing, and other daily living activities. Because of that, families often look at long-term care insurance, veterans benefits, personal savings, or a mix of these sources to prepare for care."},{"question":"What are the main ways to pay for long-term care?","answer":"Most families use some combination of long-term care insurance, VA Aid and Attendance benefits for eligible veterans and surviving spouses, and personal savings or investments. Each has trade-offs, and the right mix depends on health, assets, family goals, and comfort with risk."},{"question":"Why does it help to plan for long-term care early?","answer":"Insurance underwriting considers your health and age at application, so planning earlier can mean more options. Medicaid also has rules about asset transfers and lookback periods. Starting while everyone is healthy gives your family time to make thoughtful, unhurried decisions."},{"question":"How does long-term care planning fit with tax and retirement planning?","answer":"Care costs touch your retirement income, investments, and possible medical expense deductions. Reviewing them together lets you see how each choice affects the others. Our team can help you organize the tax and cash flow side of the conversation, alongside your insurance and legal professionals."}]
 ---
 
 *By Stephen P. Pryor, CPA, Port Chester accountant providing accounting, tax and advisory services to businesses and individuals throughout New York, New Jersey, Connecticut and across the country.*
@@ -64,3 +65,27 @@ A lot of the worry around long-term care comes from the unknowns. Once the fundi
 **Are long-term care insurance premiums tax deductible**?Qualified long-term care insurance premiums are deductible as medical expenses up to age-based limits set by the IRS, and they count toward the same 7.5% of adjusted gross income threshold as other medical costs. [IRS Publication 502](https://www.irs.gov/publications/p502) has the current limits by age.
 
 If long-term care costs are on your mind for yourself or a parent, it's worth working through the numbers before a health event forces the decision. [Reach out to our Port Chester office](/contact) and we'll walk through your options together.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Is long-term care insurance worth considering if I'm already in my early 60s?**
+A: It can be. Premiums are generally lower the earlier you apply, but coverage in your early 60s may still be worth comparing against self-funding care. The answer depends on your health, assets, and goals, so it helps to review your full picture with your insurance agent and tax advisor before deciding.
+
+**Q: Can I get VA benefits and still use my personal savings for care?**
+A: Yes. The VA Aid and Attendance benefit is designed to supplement other funding sources, not replace them. Many eligible families use it alongside savings, a pension, or an insurance benefit. Eligibility depends on service, medical need, income, and asset rules, so review the VA requirements carefully.
+
+**Q: Are long-term care insurance premiums tax deductible?**
+A: Qualified long-term care insurance premiums may be deductible as medical expenses, subject to age-based limits set by the IRS, and they count toward the same adjusted gross income threshold as other medical costs. IRS Publication 502 has the current details, and your tax advisor can explain how they apply to you.
+
+**Q: Does Medicare pay for long-term care?**
+A: Medicare generally does not cover custodial care, which is help with bathing, dressing, and other daily living activities. Because of that, families often look at long-term care insurance, veterans benefits, personal savings, or a mix of these sources to prepare for care.
+
+**Q: What are the main ways to pay for long-term care?**
+A: Most families use some combination of long-term care insurance, VA Aid and Attendance benefits for eligible veterans and surviving spouses, and personal savings or investments. Each has trade-offs, and the right mix depends on health, assets, family goals, and comfort with risk.
+
+**Q: Why does it help to plan for long-term care early?**
+A: Insurance underwriting considers your health and age at application, so planning earlier can mean more options. Medicaid also has rules about asset transfers and lookback periods. Starting while everyone is healthy gives your family time to make thoughtful, unhurried decisions.
+
+**Q: How does long-term care planning fit with tax and retirement planning?**
+A: Care costs touch your retirement income, investments, and possible medical expense deductions. Reviewing them together lets you see how each choice affects the others. Our team can help you organize the tax and cash flow side of the conversation, alongside your insurance and legal professionals.
