@@ -15,6 +15,7 @@ secondary_keywords: ["business owner burnout", "entrepreneur mental health", "wo
 canonical_url: https://pryorcpa.com/resources/burnout-isnt-a-business-strategy-self-care-should-be-part-of
 schema_markup: "FAQPage"
 answer_block: "Self-care matters for business owners because exhaustion and decision fatigue can contribute to costly financial oversights, like delayed billing, late tax payments, and pricing that goes unreviewed. Treating rest as a financial safeguard, not an indulgence, and delegating bookkeeping, payroll, and tax work to year-round support helps owners protect both their health and their profitability."
+faq_block: [{"question":"Why does self-care matter for business owners?","answer":"Tired owners make more rushed decisions, and rushed decisions can cost money. Delayed invoices, late payroll deposits, skipped estimated taxes, and pricing that never gets reviewed can all trace back to exhaustion. Treating rest as a financial safeguard helps protect both your health and your profitability."},{"question":"How can burnout show up in my financial records?","answer":"Nothing on a balance sheet says \"owner exhaustion,\" but it can appear as late invoices, put-off bank reconciliations, missed estimated tax payments, last-minute payroll fixes, and job costing or menu pricing that nobody has reviewed. If two or three of these sound familiar, it's worth changing how the financial side gets handled."},{"question":"How does burnout affect construction, real estate, and hospitality owners differently?","answer":"Contractors tend to let job costing slide, so profitable jobs are harder to spot. Real estate owners defer decisions like cost segregation studies, 1031 exchange planning, and depreciation reviews. Bar and restaurant owners stretch across the floor, cash handling, tip reporting, and sales tax, which makes leaks in thin margins harder to catch."},{"question":"What can a CPA take off my plate so I can actually rest?","answer":"We bundle bookkeeping, payroll, tax, and advisory work for one fixed monthly fee. That covers reconciliations, payroll filings, sales tax, and quarterly estimate reminders, so those tasks aren't waiting on your desk at midnight. A secure online platform lets you check your numbers whenever it suits you."},{"question":"How do I get started with year-round accounting support?","answer":"Start with a conversation. Our Port Chester team listens to what's stressing you out and learns how your business runs during onboarding, including your job costing, entity structure, or tip reporting process. From there, we set up a fixed-fee arrangement tailored to your business and handle the work year-round."}]
 ---
 
 *By Stephen P. Pryor, CPA, Port Chester accountant providing accounting, tax and advisory services to businesses and individuals throughout New York, New Jersey, and Connecticut.*
@@ -64,3 +65,21 @@ That kind of support doesn't replace rest. It removes some of the reasons owners
 The habit worth building isn't a spa day. It's a standing block of time, every week, where you're not the one doing the accounting labor, so you can actually think about the business instead of just surviving inside it. Owners who build this habit can find it easier to review pricing regularly and plan for taxes ahead of time instead of reacting to them.
 
 If you're running your construction, real estate, or hospitality business on fumes and want a financial setup that doesn't require you to be exhausted to keep it running, [get in touch with our Port Chester team](/contact) and let's talk about what a fixed-fee, year-round arrangement could take off your plate.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Why does self-care matter for business owners?**
+A: Tired owners make more rushed decisions, and rushed decisions can cost money. Delayed invoices, late payroll deposits, skipped estimated taxes, and pricing that never gets reviewed can all trace back to exhaustion. Treating rest as a financial safeguard helps protect both your health and your profitability.
+
+**Q: How can burnout show up in my financial records?**
+A: Nothing on a balance sheet says "owner exhaustion," but it can appear as late invoices, put-off bank reconciliations, missed estimated tax payments, last-minute payroll fixes, and job costing or menu pricing that nobody has reviewed. If two or three of these sound familiar, it's worth changing how the financial side gets handled.
+
+**Q: How does burnout affect construction, real estate, and hospitality owners differently?**
+A: Contractors tend to let job costing slide, so profitable jobs are harder to spot. Real estate owners defer decisions like cost segregation studies, 1031 exchange planning, and depreciation reviews. Bar and restaurant owners stretch across the floor, cash handling, tip reporting, and sales tax, which makes leaks in thin margins harder to catch.
+
+**Q: What can a CPA take off my plate so I can actually rest?**
+A: We bundle bookkeeping, payroll, tax, and advisory work for one fixed monthly fee. That covers reconciliations, payroll filings, sales tax, and quarterly estimate reminders, so those tasks aren't waiting on your desk at midnight. A secure online platform lets you check your numbers whenever it suits you.
+
+**Q: How do I get started with year-round accounting support?**
+A: Start with a conversation. Our Port Chester team listens to what's stressing you out and learns how your business runs during onboarding, including your job costing, entity structure, or tip reporting process. From there, we set up a fixed-fee arrangement tailored to your business and handle the work year-round.
