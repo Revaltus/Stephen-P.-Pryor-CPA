@@ -58,16 +58,6 @@ Once the tracking is clean, rewards can do real work for your cash flow. A contr
 
 One more thing worth saying plainly: rewards should never be the reason you carry a balance. Interest charges on unpaid balances almost always outweigh whatever cash back or points you earned on the purchase. If a card's rewards structure is tempting you to spend beyond what you'd normally pay off monthly, it's working against you, not for you.
 
-## Common Questions
-
-**Are business credit card rewards taxable**?Generally no. Rewards earned through business spending are treated as a rebate or purchase discount, not income, so they don't need to be reported on your business tax return. Sign-up bonuses that don't require any spending are the exception and may be treated as taxable income, so flag those specifically for your accountant.
-
-**What's the best business credit card for small business taxes**?There isn't one universal answer, because it depends on your spending categories. The better question is which card's rewards structure matches where your money actually goes each month, whether that's fuel and materials for a contractor or wholesale food and beverage purchases for a restaurant.
-
-**How do I record credit card rewards in my bookkeeping**?Redeemed rewards should reduce the expense category tied to the original purchase, not sit as unrecorded miscellaneous income. Consistent tracking here keeps your monthly financials accurate and makes tax time faster.
-
-**Should I use one card for everything or split spending across multiple cards**?For most small businesses under a few hundred thousand dollars in annual spend, one primary card matched to your top two or three expense categories is simpler to reconcile than juggling several cards for marginal rewards gains. Once spending scales up, a second card for a distinct category, like fuel for a growing fleet, can start to make sense.
-
 If you want a second opinion on whether your current card, or your current bookkeeping setup, is actually working for how your business spends, [reach out to our Port Chester office](/contact) and we'll walk through it together.
 
 <!-- block: faq-accordion -->
