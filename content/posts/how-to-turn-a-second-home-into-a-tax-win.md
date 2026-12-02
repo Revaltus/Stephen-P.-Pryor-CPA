@@ -15,6 +15,7 @@ secondary_keywords: ["second home vs investment property", "renting out a second
 canonical_url: https://pryorcpa.com/resources/how-to-turn-a-second-home-into-a-tax-win
 schema_markup: "FAQPage"
 answer_block: "Under IRS rules, rental income from a second home rented for 14 days or fewer during the year is generally not taxable. Rent it longer and the IRS compares your personal-use days to your rental days. Heavy personal use usually means you report income but cannot claim a loss. Lighter personal use may allow the property to be treated as a rental, with depreciation and other deductions. A CPA can review your details."
+faq_block: [{"question":"What is the IRS 14-day rule for a second home?","answer":"If you rent your second home for 14 days or fewer during the tax year, the IRS generally doesn't require you to report that rental income, no matter what you charged. Once you go past 14 rental days, the income is reported and the deduction rules depend on how much you used the property personally."},{"question":"Can I deduct a loss if I rent out my second home?","answer":"A loss may be possible only when the property qualifies as a rental under the IRS use test, meaning your personal use stays below the IRS threshold. When personal use is higher, deductions are generally limited to the rental income. Passive activity rules can also apply, so it's wise to review your details with a CPA."},{"question":"Does renting my second home make it an investment property for tax purposes?","answer":"It can, but the label on your mortgage doesn't decide it. The IRS looks at personal-use days compared with rental days each year, so the same property may be treated differently from one year to the next depending on how it was actually used."},{"question":"Do family members who stay for free count as personal-use days?","answer":"In most cases, yes. Days used by you, your family, or anyone paying less than fair rental value generally count as personal use. There is a narrow exception for a family member who pays fair rent and uses the home as a main residence. A written log of who stayed and when is a helpful habit."},{"question":"Do repair and maintenance days count as personal use?","answer":"Days spent mainly on repairs or maintenance generally don't count as personal use, even if family comes along, as long as the work is the main reason for the trip. Keeping notes on what was done and when helps document the purpose of your visit."},{"question":"Why does the second home versus investment property distinction matter?","answer":"Depreciation, passive loss treatment, and 1031 exchange eligibility generally apply to property the IRS views as a rental, not a personal residence with occasional rental income. Understanding how your property is classified before buying, renting, or selling helps you plan with fewer surprises."}]
 ---
 
 *By Stephen P. Pryor, CPA, Port Chester accountant providing accounting, tax and advisory services to businesses and individuals throughout New York, New Jersey, Connecticut and across the country.*
@@ -70,3 +71,24 @@ For a lot of owners, the real decision isn't tax optimization, it's how much per
 **Do family members who stay for free count as personal-use days**?Yes, in most cases. Days used by you, your family, or anyone paying less than fair rental value count as personal use, with a narrow exception for family members who pay fair rent and use the home as their primary residence. Keeping a written log of who stayed and when protects your rental classification if the IRS ever questions it.
 
 If you're weighing a second-home purchase, thinking about renting one out for the first time, or trying to sort out how a property you already own should be classified, our team can walk through your use-day count with you and help you plan ahead. [Reach out through our contact page](/contact) and our team will go through your situation with you.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: What is the IRS 14-day rule for a second home?**
+A: If you rent your second home for 14 days or fewer during the tax year, the IRS generally doesn't require you to report that rental income, no matter what you charged. Once you go past 14 rental days, the income is reported and the deduction rules depend on how much you used the property personally.
+
+**Q: Can I deduct a loss if I rent out my second home?**
+A: A loss may be possible only when the property qualifies as a rental under the IRS use test, meaning your personal use stays below the IRS threshold. When personal use is higher, deductions are generally limited to the rental income. Passive activity rules can also apply, so it's wise to review your details with a CPA.
+
+**Q: Does renting my second home make it an investment property for tax purposes?**
+A: It can, but the label on your mortgage doesn't decide it. The IRS looks at personal-use days compared with rental days each year, so the same property may be treated differently from one year to the next depending on how it was actually used.
+
+**Q: Do family members who stay for free count as personal-use days?**
+A: In most cases, yes. Days used by you, your family, or anyone paying less than fair rental value generally count as personal use. There is a narrow exception for a family member who pays fair rent and uses the home as a main residence. A written log of who stayed and when is a helpful habit.
+
+**Q: Do repair and maintenance days count as personal use?**
+A: Days spent mainly on repairs or maintenance generally don't count as personal use, even if family comes along, as long as the work is the main reason for the trip. Keeping notes on what was done and when helps document the purpose of your visit.
+
+**Q: Why does the second home versus investment property distinction matter?**
+A: Depreciation, passive loss treatment, and 1031 exchange eligibility generally apply to property the IRS views as a rental, not a personal residence with occasional rental income. Understanding how your property is classified before buying, renting, or selling helps you plan with fewer surprises.
