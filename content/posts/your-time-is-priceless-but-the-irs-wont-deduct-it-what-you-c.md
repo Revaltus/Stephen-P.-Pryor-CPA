@@ -69,16 +69,6 @@ IRS Publication 526 sets a dollar threshold above which you need written acknowl
 
 For business owners balancing quarterly estimates and payroll deadlines, a simple recordkeeping routine can make this much easier.
 
-## Common Questions
-
-**Can I deduct the value of my time when I volunteer**?No. The IRS does not allow a deduction for the value of services or time donated to a charity, regardless of your normal hourly rate or professional expertise. Only unreimbursed, out-of-pocket costs connected to that volunteer work are deductible.
-
-**Can I deduct mileage for driving to volunteer activities**?Yes. You can deduct actual gas and oil costs directly tied to the volunteer driving, or use the standard charitable mileage rate set out in [IRS Publication 526](https://www.irs.gov/publications/p526). Parking fees and tolls can be added on top of either method.
-
-**Do I need a receipt for every volunteer expense**?For any single expense, yes, keep a receipt or canceled check. If your contributions to one organization reach the threshold in IRS Publication 526, you also need a written acknowledgment from that organization confirming the amount and that you received nothing in return.
-
-**Can my business deduct donated materials or discounted services**?A business can generally deduct the cost basis of materials donated to a qualified charity, but not the retail value or the value of labor performed for free. Details on qualifying organizations and documentation are available through the [IRS Charities and Nonprofits resource hub](https://www.irs.gov/charities-non-profits).
-
 If you volunteer regularly, sit on a nonprofit board, or your construction, real estate, or hospitality business donates materials or space to local causes, it's worth walking through your specific situation with a tax professional who can help you understand what may qualify and what documentation to keep. [Contact our team](/contact) to talk through your volunteer and charitable deductions before you file.
 
 <!-- block: faq-accordion -->
