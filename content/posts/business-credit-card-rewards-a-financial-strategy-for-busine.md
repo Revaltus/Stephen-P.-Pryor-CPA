@@ -15,10 +15,11 @@ secondary_keywords: ["best business credit card for small business taxes", "are 
 canonical_url: https://pryorcpa.com/resources/business-credit-card-rewards-a-financial-strategy-for-busine
 schema_markup: "FAQPage"
 answer_block: "Business credit card rewards earned through spending are generally treated as a rebate and are not taxable income, while sign-up bonuses requiring no spending may be taxable. The right card depends on matching its rewards categories to your actual top expenses, whether that's fuel and materials, recurring vendor payments, or food and beverage distributors."
+faq_block: [{"question":"Are business credit card rewards taxable?","answer":"Generally no. Rewards earned through business spending are treated as a rebate or purchase discount, not income, so they don't need to be reported on your business tax return. Sign-up bonuses that don't require any spending are the exception and may be treated as taxable income, so flag those specifically for your accountant."},{"question":"What's the best business credit card for small business taxes?","answer":"There isn't one universal answer, because it depends on your spending categories. The better question is which card's rewards structure matches where your money actually goes each month, whether that's fuel and materials for a contractor or wholesale food and beverage purchases for a restaurant or pub."},{"question":"How do I record credit card rewards in my bookkeeping?","answer":"Redeemed rewards should reduce the expense category tied to the original purchase, not sit as unrecorded miscellaneous income. Consistent tracking here keeps your monthly financials accurate, makes reconciliation cleaner, and makes tax time faster because your expense totals already reflect what you actually paid."},{"question":"Should I use one card for everything or split spending across multiple cards?","answer":"For most small businesses under a few hundred thousand dollars in annual spend, one primary card matched to your top two or three expense categories is simpler to reconcile than juggling several cards for marginal rewards gains. Once spending scales up, a second card for a distinct category, like fuel for a growing fleet, can start to make sense."}]
 ---
 
 
-*By Stephen P. Pryor, CPA — Port Chester accountant providing accounting, tax and advisory services to businesses and individuals throughout New York, New Jersey, Connecticut and across the country.*
+*By Stephen P. Pryor, CPA, a Port Chester accounting firm providing accounting, tax and advisory services to businesses and individuals throughout New York, New Jersey, and Connecticut.*
 
 If you run a construction company, a rental property portfolio, or a bar in NYC, you've probably wondered the same three things about your business credit card: are the rewards taxable, is this even the right card for how I spend, and how do I keep this from making a mess of my books at tax time. Those questions come up constantly during bookkeeping onboarding and tax planning meetings, and the answers matter more than most owners realize. A credit card rewards program isn't a bonus sitting off to the side of your finances. Used well, it's part of your cash-flow strategy. Used carelessly, it becomes a bookkeeping headache and, in some cases, a tax problem.
 
@@ -57,14 +58,19 @@ Once the tracking is clean, rewards can do real work for your cash flow. A contr
 
 One more thing worth saying plainly: rewards should never be the reason you carry a balance. Interest charges on unpaid balances almost always outweigh whatever cash back or points you earned on the purchase. If a card's rewards structure is tempting you to spend beyond what you'd normally pay off monthly, it's working against you, not for you.
 
-## Common Questions
-
-**Are business credit card rewards taxable**?Generally no. Rewards earned through business spending are treated as a rebate or purchase discount, not income, so they don't need to be reported on your business tax return. Sign-up bonuses that don't require any spending are the exception and may be treated as taxable income, so flag those specifically for your accountant.
-
-**What's the best business credit card for small business taxes**?There isn't one universal answer, because it depends on your spending categories. The better question is which card's rewards structure matches where your money actually goes each month, whether that's fuel and materials for a contractor or wholesale food and beverage purchases for a restaurant.
-
-**How do I record credit card rewards in my bookkeeping**?Redeemed rewards should reduce the expense category tied to the original purchase, not sit as unrecorded miscellaneous income. Consistent tracking here keeps your monthly financials accurate and makes tax time faster.
-
-**Should I use one card for everything or split spending across multiple cards**?For most small businesses under a few hundred thousand dollars in annual spend, one primary card matched to your top two or three expense categories is simpler to reconcile than juggling several cards for marginal rewards gains. Once spending scales up, a second card for a distinct category, like fuel for a growing fleet, can start to make sense.
-
 If you want a second opinion on whether your current card, or your current bookkeeping setup, is actually working for how your business spends, [reach out to our Port Chester office](/contact) and we'll walk through it together.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Are business credit card rewards taxable?**
+A: Generally no. Rewards earned through business spending are treated as a rebate or purchase discount, not income, so they don't need to be reported on your business tax return. Sign-up bonuses that don't require any spending are the exception and may be treated as taxable income, so flag those specifically for your accountant.
+
+**Q: What's the best business credit card for small business taxes?**
+A: There isn't one universal answer, because it depends on your spending categories. The better question is which card's rewards structure matches where your money actually goes each month, whether that's fuel and materials for a contractor or wholesale food and beverage purchases for a restaurant or pub.
+
+**Q: How do I record credit card rewards in my bookkeeping?**
+A: Redeemed rewards should reduce the expense category tied to the original purchase, not sit as unrecorded miscellaneous income. Consistent tracking here keeps your monthly financials accurate, makes reconciliation cleaner, and makes tax time faster because your expense totals already reflect what you actually paid.
+
+**Q: Should I use one card for everything or split spending across multiple cards?**
+A: For most small businesses under a few hundred thousand dollars in annual spend, one primary card matched to your top two or three expense categories is simpler to reconcile than juggling several cards for marginal rewards gains. Once spending scales up, a second card for a distinct category, like fuel for a growing fleet, can start to make sense.

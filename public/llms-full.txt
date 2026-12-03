@@ -3736,6 +3736,706 @@ Stephen Pryor and the team at Stephen P. Pryor, CPA work with construction, real
 
 ## Resources
 
+### DIY tax filing mistakes accountants see contractors make (and how to avoid them)
+URL: /resources/diy-filing-mistakes-accountants-see-taxpayers-make-and-how-t
+
+Tax software is very good at arithmetic. It will total your 1099s correctly every time. What it won't do is ask whether the guy who helped on your last three jobs was really a subcontractor, whether your truck log would hold up, or whether the estimated payment you skipped in September is about to cost you a penalty. Most DIY tax filing mistakes are not math errors. They are judgment calls the software never raises, and contractors in Port Chester and across Westchester run into them more than almost anyone, because the income is irregular, the paperwork is scattered across job sites, and the rules change depending on how you get paid.
+
+Here are the seven errors we see most often in self-prepared returns, and how to catch each one before you file.
+
+## Where software stops and judgment starts
+
+The table below is the short version. The sections after it show what each one looks like on a real contractor's return.
+
+| Mistake | What software does | What to check |
+|---|---|---|
+| Wrong filing status | Accepts your answer | Household, dependents, and spouse's debts |
+| Income on the wrong form | Takes whatever you type | Worker classification, owner pay, other states |
+| Missed deductions and credits | Only finds what you describe | Health insurance, retirement, vehicle, tools |
+| Estimated payments | Calculates once a year | Four deadlines and a safe harbor target |
+| Basis and investment reporting | Imports a number | Stock basis, equipment sales, rentals |
+| 1099 and side income | Asks yes or no | Cash jobs, payment apps, forms you owe others |
+| Amended returns and notices | Offers a form | Whether the fix is right and on time |
+
+## Filing status is a choice, and the software takes your word for it
+
+The interview asks a few questions and then picks a status. It rarely pushes back. Head of household carries a standard deduction thousands of dollars higher than single, so people claim it when they shouldn't, and people who qualify skip it because the question felt confusing. To qualify, you generally must be unmarried, pay more than half the cost of keeping up a home, and have a qualifying person living with you.
+
+Married couples hit a different snag. Filing separately can make sense if one spouse has unpaid back taxes or a messy Schedule C, but it usually costs you credits and deductions. Software won't run both versions side by side and tell you which one wins. A CPA will, and it takes about ten minutes.
+
+**How to catch it:** Run the return under every status you could legitimately use and compare the totals. If the difference is more than a few hundred dollars, ask someone to look at it.
+
+## Income that lands on the wrong form
+
+This one costs contractors the most, because the wrong form changes the tax. Three versions come up again and again.
+
+First, workers. If you pay a helper on a 1099 but you set the hours, supply the tools, and he works only for you, he may be an employee. Misclassification means unpaid payroll tax, and on public works jobs it also pulls in certified payroll and prevailing wage rules. Our [payroll compliance support](/what-we-do/outsourced-accounting/payroll) exists largely for this reason.
+
+Second, your own pay. An S-corp owner who takes only draws and no W-2 salary has a problem the software will not flag. So does a sole proprietor who reports a winter W-2 job and summer Schedule C income without checking that withholding and estimates line up.
+
+Third, state lines. If you bill jobs in Greenwich, Stamford, or northern New Jersey, you may owe a nonresident return in Connecticut or New Jersey on top of your New York return. Software only handles that if you know to ask.
+
+**How to catch it:** List every person you paid and every state you worked in. Then check each against the form it should appear on.
+
+## Deductions and credits the software never asks about
+
+Software finds the deductions you describe. It doesn't know what you forgot to mention. Self-employed contractors commonly leave behind:
+
+- The deduction for self-employed health insurance premiums
+- Half of self-employment tax, deducted on the front of Form 1040
+- The qualified business income deduction, which can reach 20 percent of qualifying business profit
+- Retirement contributions through a SEP IRA or solo 401(k)
+- Vehicle costs, which need a mileage log or actual expense records that hold up
+- Tools, safety gear, and equipment you bought for the business
+
+The retirement piece deserves its own look. A contractor with $90,000 in profit who skips a retirement contribution is paying tax on money that could have been working for him, and our [retirement plan analysis](/what-we-do/advisory/retirement-plan-analysis) compares the plan types before you commit to one. The IRS [credits and deductions page](https://www.irs.gov/credits-deductions) is a decent checklist if you want to scan for gaps yourself.
+
+**How to catch it:** Before you file, read last year's return next to this year's. A deduction that disappeared with no change in your business is a red flag.
+
+## Estimated payments that don't match what you earn
+
+Software calculates your tax once, at the end. Estimated payments are a quarterly habit, and the penalty clock runs on all four deadlines: April 15, June 15, September 15, and January 15.
+
+Here is the math that surprises people. A sole proprietor with $90,000 in net profit owes roughly $12,700 in self-employment tax alone, before any income tax. That is about $3,175 a quarter just for the 15.3 percent self-employment piece. Contractors with a big spring and a slow January often pay nothing until April, and then the penalty arrives with the bill.
+
+The usual safe harbor is paying at least 100 percent of last year's total tax, or 110 percent if your adjusted gross income was over $150,000, or 90 percent of this year's tax. New York has its own estimated payment rules too, so one set of vouchers is not enough.
+
+**How to catch it:** Set the four dates in your calendar in January. After each big job closes, move a percentage of the payment into a separate account the same week.
+
+## Basis and investment reporting nobody double-checks
+
+Basis is what you paid for something, and it decides how much of a sale is taxable. Software imports a number from your brokerage and trusts it. Sometimes that number is blank or wrong, especially for shares transferred between accounts.
+
+Contractors face two bigger basis traps. S-corp owners need to track stock and debt basis every year, because losses can only be deducted up to basis, and Form 7203 asks for it. And when you sell a work truck, excavator, or other equipment you already depreciated or expensed, the gain is often taxed at ordinary rates. The software asks, "Did you sell any business property?" and people click no because the truck was old.
+
+Owners with several entities add another layer. Shawn Wilson, CPA, spends much of his time on multi-entity planning for construction and hospitality owners, and the first thing he checks is whether basis has been tracked from the start.
+
+**How to catch it:** If you sold anything with a serial number or a brokerage ticker, keep the purchase records and ask whether depreciation needs to be recaptured.
+
+## Side income and 1099s that go unreported or unsent
+
+A cash job on a Saturday is income. So is a payment-app transfer from a homeowner whose kitchen you finished. The IRS expects it whether or not a form shows up, and software only asks about the forms you received.
+
+The reverse also happens. You owe a 1099-NEC to subcontractors you paid $600 or more, and the January 31 deadline is easy to miss when you're busy. Collect a W-9 from every sub before the first payment, not after the year ends.
+
+If you did side work next to a W-2 job, both belong on the same return, with Schedule C and self-employment tax applied to the side income. Denise Romano, CPA, regularly works with owner-operated corporations where personal and corporate filings are bundled, and mismatched side income is one of the first things she looks for.
+
+**How to catch it:** Reconcile your bank deposits against reported income. If your deposits are higher than your revenue, the IRS may notice before you do. Clean books make this a five-minute check, which is why our [bookkeeping](/what-we-do/outsourced-accounting/bookkeeping) runs on monthly reconciliation.
+
+## Amended returns and notices handled in the wrong order
+
+Finding a mistake after filing is common, and the fix is often simple. The trouble is that people either ignore it or send in a second return without understanding how the first one is being processed. The IRS [amended return FAQ](https://www.irs.gov/filing/amended-return-frequently-asked-questions) explains Form 1040-X, and the general window is three years from the filing date or two years from the date you paid the tax, whichever is later.
+
+Notices deserve the same care. A common one is an underreporter notice, which shows up when a 1099 doesn't match your return. Most are fixable with a short, well-documented reply, but each has a response deadline printed on it. Replying with a guess or an unrelated explanation makes it worse.
+
+**How to catch it:** Don't file an amended return until someone has confirmed the original was wrong and by how much. Never let a notice sit past its response date.
+
+## When software is fine and when to call a CPA
+
+If you're a W-2 employee with one job and standard deductions, software is fine. Once you have Schedule C income, a subcontractor payroll, an S-corp, a rental, or income in more than one state, a second look pays for itself. Our [personal income tax](/what-we-do/personal-income-tax) work includes exactly that kind of review, and many contractors start with a one-time look at the return they just prepared. You can read more about how we support [Port Chester contractors](/specialties/construction) in particular.
+
+The IRS [filing page](https://www.irs.gov/filing) is a good starting point for the basics. For everything above, bring a person into the loop.
+
+## Common Questions
+
+**Is tax software enough for a self-employed contractor?**
+
+Often not. Software works if your income is simple and you track expenses cleanly. Contractors typically also have 1099 subs, estimated payments, vehicle costs, and sometimes multi-state income. The software will accept your entries but will not tell you what you left out.
+
+**When should I hire a CPA for taxes?**
+
+Hire one when you start an S-corp, hire your first employee or sub, sell equipment, work in a second state, or receive an IRS notice. Any of those events changes the return in ways the interview questions rarely catch.
+
+**Can I fix a return I already filed?**
+
+Yes. Form 1040-X lets you amend, generally within three years of filing. Have the corrected numbers checked first, because a second wrong return can delay a refund or add a notice. A CPA second-opinion review usually takes less time than the amended form itself.
+
+## Get a second set of eyes before you file
+
+If you've already prepared your own return, or you're about to, we'll review it with you before it goes out, and we'll tell you plainly if it looks right. Contact Stephen P. Pryor, CPA in Port Chester at [/contact](/contact) to set up a second-opinion review, an amended return check, or year-round planning built around your jobs.
+
+---
+
+
+### How to Audit Customer Profitability in Your Construction Business
+URL: /resources/how-to-audit-customer-profitability
+
+Most contractors can tell you which job was the biggest last year. Far fewer can tell you which customer actually left money in the bank account. Those are rarely the same answer. A customer who sends $600,000 of work your way can easily earn you less than the one who sends $400,000, once you count the change orders you ate, the retainage you waited on, and the Friday afternoons your project manager spent chasing an approval.
+
+This post walks through a simple customer profitability analysis built for construction businesses. You can do a first pass with the data already sitting in your accounting file.
+
+## Why revenue hides which customers make you money
+
+Revenue is the number everyone watches because it is the easiest one to see. It shows up on the first line of the profit and loss statement, in the bank deposits, and in the way you describe your business at a barbecue. Profit by customer is buried, because a standard P&L lumps every job together.
+
+Construction makes this worse than most industries. Your costs are spread across crews, subs, materials, equipment, insurance, and overhead, and they land on different jobs at different times. A job that looks fine at the signing stage can turn into a loser by month four, and nobody notices until the year-end numbers come in.
+
+If you track costs by job but not by customer, you also miss the pattern. One developer might send you five projects a year, and each one runs a little over. Each job looks like a one-off. Together, they are a trend.
+
+## The hidden costs that never show up on the invoice
+
+Direct job costs (labor, materials, subcontractors) are the easy part. The hidden costs are what turn a decent-looking margin into a thin one. For contractors, they usually fall into five buckets:
+
+- **Unbilled extras.** The owner asks for an extra outlet run or a tile upgrade, you say "sure, no problem," and it never makes it onto a written change order.
+- **Slow payment.** A 75-day payer costs you real money in line-of-credit interest, delayed payroll cushions, and supplier terms you can't use.
+- **Retainage and holdbacks.** Retainage held at 5 to 10 percent of the contract and released months after the work is done ties up cash you already spent.
+- **Rework and callbacks.** Punch-list loops with a picky owner or a disorganized GC can double the labor on the last 10 percent of the job.
+- **Administrative drag.** Pay applications, lien waivers, extra insurance certificates, and for public works customers, certified payroll and prevailing wage reporting all take hours that nobody bills.
+
+Public works deserves a note. Prevailing wage and certified payroll work can be perfectly good business, but only if the bid includes the higher wage rates and the paperwork time. If it doesn't, the customer looks profitable on the estimate and loses money in the field.
+
+The [AICPA & CIMA management accounting resources](https://www.aicpa-cima.com/resources/landing/management-accounting) are a good place to read more on how cost allocation works. For a contractor, though, the practical version is simpler: add the hidden costs back to each customer and see what's left.
+
+## A margin-by-customer walkthrough
+
+Here is how it works with a made-up but realistic example. Say a Port Chester contractor with $1.3 million in annual revenue works for three main customers: a repeat general contractor on residential remodels in Westchester, a developer building a small multifamily project, and a smaller GC who keeps coming back.
+
+Start with revenue by customer. Subtract the direct job costs. Then subtract the hidden costs you can reasonably estimate from your job files and your calendar.
+
+| Customer | Revenue | Direct job costs | Hidden costs | True profit | True margin |
+|---|---|---|---|---|---|
+| Repeat remodel GC | $400,000 | $290,000 | $12,000 | $98,000 | 24.5% |
+| Multifamily developer | $600,000 | $498,000 | $54,000 | $48,000 | 8.0% |
+| Smaller GC | $300,000 | $282,000 | $33,000 | -$15,000 | -5.0% |
+| **Total** | **$1,300,000** | **$1,070,000** | **$99,000** | **$131,000** | **10.1%** |
+
+Look at what the table says. The remodel GC is 31 percent of revenue and about 75 percent of profit. The developer is the biggest customer by far and earns an 8 percent margin, which leaves almost no room for a bad month. The smaller GC loses $15,000 a year, and that is before counting the stress.
+
+The hidden costs on the developer's line break down roughly like this: $30,000 of change-order work never billed, $12,000 in carrying cost from slow payment and retainage, and $12,000 in project manager time on pay applications and revisions. None of those numbers were visible on a standard P&L.
+
+## Sorting customers into the good, the bad, and the ugly
+
+Once you have a margin for each customer, sorting them is the easy part.
+
+**The good** have healthy margins, pay within 30 days, and send repeat work. In our example, that is the remodel GC. These are the customers you protect, schedule first, and call before they call you.
+
+**The bad** have thin margins, but the problem is fixable. The developer is the classic case. The work is steady and the relationship is solid, but the terms are leaking money. If you had billed that $30,000 of change orders, profit on the job would have gone from $48,000 to $78,000. Bad customers get repriced or put on tighter terms.
+
+**The ugly** are net drains. Margin is negative or close to it, payment is slow, and the work ties up crews that could be earning more elsewhere. The smaller GC is the example. The goal is to fix the terms or exit.
+
+This sorting has a second payoff. Once you know where your profit comes from, staffing decisions get easier. If the remodel GC generates three-quarters of your profit, you know which customer to hire the next carpenter for, and which customer's schedule should never be squeezed by a bigger, lower-margin job.
+
+## Red flags to watch for in your own job files
+
+You can spot most problem customers before you run a single formula. Look for these:
+
+- Change orders that are discussed by text message but not signed
+- Invoices consistently paid 60 or more days after the due date
+- Estimates that were revised downward after award, with the scope left the same
+- Jobs that repeatedly finish over budget on labor hours
+- A pay application process that requires three revisions every month
+- A customer who accounts for more than 40 percent of revenue (one lost job can break your cash flow)
+- Jobs where the final 5 to 10 percent takes a third of the schedule
+
+If three or more of these ring true for one customer, that customer deserves a line-by-line margin check before the next bid goes out.
+
+## How to run the analysis in your own books
+
+You don't need special software. You need clean books and a consistent habit. Here is the sequence.
+
+1. **Tag every invoice and bill by customer and job.** In QuickBooks, that usually means customer and sub-customer (job) structure, plus classes for overhead.
+2. **Reconcile monthly.** A margin report is only as good as the underlying bank and credit card reconciliation. If a $14,000 supplier bill is sitting uncoded, the report will lie to you.
+3. **Pull job profitability by customer** for the last 12 to 24 months.
+4. **Add the hidden costs.** Use your accounts receivable aging for payment delays, your change order log for unbilled work, and a quick estimate of staff hours for admin drag.
+5. **Rank by profit dollars and by margin.** Both matter. A small customer with a 30 percent margin can be worth more than a big one at 6 percent.
+
+This is the kind of thing our [bookkeeping service](/what-we-do/outsourced-accounting/bookkeeping) is built around, with monthly reconciliation and job-level coding for contractors included in one fixed monthly fee. Because you also have secure online access to your financial data, you can check the numbers between meetings instead of waiting for a report.
+
+## Reprice first, offboard second
+
+Not every unprofitable customer needs to go. Most can be fixed, and fixing is usually cheaper than replacing them.
+
+**Reprice or retighten terms when:**
+
+- The customer is steady and pays eventually
+- The problem is mostly process, such as unsigned change orders
+- A modest price increase or deposit would bring the margin to 12 to 15 percent
+
+For the developer in our example, the costs total $552,000. To earn a 15 percent margin on the same work, the price would need to rise about 8 percent. That is a real conversation, but it is a lot easier than finding a new $600,000 customer. A written change order policy, a 10 percent deposit, and net-15 terms on extras can do some of that work without touching the base price.
+
+**Offboard when:**
+
+- The margin is negative even after repricing
+- The customer refuses written change orders or reasonable payment terms
+- The work consistently takes crews away from your better customers
+- The relationship costs you more in stress and cash than it earns
+
+With the smaller GC, a good first move is a short, direct conversation: new terms, new pricing, or a graceful goodbye. Declining their next bid is often the best raise you can give yourself. For a deeper look at how to have that conversation, see our post on [how contractors can fire unprofitable customers](/resources/its-not-you-its-your-margins-how-to-break-up-with-unprofitab).
+
+One caution. Don't drop a customer the same quarter you run the numbers. Check that the data is clean, confirm the hidden costs are real, and make sure your cash flow can handle the revenue gap while you replace it.
+
+## Where advisory support fits
+
+The first pass is a spreadsheet exercise. The harder part is deciding what to do with the answer: how much to raise prices, which customers to chase, whether to hire, and how a change in your customer mix affects your tax picture and your estimated payments.
+
+That is where our [advisory services](/what-we-do/advisory) come in. We look at your job costs, payment timing, and payroll by customer, then help you set pricing and terms that fit how your business actually runs. For contractors across Westchester and Fairfield County, the answer often starts with the same three questions: who pays on time, who changes the scope, and who is worth the next crew hire.
+
+## Common Questions
+
+**How often should a contractor run a customer profitability analysis?**
+
+Once a year at minimum, and ideally every quarter if you have more than a handful of recurring customers. A quarterly check catches slow-payment and change-order problems while they are still small. Run it again any time you plan to raise prices, bid on a large job, or add crew.
+
+**What is a good profit margin by customer for a construction company?**
+
+It depends on the trade and the job type, but many small contractors aim for a net margin per customer of roughly 10 to 15 percent after hidden costs. Anything consistently under 5 percent is a warning sign. Anything negative is a customer you are paying to work for.
+
+**Can I run a customer profitability report in QuickBooks?**
+
+Yes, if your income and expenses are coded by customer and job. QuickBooks has profitability reports by customer, but they are only as accurate as your coding and reconciliations. Hidden costs like unbilled change orders and slow-pay carrying costs usually need to be added manually or through a spreadsheet.
+
+## Find out which customers pay you
+
+If you want a clear answer on which customers are building your business and which are quietly draining it, we can run a customer profitability review with you. We start with your existing books, learn how your jobs and billing really work, and walk you through the results in plain English. [Contact our Port Chester office](/contact) to set up a review.
+
+---
+
+
+### Upskilling Employees in a Labor Shortage: Why Contractors Should Train the Crew They Have
+URL: /resources/stop-competing-for-scarce-talent-why-upskilling-your-current
+
+If you run a construction company in Port Chester, you already know how the hiring market feels. You post for an experienced carpenter or a foreman, you get three résumés in a month, and one of them takes a better offer before you can call back. Meanwhile, your best people are working overtime to cover the gap, and the overtime is quietly eating the margin on the job you just won.
+
+There is another option that gets less attention: train the people you already have. Upskilling employees in a labor shortage is not a feel-good HR program. It is a financial decision, and the numbers often favor it. This post walks through the math, the tax treatment, and a simple way to tell whether it is paying off.
+
+## Why hiring your way out of a shortage costs more than the job posting
+
+The sticker price of a hire is easy to see. The real price is not.
+
+When you bring in an experienced carpenter from outside, you pay for the search, whether that is job board fees, your own time, or a recruiter. Then you pay for the ramp-up. Even a skilled tradesperson needs weeks to learn how your crew runs, which suppliers you use, how you want jobs documented, and what your standards look like on a finish. During those weeks, productivity is lower and someone else is supervising.
+
+Then there is the pay problem. A new hire has to be offered the market rate, which in the New York metro area is often higher than what your current crew earns. That can create friction with the people who have been loyal to you for years. It is a common way for a company to lose one good employee while trying to add another.
+
+A loyal laborer who has been on your sites for three years already knows your people, your jobs, and your habits. What that person may lack is a specific credential or skill. That gap is much cheaper to close than a vacancy.
+
+## What the math looks like for a Port Chester contractor
+
+Here is an illustration. The numbers are assumptions, so swap in your own. Say you need a lead carpenter and the going salary is about $90,000. You can recruit one from outside, or you can move a $30-an-hour laborer on your crew into that role over six months.
+
+| One-time cost | Recruit externally | Upskill a current employee |
+|---|---|---|
+| Agency fee (15% of $90,000) | $13,500 | $0 |
+| Ramp-up and lost productivity | $6,000 | $3,000 (supervised on-the-job time) |
+| Safety certifications and site-specific training | $1,500 | $0 |
+| Courses and trade training | $0 | $5,250 |
+| Paid class time (80 hours at $30) | $0 | $2,400 |
+| **Total one-time cost** | **$21,000** | **$10,650** |
+
+The raise is a separate question. If you promote your laborer, you might add $6 an hour, which is about $12,480 over a 2,080-hour year. But you would pay the market wage to an outside hire too, so the comparison that matters is the one-time cost. In this example, upskilling costs about half as much, and it starts with someone who already knows your business.
+
+Now add retention. If losing one crew member costs you roughly $20,000 to replace, then keeping two people over the next three years covers the cost of training both of them. People tend to stay where they are being invested in. A foreman who has watched a coworker get trained and promoted is less likely to answer a recruiter's call.
+
+For more on planning payroll and hiring decisions before wages move, see our post on [labor market tax strategy for small businesses](/resources/the-labor-market-is-rebalancing-5-tax-and-cash-flow-moves-sm).
+
+## How training costs are treated for tax purposes
+
+This is the part most HR vendors skip, and it is where a CPA earns the conversation. There are two main tax paths, and they work differently.
+
+**Training that keeps or improves skills in a current job.** Courses that sharpen what an employee already does, such as an OSHA 30 course, a lift or equipment certification, or estimating software training, are generally deductible as ordinary business expenses. The cost goes on your books and reduces your taxable income. The employee owes nothing on it.
+
+**Educational assistance under a written plan.** An employer-provided educational assistance program under Section 127 of the tax code lets you give each employee up to $5,250 a year toward education without it counting as taxable wages. The education does not have to be tied to the employee's current job, so it can cover coursework that moves someone into a new role. Because the benefit is excluded from wages, you also skip payroll tax on it. On $5,250, that saves about $400 in employer FICA.
+
+A few conditions apply:
+
+- The plan has to be in writing, and employees have to know about it.
+- It cannot favor owners or highly compensated employees. Benefits to owners with more than a 5 percent stake are tightly limited.
+- Employees cannot be given a choice between the benefit and cash.
+- It covers employees, not 1099 subcontractors.
+
+The rules around what counts, and the dollar limits, are updated from time to time. The [IRS Small Business and Self-Employed Tax Center](https://www.irs.gov/businesses/small-businesses-self-employed) is a good place to check current guidance, and we confirm the details with you before a plan goes into place.
+
+Two more practical notes. First, wages you pay while someone sits in class are deductible compensation like any other wages. Second, if you ask employees to repay training costs when they leave early, have an employment attorney review that agreement before you use it. Those arrangements can create problems you do not want.
+
+## What changes on prevailing wage and public works jobs
+
+If any of your work is on public contracts, upskilling comes with a compliance side that a generic training article will not mention.
+
+On prevailing wage jobs, the rate you owe depends on how a worker is classified. Move a laborer into a carpenter role and the required hourly rate and benefit supplements may change on those projects. Your certified payroll reports have to show the correct classification and rate for every hour worked. In New York, apprentices generally need to be enrolled in a registered apprenticeship program to be paid apprentice rates on public works. A trainee who is not registered may need to be paid the full journeyman rate.
+
+None of that means you should skip training. It means the promotion date, the classification, and the paperwork should line up before the first hour is billed. Our [payroll compliance services](/what-we-do/outsourced-accounting/payroll) include certified payroll and prevailing wage support for contractors, and our team handles payroll tax filings across New York, New Jersey, and Connecticut. Nicholas Vergara works with seasonal employers on this kind of payroll question, which fits construction, where crews swell in spring and thin out in winter.
+
+## Pick one skill gap and one person to start
+
+You do not need a company-wide academy. You need one gap and one person.
+
+Start by asking where the shortage hurts most. Is it a foreman who can run a job without you on site? Someone who can read plans and do takeoffs? A licensed or certified person required to pull a certain type of work? Pick the single role where the lack of skill is costing you the most in overtime, delays, or turned-down bids.
+
+Then look at your current crew for someone with the attitude and the track record. Reliability matters more than raw skill here, because skill is what you are paying to build. Sit down with that person, tell them what you see, and ask what they want. A training plan only works if the employee wants the destination.
+
+From there, put numbers on the plan:
+
+1. **Set a budget.** A workable starting range is 1 to 2 percent of annual payroll. On a $1.2 million payroll, that is $12,000 to $24,000 a year.
+2. **Write the plan down.** If you want the Section 127 treatment, a short written program is required.
+3. **Set the timeline.** Decide when the employee finishes, when the new classification starts, and what the new pay will be.
+4. **Schedule the paperwork.** Make sure payroll, workers' comp class codes, and any certified payroll reporting reflect the change.
+
+If you are also weighing retirement benefits as a way to keep your crew, our post on the [safe harbor 401(k) deadline for contractors](/resources/the-safe-harbor-401-k-deadline-business-owners-often-miss-wh) covers the timing.
+
+## How to tell whether training is paying off
+
+Most owners never measure this, so the program either survives on gut feeling or gets cut at the first slow month. A few numbers settle the question.
+
+- **Overtime hours.** Compare overtime on the crew before and after the new skill is in place. If a trained foreman lets you cut 15 overtime hours a week at time-and-a-half, that is real money.
+- **Job margin.** Look at gross margin on jobs where the trained employee ran the work versus similar earlier jobs. Better scheduling and less rework show up here.
+- **Retention.** Track how many crew members you have kept year over year and what each departure used to cost you.
+- **Revenue you could take.** Count the bids you can now accept because someone on staff can do the work.
+
+This is easier when your books are set up for it. Code training costs to their own account, and tag labor and job costs by project so you can see profitability by job. That is how bookkeeping built around job costing turns a vague hunch into a clear before-and-after picture. It also helps when you are deciding which customers and jobs are worth the crew time, a topic we cover in our post on [firing unprofitable customers](/resources/its-not-you-its-your-margins-how-to-break-up-with-unprofitab).
+
+## Common Questions
+
+**Are employee training costs tax deductible for a construction company?**
+
+Yes, in most cases. Training that maintains or improves skills in an employee's current role is generally deductible as an ordinary business expense. Wages paid during class time are deductible too. Education that moves someone into a new role can also qualify under a written Section 127 plan, which allows up to $5,250 per employee per year tax-free.
+
+**Can I offer educational assistance to myself as the owner?**
+
+Only in a limited way. Section 127 plans cannot favor owners or highly compensated employees, and owners with more than a 5 percent stake face a cap on the share of benefits they can receive. Many small contractors use the plan for the crew and handle their own training as a regular business deduction. We review which route fits before you start.
+
+**How much should a small contractor budget for upskilling?**
+
+A reasonable starting point is 1 to 2 percent of annual payroll. A company with a $900,000 payroll would set aside roughly $9,000 to $18,000 a year. Spend it on the one or two roles where the skill gap costs you the most, then measure the change in overtime and job margin before you expand.
+
+**Does training an employee affect prevailing wage reporting?**
+
+It can. A new classification can change the wage and benefit rate you owe on public works jobs, and apprentices in New York generally need to be in a registered program to be paid apprentice rates. Certified payroll reports must show the correct classification, so confirm the details before the change takes effect.
+
+## Talk through the numbers before you post the next job
+
+If you are weighing a hire against a training plan, we can run the real figures for your company: what each path costs, how it is treated for tax, and what it does to payroll and certified reporting. We work with construction owners in Port Chester and across the tri-state area, and the conversation starts with how your crews actually work. [Reach out through our contact page](/contact) and we will sit down with your numbers.
+
+---
+
+
+### Zero-Based Budgeting for Contractors: Give Every Dollar a Job Before the Month Begins
+URL: /resources/zero-based-budgeting-in-an-inflationary-economy-why-every-do
+
+Every contractor in Port Chester knows the feeling of opening a supplier invoice and wondering when the number changed. Lumber moved, the insurance renewal jumped, diesel crept up again, and the budget you built in January still shows last year's prices. Zero-based budgeting fixes that by throwing out the old numbers and giving every dollar of expected cash a job before the month starts.
+
+This is how it works for a construction business, how to build one in an afternoon, and why it ties directly to your tax strategy.
+
+## Why last year's budget fails when material and insurance costs keep moving
+
+Most budgets are built by taking last year's spending and adding a few percent. That approach assumes costs rise evenly, and they don't. Your fuel line might climb 12 percent while your workers' comp premium jumps 20 and your phone bill stays flat. A blanket 4 percent bump hides all of that.
+
+The bigger problem is that a carried-forward budget treats every old expense as justified. A software subscription nobody opens, a second storage unit, a vendor who raised prices twice: they all ride along because they were there last year. When prices are climbing, those small leaks add up faster. The [Federal Reserve's monetary policy page](https://www.federalreserve.gov/monetarypolicy.htm) explains how the central bank approaches inflation, but you don't need to forecast interest rates to run a better business. You just need to know what you will spend this month and why.
+
+Construction makes the issue sharper because your cash arrives in lumps. A progress billing lands on the 15th, retainage on a finished job shows up 60 days late, and a slow February follows a busy December. A budget based on averages doesn't survive that.
+
+## How zero-based budgeting works on a contractor's books
+
+The rule is simple: income minus assigned spending equals zero. You start with the cash you realistically expect to collect this month, then assign every dollar to a category until nothing is left unassigned. That includes savings, taxes, owner pay, and a cash cushion. Zero doesn't mean you spend everything. It means nothing is left without a purpose.
+
+Two details matter for contractors.
+
+**Start with cash you can count on, not revenue you've booked.** A $90,000 contract is not $90,000 in the account. Use the draw schedule, the invoices already sent, and the retainage you expect to be released. If a customer pays slowly, budget for the date they usually pay, not the date the contract says.
+
+**Budget by job where you can.** Materials, subcontractors, and field labor belong to specific projects. Overhead belongs to the business. Keeping those separate shows you which jobs are paying for the truck, the insurance, and the office.
+
+## Build your zero-based budget in five steps
+
+Here is a version a small remodeling or specialty contractor with a crew of six can finish in about an hour. The figures below are an illustration, not a benchmark.
+
+**Step 1: List expected cash in.** Count signed draws, invoices already out, and any retainage due. Leave out anything that is only a hope.
+
+**Step 2: Fill in the fixed commitments first.** These include payroll and payroll taxes, insurance, loan payments, and equipment leases. They get paid no matter what.
+
+**Step 3: Assign the job-driven costs.** Look at the work scheduled for the month. Estimate materials and subcontractor payments at today's prices, not the prices in the original bid.
+
+**Step 4: Set aside the money that is easy to forget.** Estimated tax payments, retirement contributions, and a cash buffer all go on the list before owner pay does.
+
+**Step 5: Assign the rest, down to zero.** If $2,000 is unassigned, give it a job: more buffer, a faster equipment payoff, or a larger retirement contribution.
+
+| Category | Monthly amount |
+|---|---|
+| Expected cash in | $62,000 |
+| Field payroll and payroll taxes | $18,000 |
+| Materials for active jobs | $14,000 |
+| Subcontractors | $9,000 |
+| Fuel, truck costs, tools | $3,500 |
+| Insurance (general liability, workers' comp, auto) | $3,500 |
+| Office, software, phones | $1,500 |
+| Tax reserve for estimated payments | $4,500 |
+| Owner pay | $6,000 |
+| Retirement contribution | $1,000 |
+| Cash buffer | $1,000 |
+| **Total assigned** | **$62,000** |
+
+Notice what the table shows. The tax reserve and the retirement contribution sit alongside the lumber order. They are treated as bills, because they are.
+
+## Use job costing to keep every line honest
+
+A zero-based budget is only as good as the numbers feeding it. If you guess that materials will run $14,000 and the actual figure is $19,000, the plan collapses by the 20th.
+
+That is where job costing comes in. When your bookkeeping tracks materials, labor, and subcontractor costs by project, you can see what a kitchen remodel really cost last quarter, compared with what you bid. Those actuals become next month's starting estimates. If a framing package has gone up 15 percent since your last bid, you will see it in the books before it eats the margin on the next three jobs.
+
+The same visibility helps you decide which customers and vendors deserve a conversation. If a job keeps running over, the budget tells you early. Our post on [how contractors can fire unprofitable customers and renegotiate vendor contracts](/resources/its-not-you-its-your-margins-how-to-break-up-with-unprofitab) covers what to do when the numbers say a relationship isn't paying.
+
+This is also why our bookkeeping, payroll compliance, and tax work come bundled for one fixed monthly fee. When the same team reconciles your accounts, runs certified payroll, and prepares your return, the budget isn't built on stale data.
+
+## Connect the budget to your tax strategy
+
+This is the part most budgeting articles skip, and it is where a CPA's view changes the outcome.
+
+**Estimated payments become a monthly line, not a quarterly shock.** If you are a sole proprietor, partner, or S corporation owner, federal estimated payments are generally due in April, June, September, and January. The [IRS small business and self-employed resources](https://www.irs.gov/businesses/small-businesses-self-employed) outline the rules. When you set aside a fixed amount from each month's cash, a $9,000 payment in September is already sitting in an account. A common safe harbor is paying at least 100 percent of last year's tax (110 percent for higher earners) or 90 percent of this year's. A projection tells us which one fits your situation, and it often differs in a year when your revenue has shifted.
+
+**Deductible spending gets sorted from non-deductible spending.** Truck expenses, tools, job materials, and insurance premiums are business costs. Owner draws are not an expense for a sole proprietor or LLC. If you run an S corporation, your pay has to come through payroll at a reasonable salary. Zero-based budgeting forces that distinction onto the page, so you stop treating a draw as an expense when you estimate profit.
+
+**Retirement contributions get funded on purpose.** A SEP IRA, solo 401(k), SIMPLE IRA, or a defined benefit plan can lower taxable income while you build savings. Many owners skip them because nothing is left at year-end. When the contribution is a monthly line, it happens. Our [tax team](/what-we-do/outsourced-accounting/tax) can model how much to contribute based on your actual profit instead of last year's.
+
+**Equipment purchases get timed.** If a new truck or excavator is on your radar, you will see the cash impact in the budget and can talk through the tax treatment before you sign, not after.
+
+## Build a monthly routine that fits a busy season
+
+Don't try to rebuild everything in one weekend. A short routine works better than a perfect spreadsheet that you abandon in March.
+
+1. **Day one of the month:** Update expected cash in and re-price the largest cost lines, which are payroll, materials, and subcontractors.
+2. **Mid-month:** Compare actual spending to the plan. If you are over in one category, take it from another or from the buffer. Don't ignore it.
+3. **Month end:** Reconcile accounts, review job costs, and note which prices moved.
+4. **Each quarter:** Check the tax reserve against a projection, and adjust before the estimated payment is due.
+
+Seasonality needs its own attention. If winter slows your exterior work, your January and February budgets should start from a smaller cash-in number and draw on a buffer you built in October. Our [cash management advisory](/what-we-do/advisory/cash-management) is built around this kind of rolling forecast, with regular check-ins on trends and seasonal dips. Shawn Wilson, CPA, works with construction owners on exactly this kind of multi-entity cash flow planning when a business and its related entities share money.
+
+## What to do with the cash you free up
+
+A first pass at zero-based budgeting usually turns up money. It might be $300 a month in unused subscriptions, a vendor you can re-bid, or a credit card with fees that outweigh its rewards. Give that cash a job right away, or it disappears again.
+
+For most owners the order is simple. Build the buffer to cover at least one month of fixed costs. Then pay down high-interest debt, and then increase the retirement contribution. Each step also improves your tax position, since interest, retirement deferrals, and timing all show up on the return.
+
+## Common Questions
+
+**Is zero-based budgeting too much work for a small contractor?**
+
+The first build takes one to two hours. After that, the monthly update is about 30 minutes, because you are adjusting known categories, not starting from scratch. If your books are current and coded by job, it is faster. If they are not, cleaning them up is the real first step.
+
+**How is a zero-based budget different from a regular budget?**
+
+A regular budget starts with last year's spending and adjusts it. A zero-based budget starts from zero every month and requires each expense to be justified against expected cash. During inflation, that matters because it re-prices every line at current costs instead of carrying old assumptions forward.
+
+**Should I include taxes in my zero-based budget?**
+
+Yes. Estimated tax payments and retirement contributions belong in the budget as fixed monthly lines. A CPA can calculate the right amount from a tax projection, so you aren't guessing. That avoids a large September or January payment that competes with payroll and material orders.
+
+**Does this work for household budgets too?**
+
+Yes. The method is the same: start with expected income, assign every dollar, and include taxes, savings, and a buffer. For contractors and other owners, the personal and business budgets should be built together, since owner pay connects them.
+
+## Get a budget built on your real numbers
+
+If you are a contractor in Port Chester or anywhere in the tri-state area and want help building a zero-based budget that matches your jobs and your tax picture, we can walk through it with you. [Contact Stephen P. Pryor, CPA](/contact) to set up a budget review and tax planning conversation.
+
+---
+
+
+### Labor Market Tax Strategy for Port Chester Contractors: Plan Payroll and Credits Before Wages Move
+URL: /resources/the-labor-market-is-rebalancing-5-tax-and-cash-flow-moves-sm
+
+A few years ago, a contractor who needed a framer or a laborer took the first person who called back and paid whatever it took. Lately the tone at the kitchen table has changed. Résumés come in faster, offers sit longer before someone turns them down, and the panic raises have slowed. Labor supply and demand are moving closer to balance, and that shift changes your tax and cash flow picture whether or not you hire anyone this year.
+
+The owners who keep more of what they earn in this kind of market are the ones who adjust early. They price overtime against a new hire, claim credits before the paperwork window closes, clean up worker classification, and budget payroll as a real cash flow line. Here is how that looks for a construction company in Port Chester and the surrounding towns.
+
+## What a rebalancing labor market changes for a contractor
+
+When workers are scarce, you pay for speed. You approve overtime without a second thought, you bid up wages to keep a crew from walking, and you lean on 1099 subs because they are available this week. Those choices keep jobs moving, but they are expensive, and a lot of the cost is hidden in places like overtime premiums, payroll taxes, and workers' comp.
+
+When the market loosens, you get options back. You can hire instead of stretching your current crew. You can be pickier about who joins. You can also step back and ask whether the shortcuts you took during the squeeze are still worth the risk. A tax strategy built for a tight market and one built for a balanced market are not the same plan, and your books should show which one you are living in. The [SBA's guide to hiring and managing employees](https://www.sba.gov/business-guide/manage-your-business/hire-manage-employees) covers the basics of what an employer takes on, and the rest of this post covers what that means for your numbers.
+
+## Price overtime against a new hire before busy season
+
+Overtime feels free because no one new has to be onboarded. It is not free. Every overtime hour is paid at time and a half, and payroll tax and workers' comp ride on top of it.
+
+Here is an illustrative comparison. Say your lead carpenter earns $35 an hour and works 10 overtime hours a week for 26 weeks, which is 260 hours. A new hire at $32 an hour could cover that same work at straight time.
+
+| | Overtime hour, existing carpenter | Straight-time hour, new hire |
+|---|---|---|
+| Hourly wage | $52.50 | $32.00 |
+| Employer Social Security and Medicare (7.65%) | $4.02 | $2.45 |
+| Cost per hour before insurance and benefits | $56.52 | $34.45 |
+
+The gap is $22.07 an hour, or about $5,738 over those 260 hours. Workers' comp and unemployment insurance add to both columns, and a new hire adds onboarding time and possibly benefits. The real question is whether your backlog supports 40 hours a week for the new person, because an idle hour costs you the full $34.45.
+
+That is why we look at your job schedule next to your payroll register. If the backlog runs through the fall, a hire probably pays for itself. If it ends in six weeks, overtime may still be the cheaper path. Your own wage rates will change the math, but the exercise is the same.
+
+## Claim hiring credits before the paperwork window closes
+
+The Work Opportunity Tax Credit is the hiring credit most small contractors have heard of and few actually claim. For an eligible hire from a targeted group, the credit is generally 40 percent of the first $6,000 in wages once the employee has worked 400 hours, which is up to $2,400. It drops to 25 percent, or $1,500, for employees who work between 120 and 399 hours. Certain veteran categories carry a higher cap, up to $9,600.
+
+The catch is timing. You generally must submit Form 8850 to your state workforce agency within 28 days of the employee's start date. Miss that window and the credit is gone, even if the person qualifies. You claim the credit on Form 5884 with your business return.
+
+Two cautions. First, Congress has authorized this credit in limited windows before, so we confirm it is available for your hire date rather than assuming it is. Second, you have to ask the screening questions at the time of hire, not in March. A one-page screening step in your hiring packet costs nothing and can return $1,500 to $2,400 on each qualifying hire. Hire a crew of four in the spring, and that is real money for an hour of paperwork.
+
+## Settle worker classification while you have room to choose
+
+During the squeeze, many contractors bring in people on 1099s because it is fast. In a balanced market, that choice deserves a second look. New York presumes that a worker on a construction job is an employee unless you can meet a strict test under the Construction Industry Fair Play Act, and misclassification can bring back payroll taxes, unemployment insurance contributions, penalties, and workers' comp exposure.
+
+Here is a simple example. A laborer who works only for you, uses your tools, and takes direction from your foreman every day looks like an employee, even if he signed a 1099 agreement. A licensed sub who carries his own insurance, bids his own jobs, and works for three other builders is different.
+
+Now is a good time to sort each person into the right bucket. Convert the ones who are really employees, collect certificates of insurance and W-9s from the true subs, and put it all in your files. Our payroll team, including Nicholas Vergara, who handles payroll compliance for employers with seasonal and multi-location workforces, can help you document the decision. If you work on public jobs, the stakes are higher. [Payroll compliance support](/what-we-do/outsourced-accounting/payroll) covers certified payroll and prevailing wage reporting, and a misclassified worker on a public works contract creates a problem on two fronts.
+
+## Budget payroll as a cash flow line, not a surprise
+
+A balanced labor market does not mean wages stop rising. It means they rise more predictably, and you can plan for them. Contractors who get hurt are the ones who bid a job in January and find out in July that labor cost more than the estimate.
+
+A workable payroll budget for a construction company includes four things:
+
+- Gross wages by crew or job, including expected overtime
+- Employer payroll taxes, workers' comp, and unemployment insurance, so you see loaded cost and not just the hourly rate
+- Prevailing wage rate changes on public jobs, since the published schedules are updated on a set cycle
+- A rolling 13-week cash forecast that shows when payroll hits your account compared with when owners pay you
+
+That last item matters most. Construction cash flow is lumpy. You fund payroll every week, but progress payments and retainage arrive on someone else's schedule. If you run payroll on Friday and the draw lands the following Wednesday, the gap needs to be covered on purpose. Our [cash management work](/what-we-do/advisory/cash-management) is built around exactly this kind of forecasting, and it ties into your job costing so you can see whether a given project is making money after labor.
+
+If you want to push this a step further, review your pricing too. The article on [firing unprofitable customers](/resources/its-not-you-its-your-margins-how-to-break-up-with-unprofitab) walks through how a contractor can reprice work when labor cost no longer fits the old rate.
+
+## Use retention benefits to keep the crew you trained
+
+The cheapest worker to replace is the one you never lose. In a tight market, you may have raised hourly rates to keep people. In a balanced market, a retirement plan match or a modest bonus structure can hold a crew together with better tax treatment than a pure wage increase.
+
+A safe harbor 401(k) with an employer match, for example, is deductible to the company and gives your best people a reason to stay for years. The notice timing is strict, and the decisions are easier in the summer than in December, so read our post on the [safe harbor 401(k) deadline for contractors](/resources/the-safe-harbor-401-k-deadline-business-owners-often-miss-wh) before you commit. Shawn Wilson, CPA, also helps owners who run more than one entity coordinate plan design across a construction company and a related real estate or equipment entity, so the deduction lands where it does the most good.
+
+Bonuses deserve the same attention. Supplemental wages have withholding rules, and a company truck used personally creates taxable income for the employee. Our [year-end payroll checklist for construction companies](/resources/year-end-payroll-traps-how-to-handle-bonuses-company-cars-an) covers both before they become W-2 corrections.
+
+## Common Questions
+
+**What is a labor market tax strategy for a small business?**
+
+It is a plan that connects hiring, wages, and worker classification to your tax return and cash flow. In practice, that means comparing overtime against new hires, claiming credits like the Work Opportunity Tax Credit at the time of hire, and budgeting payroll with all employer costs included. The goal is fewer surprises in April and fewer cash gaps on Fridays.
+
+**How much is the Work Opportunity Tax Credit worth?**
+
+For most eligible hires, it is up to $2,400 per person, which is 40 percent of the first $6,000 in wages after 400 hours worked. Employees who work 120 to 399 hours generate 25 percent, or $1,500. Certain veterans can reach $9,600. You must file Form 8850 within 28 days of the start date, and the credit's authorization has to be confirmed for the year of hire.
+
+**Should a contractor hire or pay overtime?**
+
+Compare the loaded cost per hour of each option, then check your backlog. In our example, an overtime hour costs about $56.52 and a new hire's straight-time hour costs about $34.45 before insurance and benefits. The new hire only wins if you can keep that person busy, so the answer depends on how many weeks of signed work you have.
+
+**Can I pay my crew as 1099 contractors to save money?**
+
+Only if they truly run independent businesses. New York presumes construction workers are employees unless you meet a strict test, and misclassification can bring back payroll taxes, penalties, and workers' comp liability. If someone works only for you, on your schedule, with your tools, plan to put that person on payroll.
+
+## Talk to a Port Chester CPA about your payroll plan
+
+If you run a construction company in Port Chester or anywhere in the tri-state area and you want to know whether to hire, which credits you qualify for, and how payroll fits into your cash forecast, we are happy to sit down and look at your actual numbers. Our fixed monthly fee bundles bookkeeping, payroll compliance, and tax, so these questions get answered during the year, not after it. [Contact Stephen P. Pryor, CPA](/contact) to schedule a conversation.
+
+---
+
+
+### Year-End Payroll Checklist for Construction Companies: Bonuses, Company Trucks, and W-2 Prep
+URL: /resources/year-end-payroll-traps-how-to-handle-bonuses-company-cars-an
+
+Most contractors don't find a payroll mistake in November. They find it in late January, when a W-2 comes back wrong, a foreman's bonus was withheld at the wrong rate, and the company truck that was supposed to be "just for work" turns out to have 9,000 personal miles on it. By then the year is closed, the forms are due, and every fix costs more.
+
+November is the last comfortable window. Payroll is still open for the year, so you can change withholding, document vehicle use, and clean up employee records without amending anything. This is a practical year-end payroll checklist for construction companies, built around the three spots where we see the most trouble: bonuses, company vehicles, and W-2 data.
+
+## Why November is the cheap month to fix payroll
+
+A payroll error caught in November is a correction on your next pay run. The same error caught in January is a corrected W-2 (Form W-2c), possibly an amended quarterly return, and an awkward conversation with an employee who already filed taxes or applied for a mortgage using the wrong number.
+
+The filing deadline for W-2s and 1099-NECs is January 31. Penalties are charged per form and rise the later you file, so a crew of 40 with a few subcontractors adds up quickly if the forms go in late or with bad data. The IRS lays out the employer basics in [Publication 15](https://www.irs.gov/forms-pubs/about-publication-15), and it is worth having open while you work through this list.
+
+Construction adds its own timing problems. Crews are busiest in the fall as everyone races the first freeze. Payroll gets handled between job walks, and the admin work slides. That is exactly why a short November review pays off.
+
+## Year-end bonus tax withholding: flat 22% or aggregate
+
+Bonuses are taxable wages. Cash, gift cards, and anything else that works like cash all count. The only real question is how much income tax you withhold, and the IRS gives you two ways to do it.
+
+**The flat rate method.** If the bonus is paid separately or listed as its own line on the paycheck, you can withhold federal income tax at a flat 22% (supplemental wages over $1 million in a year have a mandatory higher rate). Social Security and Medicare still apply on top.
+
+**The aggregate method.** You add the bonus to the employee's regular pay for the period, withhold as if it were one big paycheck, then subtract the tax you already withheld on the regular wages. This can push withholding up or down depending on the employee's pay schedule and W-4.
+
+Here is a simple example. You give a foreman a $2,500 bonus on its own line.
+
+| Item | Amount |
+|---|---|
+| Gross bonus | $2,500.00 |
+| Federal income tax at 22% | $550.00 |
+| Social Security and Medicare at 7.65% | $191.25 |
+| Take-home before New York State withholding | $1,758.75 |
+
+The state withholding comes out of that $1,758.75 too, so the foreman sees well under $1,700. If you told him "you're getting $2,500," he will feel shorted. If you promise a net $2,000 instead, the gross bonus needs to be roughly $2,840 before state tax. Decide whether the number you announce is gross or net before the holiday party, not after the paycheck.
+
+Three more bonus traps are worth a quick check:
+
+- **Pay date decides the tax year.** A bonus paid December 30 lands on this year's W-2. One paid January 3 belongs to next year, even if the work was done in the fall.
+- **Gift cards are wages.** A turkey or a ham is generally treated as a minor gift. A $100 Home Depot card is taxable.
+- **Public works jobs.** If a bonus goes to workers on a prevailing wage project, it may need to be reflected in the certified payroll reporting for that job. Our certified payroll and prevailing wage compliance support exists for this reason, because a bonus that looks harmless in your payroll system can create a reporting gap on a public contract.
+
+For New York, state and local withholding on supplemental pay follows its own rules, so confirm current treatment before you run the bonus payroll.
+
+## Company trucks and personal use on the W-2
+
+This is the issue that surprises contractors most. When an employee uses a company vehicle for personal driving, including the commute in many cases, the value of that personal use is a taxable fringe benefit. It belongs on the W-2, and the rules sit in [IRS Publication 15-B](https://www.irs.gov/forms-pubs/about-publication-15-b).
+
+A superintendent who takes the pickup home every night, an estimator who drives the van to his kid's soccer games in Rye, an owner who uses the truck as his only vehicle: all of these are personal use. The business can usually deduct the vehicle costs, but the personal share has to be treated as pay.
+
+There are a few ways to value it:
+
+- **Commuting rule.** If the vehicle is required for a real business reason, you have a written policy that bars personal use beyond commuting, and the employee is not a control employee, you can value each one-way commute at $1.50. A superintendent commuting 250 days a year is about $750 of taxable income.
+- **Cents-per-mile rule.** Personal miles are multiplied by the IRS rate, subject to vehicle value limits.
+- **Annual lease value.** The vehicle's fair market value sets a yearly figure, prorated for personal use.
+
+The commuting rule only covers commuting. Weekend trips, errands, and vacations are not covered by it, so a truck that goes to the lake house falls under a different method.
+
+Some vehicles escape the rule. Specially modified work trucks with permanent shelving, ladder racks, or clear markings may qualify as nonpersonal use vehicles, but that requires documentation, not assumption.
+
+What goes wrong in practice is simple: nobody tracked the miles. By January you are reconstructing a year from memory, and the number is a guess. In November, you can still hand each driver a one-page personal mileage log for the last two months, estimate the first ten with them, and put a defensible number in payroll.
+
+The taxable value is included in Boxes 1, 3, and 5 of the W-2. You can choose not to withhold income tax on it, but Social Security and Medicare must be withheld. If you do not withhold, tell the employee so they are not surprised in April. Owners who run through an S-corporation are not exempt. Personal use of a company truck is generally wages on their W-2 too. If you are weighing whether to own or lease vehicles in the first place, our post on [auto leasing versus buying](/resources/auto-leasing-vs-buying-which-makes-more-sense) covers the cash flow side.
+
+## Construction details that make year-end payroll harder
+
+A restaurant has a steady staff on one address. A contractor in Port Chester might have a crew working a job in Greenwich, another in Yonkers, and a laborer who spent three weeks in New Jersey. A few things to check:
+
+- **Multi-state wages.** Employees who worked in New York, Connecticut, and New Jersey may need wages allocated to each state, and state unemployment and withholding registrations need to match. Nicholas Vergara on our team works with seasonal and multi-location employers on exactly this kind of payroll tax filing question.
+- **Seasonal layoffs.** If you laid off a crew in the spring and rehired in summer, confirm they were reactivated properly and that their year-to-date totals did not reset.
+- **Subcontractors paid like employees.** If someone works your hours, uses your tools, and takes your direction, a 1099 may be the wrong form. Fixing classification before year-end is much less painful than fixing it after a state audit.
+- **Union and benefit contributions.** If you contribute to a fund for your workers, make sure the amounts reported on certified payroll match what hit your books.
+
+The cleanup also belongs with your books. Our guide to the [year-end bookkeeping checklist for taxes](/resources/close-the-books-before-the-year-closes-the-year-end-clean-up) covers reconciling accounts, so payroll liabilities in your ledger agree with what you actually filed.
+
+## A W-2 preparation checklist to finish by Thanksgiving
+
+A W-2 is only as good as the data behind it. Here is a W-2 preparation checklist that takes one person about half a day if you start now.
+
+| Check | What to look for | Why it matters |
+|---|---|---|
+| Names and SSNs | Name on file matches the Social Security card exactly | Mismatches trigger notices and corrected forms |
+| Addresses | Anyone who moved this year, including seasonal workers | Forms mailed to old addresses come back in February |
+| Quarterly totals | Payroll register matches your 941 filings | Differences mean a filing problem you can still fix |
+| Fringe benefits | Vehicle use, health premiums for owners, cash-like gifts | Missing items mean an understated W-2 |
+| Box 12 items | Retirement deferrals and other coded amounts | Wrong codes cause employee tax problems |
+| State wages | Wages split correctly across NY, NJ, and CT | State agencies compare your numbers to employee returns |
+| Contractors | Every 1099 payee has a W-9 on file | Missing W-9s mean backup withholding headaches |
+
+Two habits make this easier. Ask every employee to confirm their address and name in writing this month. And have one person, not three, own the final review.
+
+The IRS also keeps a plain overview of [employment taxes for small businesses](https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes) if you want to check a deposit or filing rule yourself.
+
+## What this looks like with a fixed monthly fee
+
+Part of why year-end feels like a scramble is that payroll, bookkeeping, and tax sit in three places. A bonus approved on the job site never reaches the person who files the quarterly return. Our [payroll compliance service](/what-we-do/outsourced-accounting/payroll) bundles bookkeeping, tax, and payroll filing into one fixed monthly fee, so the person who sees your bonus also sees the books and the filing calendar. If you work on public contracts, certified payroll and prevailing wage reports come from the same data. You can see how this fits contractors on our [construction page](/specialties/construction).
+
+## Common Questions
+
+**Is a year-end bonus taxed at 22%?**
+
+Only the federal income tax withholding may be 22%, and only if you use the flat rate method and the bonus is identified separately. Social Security and Medicare (7.65%) and state withholding apply too. The 22% is withholding, not the final tax. The employee's actual tax is settled on their return.
+
+**Do I have to put personal use of a company truck on a W-2?**
+
+Yes, if an employee uses an employer-provided vehicle for personal driving, including commuting beyond what the rules exclude, the value is taxable wages. It is reported in Boxes 1, 3, and 5. Keep a mileage log or written policy so the number you report is supportable if questioned.
+
+**When are W-2s due, and what happens if I am late?**
+
+W-2s must be given to employees and filed with the Social Security Administration by January 31. Penalties apply per form and increase the longer you wait. Errors like wrong names or SSNs can also trigger corrected forms, which is why verifying employee data in November is worth the time.
+
+## Get your payroll reviewed before December
+
+If you want a second set of eyes on your bonuses, company vehicles, and employee records before the year closes, we can walk through your payroll register with you and flag what needs fixing while it is still cheap. [Contact our Port Chester office](/contact) to set up a November payroll review.
+
+---
+
+
 ### The Year-End Bookkeeping Checklist for Taxes That Cuts a Contractor's Prep Bill
 URL: /resources/close-the-books-before-the-year-closes-the-year-end-clean-up
 
