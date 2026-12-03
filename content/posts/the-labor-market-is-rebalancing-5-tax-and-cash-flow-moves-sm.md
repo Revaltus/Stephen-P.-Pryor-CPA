@@ -26,9 +26,9 @@ Owners who keep more of what they earn in this kind of market tend to plan early
 
 When the market is tight, speed matters most. Overtime gets approved quickly, wages go up to keep people, and outside help gets brought in because it is available this week. Those choices keep the work moving, and as the market settles, you get more room to choose. The [SBA's guide to hiring and managing employees](https://www.sba.gov/business-guide/manage-your-business/hire-manage-employees) covers the basics of what an employer takes on. Here is what the shift can mean in each of our specialties:
 
-- **Construction:** Crews, subs, and overtime can be planned around your job schedule instead of last-minute needs.
-- **Real estate:** Property managers, leasing teams, and maintenance help can be staffed and classified with more care.
-- **Restaurants, bars, and pubs:** Seasonal and weekend scheduling, tipped staff, and overtime can be set up to fit your busy and slow periods.
+- **[Construction](/construction):** Crews, subs, and overtime can be planned around your job schedule instead of last-minute needs.
+- **[Real estate](/real-estate):** Property managers, leasing teams, and maintenance help can be staffed and classified with more care.
+- **[Restaurants, bars, and pubs](/bars-and-restaurants):** Seasonal and weekend scheduling, tipped staff, and overtime can be set up to fit your busy and slow periods.
 - **Other service businesses:** Hiring pace and payroll budgets can follow your real revenue.
 
 ## Compare overtime with a new hire before your busy season
@@ -58,9 +58,9 @@ When hiring is hard, bringing people on as independent contractors can be the fa
 
 Here are hypothetical examples of how the questions differ by industry:
 
-- **Construction:** A laborer who works only for one company, uses its tools, and follows its foreman's direction looks different from a licensed sub who carries his own insurance and works for several builders.
-- **Real estate:** A building's regular maintenance help may be set up differently from an outside vendor who serves many properties.
-- **Restaurants, bars, and pubs:** Kitchen, bar, and floor staff, including tipped employees, each come with their own payroll and reporting requirements.
+- **[Construction](/construction):** A laborer who works only for one company, uses its tools, and follows its foreman's direction looks different from a licensed sub who carries his own insurance and works for several builders.
+- **[Real estate](/real-estate):** A building's regular maintenance help may be set up differently from an outside vendor who serves many properties.
+- **[Restaurants, bars, and pubs](/bars-and-restaurants):** Kitchen, bar, and floor staff, including tipped employees, each come with their own payroll and reporting requirements.
 
 A helpful step is to review each working relationship, keep current insurance certificates and W-9s for true outside vendors, and document your reasoning. Our team can walk through this with you.
 
