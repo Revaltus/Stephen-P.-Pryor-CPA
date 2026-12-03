@@ -17,7 +17,7 @@ canonical_url: https://pryorcpa.com/resources/stop-competing-for-scarce-talent-w
 schema_markup: "FAQPage"
 answer_block: "Upskilling a current employee often costs about half as much as recruiting an experienced outside hire, and the training is tax-deductible. A written Section 127 educational assistance plan lets you give each employee up to $5,250 a year tax-free. Contractors on public works should also confirm classification and prevailing wage rules before changing anyone's role."
 ---
-If you run a construction company in Port Chester, you already know how the hiring market feels. You post for an experienced carpenter or a foreman, you get three résumés in a month, and one of them takes a better offer before you can call back. Meanwhile, your best people are working overtime to cover the gap, and the overtime is quietly eating the margin on the job you just won.
+If you run a construction company, you already know how the hiring market feels. You post for an experienced carpenter or a foreman, you get three résumés in a month, and one of them takes a better offer before you can call back. Meanwhile, your best people are working overtime to cover the gap, and the overtime is quietly eating the margin on the job you just won.
 
 There is another option that gets less attention: train the people you already have. Upskilling employees in a labor shortage is not a feel-good HR program. It is a financial decision, and the numbers often favor it. This post walks through the math, the tax treatment, and a simple way to tell whether it is paying off.
 
