@@ -69,7 +69,7 @@ A new skill often comes with a new role, and a new role can change payroll.
 - **Restaurants, bars, and pubs.** Moving someone from a tipped position to a salaried or hourly management role can change how wages and tips are reported.
 - **Real estate and property management.** A change in duties can affect how an employee is classified and how payroll taxes are filed.
 
-The goal is to line up the promotion date, the classification, and the paperwork before the new role begins. Our [payroll compliance services](/what-we-do/outsourced-accounting/payroll) include payroll tax filings across New York, New Jersey, and Connecticut, plus certified payroll and prevailing wage support for contractors.
+The goal is to line up the promotion date, the classification, and the paperwork before the new role begins. Our payroll compliance services include payroll tax filings across New York, New Jersey, and Connecticut, plus certified payroll and prevailing wage support for contractors.
 
 ## Pick one skill gap and one person to start
 
