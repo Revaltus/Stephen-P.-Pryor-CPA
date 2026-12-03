@@ -106,20 +106,6 @@ Software can work well for a simple return, such as one job and standard deducti
 
 The IRS [filing page](https://www.irs.gov/filing) is a good starting point for the basics. For anything more involved, we're glad to help.
 
-## Common Questions
-
-**Is tax software enough for a self-employed contractor?**
-
-Often not. Software works if your income is simple and you track expenses cleanly. Contractors typically also have 1099 subs, estimated payments, vehicle costs, and sometimes multi-state income. The software will accept your entries but will not tell you what you left out.
-
-**When should I hire a CPA for taxes?**
-
-Hire one when you start an S-corp, hire your first employee or sub, sell equipment, work in a second state, or receive an IRS notice. Any of those events changes the return in ways the interview questions rarely catch.
-
-**Can I fix a return I already filed?**
-
-Yes. Form 1040-X lets you amend, generally within three years of filing. Have the corrected numbers checked first, because a second wrong return can delay a refund or add a notice. A CPA second-opinion review usually takes less time than the amended form itself.
-
 ## Get a second set of eyes before you file
 
 If you've already prepared your own return, or you're about to, our team can review it with you before it goes out and walk you through anything worth a closer look. Contact Stephen P. Pryor, CPA in Port Chester at [/contact](/contact) to set up a second-opinion review, an amended return check, or year-round tax planning built around your life.
