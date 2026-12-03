@@ -60,7 +60,7 @@ A few features to know about:
 
 Rules and limits change from time to time. The [IRS Small Business and Self-Employed Tax Center](https://www.irs.gov/businesses/small-businesses-self-employed) is a good place to check current guidance. If you are thinking about repayment agreements for early departures, an employment attorney is the right person to review them.
 
-## What changes on prevailing wage and public works jobs
+## What changes on payroll when someone moves into a new role
 
 A new skill often comes with a new role, and a new role can change payroll.
 
