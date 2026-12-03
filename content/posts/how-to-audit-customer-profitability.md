@@ -99,7 +99,7 @@ The first pass is a simple exercise. The next step is deciding what the answer m
 
 That is where our [advisory services](/what-we-do/advisory) come in. As a small business accountant serving Port Chester and the tri-state area, our team works with construction businesses, real estate owners and property managers, restaurants, bars and pubs, and service firms. We listen first, learn how your business runs, and help you plan from there.
 
-## Common Questions
+## FAQs
 
 **How often should a small business review customer profitability?**
 
