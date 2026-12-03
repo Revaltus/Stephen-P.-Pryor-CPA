@@ -1,111 +1,102 @@
 ---
-title: "Upskilling Employees in a Labor Shortage: Why Contractors Should Train the Crew They Have"
+title: "Upskilling Employees in a Labor Shortage: A Guide for Small Business Owners"
 slug: stop-competing-for-scarce-talent-why-upskilling-your-current
 date: 2026-12-02
 content_type: blog
 author: "Stephen P. Pryor, CPA"
-excerpt: "Bidding for scarce hires costs more than most contractors realize. A Port Chester CPA breaks down the cost, tax treatment, and retention math of training the crew you already have."
+excerpt: "Hiring is tough for every small business. A Port Chester CPA firm explains how to think about the cost, tax treatment, and payoff of training the team you already have, whether you run a construction company, rental properties, or a bar or restaurant."
 image: construction-crew-training-on-job-site.jpg
 image_alt: "Construction foreman showing a crew member how to use a tool on a job site"
-tags: ["Construction", "Payroll", "Tax Planning", "Hiring"]
+tags: ["Construction", "Real Estate", "Restaurants", "Payroll", "Tax Planning", "Hiring"]
 categories: [c-8ac9bc]
-meta_title: "Upskilling Employees Labor Shortage: Construction Guide"
-meta_description: "Upskilling employees in a labor shortage can cost half of recruiting. A Port Chester NY CPA explains training tax deductions and the math for contractors."
+meta_title: "Upskilling Employees Labor Shortage: Small Business Guide"
+meta_description: "Upskilling employees in a labor shortage can ease hiring pressure. A Port Chester NY CPA firm explains training tax treatment for small businesses."
 target_keyword: "upskilling employees labor shortage"
-secondary_keywords: ["employee training tax deductions", "workforce development strategy for small business", "employee retention cost savings", "educational assistance program tax benefits", "upskilling employees labor shortage for Construction"]
+secondary_keywords: ["employee training tax deductions", "workforce development strategy for small business", "employee retention cost savings", "educational assistance program tax benefits", "small business accountant Port Chester NY", "construction CPA Port Chester NY", "restaurant CPA near Port Chester NY", "real estate accountant Port Chester NY"]
 canonical_url: https://pryorcpa.com/resources/stop-competing-for-scarce-talent-why-upskilling-your-current
 schema_markup: "FAQPage"
-answer_block: "Upskilling a current employee often costs about half as much as recruiting an experienced outside hire, and the training is tax-deductible. A written Section 127 educational assistance plan lets you give each employee up to $5,250 a year tax-free. Contractors on public works should also confirm classification and prevailing wage rules before changing anyone's role."
+answer_block: "Training the team you already have can cost less than recruiting and ramping up an outside hire, and training costs are often deductible. A written Section 127 educational assistance plan can let you provide education benefits tax-free up to an annual IRS limit. Confirm payroll classification and compliance rules before you change anyone's role."
 ---
-If you run a construction company, you already know how the hiring market feels. You post for an experienced carpenter or a foreman, you get three résumés in a month, and one of them takes a better offer before you can call back. Meanwhile, your best people are working overtime to cover the gap, and the overtime is quietly eating the margin on the job you just won.
+If you run a small business, you know how tight the hiring market feels. Whether you lead a construction crew, manage rental properties, or run a bar, pub, or restaurant, finding experienced people takes time, and your current team often stretches to cover the gap.
 
-There is another option that gets less attention: train the people you already have. Upskilling employees in a labor shortage is not a feel-good HR program. It is a financial decision, and the numbers often favor it. This post walks through the math, the tax treatment, and a simple way to tell whether it is paying off.
+There is another option worth a look: invest in the people you already have. Upskilling employees in a labor shortage is a financial decision as much as a people decision. This post covers how to compare the two paths, how training is generally treated for tax purposes, and a simple way to see whether it is working.
 
-## Why hiring your way out of a shortage costs more than the job posting
+## What a new hire really involves
 
-The sticker price of a hire is easy to see. The real price is not.
+The visible part of a hire is the job posting. The rest is easy to overlook:
 
-When you bring in an experienced carpenter from outside, you pay for the search, whether that is job board fees, your own time, or a recruiter. Then you pay for the ramp-up. Even a skilled tradesperson needs weeks to learn how your crew runs, which suppliers you use, how you want jobs documented, and what your standards look like on a finish. During those weeks, productivity is lower and someone else is supervising.
+- **The search.** Job board fees, recruiter fees, and your own time spent interviewing.
+- **The ramp-up.** Even a skilled person needs time to learn your systems, your suppliers, your standards, and your customers.
+- **Pay alignment.** Market rates for new hires can sit above what current team members earn, which is worth planning for.
+- **Team impact.** Your experienced people often train the newcomer, which pulls them away from their own work.
 
-Then there is the pay problem. A new hire has to be offered the market rate, which in the New York metro area is often higher than what your current crew earns. That can create friction with the people who have been loyal to you for years. It is a common way for a company to lose one good employee while trying to add another.
+A team member who already knows your business has a head start. What they may need is one specific skill or credential, and that gap can be a good place to invest.
 
-A loyal laborer who has been on your sites for three years already knows your people, your jobs, and your habits. What that person may lack is a specific credential or skill. That gap is much cheaper to close than a vacancy.
+## Where upskilling can fit in your industry
 
-## What the math looks like for a Port Chester contractor
+Here are a few hypothetical examples of how a small business might think about it:
 
-Here is an illustration. The numbers are assumptions, so swap in your own. Say you need a lead carpenter and the going salary is about $90,000. You can recruit one from outside, or you can move a $30-an-hour laborer on your crew into that role over six months.
+- **Construction.** A business could train a dependable laborer toward a lead role by funding safety courses, equipment certifications, or estimating software training.
+- **Real estate.** A property management company could help a leasing coordinator build skills in trust accounting, maintenance coordination, or tenant compliance.
+- **Bars, pubs, and restaurants.** An owner could prepare a strong server or line cook for a shift lead or manager role with training in cash handling, inventory, and scheduling.
 
-| One-time cost | Recruit externally | Upskill a current employee |
-|---|---|---|
-| Agency fee (15% of $90,000) | $13,500 | $0 |
-| Ramp-up and lost productivity | $6,000 | $3,000 (supervised on-the-job time) |
-| Safety certifications and site-specific training | $1,500 | $0 |
-| Courses and trade training | $0 | $5,250 |
-| Paid class time (80 hours at $30) | $0 | $2,400 |
-| **Total one-time cost** | **$21,000** | **$10,650** |
+In each case, compare the full cost of recruiting and ramp-up with the cost of courses, paid class time, and supervised on-the-job learning. Retention matters too. People tend to stay where they see a path forward, and that can reduce how often you have to start the search again.
 
-The raise is a separate question. If you promote your laborer, you might add $6 an hour, which is about $12,480 over a 2,080-hour year. But you would pay the market wage to an outside hire too, so the comparison that matters is the one-time cost. In this example, upskilling costs about half as much, and it starts with someone who already knows your business.
-
-Now add retention. If losing one crew member costs you roughly $20,000 to replace, then keeping two people over the next three years covers the cost of training both of them. People tend to stay where they are being invested in. A foreman who has watched a coworker get trained and promoted is less likely to answer a recruiter's call.
-
-For more on planning payroll and hiring decisions before wages move, see our post on [labor market tax strategy for small businesses](/resources/the-labor-market-is-rebalancing-5-tax-and-cash-flow-moves-sm).
+Our team can help you map these costs using your own books, so the comparison reflects your business and not a general rule of thumb.
 
 ## How training costs are treated for tax purposes
 
-This is the part most HR vendors skip, and it is where a CPA earns the conversation. There are two main tax paths, and they work differently.
+There are two main tax paths, and they work differently. Your situation is unique, so treat this as a general overview and confirm the details with us before you act.
 
-**Training that keeps or improves skills in a current job.** Courses that sharpen what an employee already does, such as an OSHA 30 course, a lift or equipment certification, or estimating software training, are generally deductible as ordinary business expenses. The cost goes on your books and reduces your taxable income. The employee owes nothing on it.
+**Training that builds skills for a current job.** Courses that sharpen what an employee already does, such as safety training, equipment certifications, or software training, are generally treated as ordinary business expenses.
 
-**Educational assistance under a written plan.** An employer-provided educational assistance program under Section 127 of the tax code lets you give each employee up to $5,250 a year toward education without it counting as taxable wages. The education does not have to be tied to the employee's current job, so it can cover coursework that moves someone into a new role. Because the benefit is excluded from wages, you also skip payroll tax on it. On $5,250, that saves about $400 in employer FICA.
+**Educational assistance under a written plan.** Section 127 of the tax code allows employers to offer education benefits to employees without those benefits counting as taxable wages, up to an annual limit set by the IRS. The education does not have to relate to the employee's current job, so it can support a move into a new role.
 
-A few conditions apply:
+A few features to know about:
 
-- The plan has to be in writing, and employees have to know about it.
-- It cannot favor owners or highly compensated employees. Benefits to owners with more than a 5 percent stake are tightly limited.
-- Employees cannot be given a choice between the benefit and cash.
-- It covers employees, not 1099 subcontractors.
+- The plan has to be in writing, and employees need to be aware of it.
+- It has to be structured so it does not favor owners or highly compensated employees.
+- It applies to employees, not independent contractors.
 
-The rules around what counts, and the dollar limits, are updated from time to time. The [IRS Small Business and Self-Employed Tax Center](https://www.irs.gov/businesses/small-businesses-self-employed) is a good place to check current guidance, and we confirm the details with you before a plan goes into place.
-
-Two more practical notes. First, wages you pay while someone sits in class are deductible compensation like any other wages. Second, if you ask employees to repay training costs when they leave early, have an employment attorney review that agreement before you use it. Those arrangements can create problems you do not want.
+Rules and limits change from time to time. The [IRS Small Business and Self-Employed Tax Center](https://www.irs.gov/businesses/small-businesses-self-employed) is a good place to check current guidance. If you are thinking about repayment agreements for early departures, an employment attorney is the right person to review them.
 
 ## What changes on prevailing wage and public works jobs
 
-If any of your work is on public contracts, upskilling comes with a compliance side that a generic training article will not mention.
+A new skill often comes with a new role, and a new role can change payroll.
 
-On prevailing wage jobs, the rate you owe depends on how a worker is classified. Move a laborer into a carpenter role and the required hourly rate and benefit supplements may change on those projects. Your certified payroll reports have to show the correct classification and rate for every hour worked. In New York, apprentices generally need to be enrolled in a registered apprenticeship program to be paid apprentice rates on public works. A trainee who is not registered may need to be paid the full journeyman rate.
+- **Contractors on public works.** On prevailing wage jobs, the rate owed depends on how a worker is classified, and certified payroll reports need to reflect the correct classification. Apprentice rates generally depend on enrollment in a registered program.
+- **Restaurants, bars, and pubs.** Moving someone from a tipped position to a salaried or hourly management role can change how wages and tips are reported.
+- **Real estate and property management.** A change in duties can affect how an employee is classified and how payroll taxes are filed.
 
-None of that means you should skip training. It means the promotion date, the classification, and the paperwork should line up before the first hour is billed. Our [payroll compliance services](/what-we-do/outsourced-accounting/payroll) include certified payroll and prevailing wage support for contractors, and our team handles payroll tax filings across New York, New Jersey, and Connecticut. Nicholas Vergara works with seasonal employers on this kind of payroll question, which fits construction, where crews swell in spring and thin out in winter.
+The goal is to line up the promotion date, the classification, and the paperwork before the new role begins. Our [payroll compliance services](/what-we-do/outsourced-accounting/payroll) include payroll tax filings across New York, New Jersey, and Connecticut, plus certified payroll and prevailing wage support for contractors.
 
 ## Pick one skill gap and one person to start
 
-You do not need a company-wide academy. You need one gap and one person.
+You do not need a company-wide academy. One skill gap and one person is a great place to begin.
 
 ![Experienced carpenter coaching an apprentice on a framing project](/content-assets/apprentice-carpenter-learning-with-mentor.jpg)
 
-Start by asking where the shortage hurts most. Is it a foreman who can run a job without you on site? Someone who can read plans and do takeoffs? A licensed or certified person required to pull a certain type of work? Pick the single role where the lack of skill is costing you the most in overtime, delays, or turned-down bids.
+Think about where the shortage affects your business most. It might be a foreman who can run a job independently, a property manager who can handle vendor and tenant issues, or a shift manager who can open and close a bar or restaurant with confidence.
 
-Then look at your current crew for someone with the attitude and the track record. Reliability matters more than raw skill here, because skill is what you are paying to build. Sit down with that person, tell them what you see, and ask what they want. A training plan only works if the employee wants the destination.
+Then look at your current team for someone with the reliability and interest to grow. Talk with them about what they want, because a training plan works best when the employee shares the goal.
 
-From there, put numbers on the plan:
+From there, a simple plan helps:
 
-1. **Set a budget.** A workable starting range is 1 to 2 percent of annual payroll. On a $1.2 million payroll, that is $12,000 to $24,000 a year.
-2. **Write the plan down.** If you want the Section 127 treatment, a short written program is required.
-3. **Set the timeline.** Decide when the employee finishes, when the new classification starts, and what the new pay will be.
-4. **Schedule the paperwork.** Make sure payroll, workers' comp class codes, and any certified payroll reporting reflect the change.
-
-If you are also weighing retirement benefits as a way to keep your crew, our post on the [safe harbor 401(k) deadline for contractors](/resources/the-safe-harbor-401-k-deadline-business-owners-often-miss-wh) covers the timing.
+1. **Set a budget** that fits your cash flow.
+2. **Put the plan in writing,** especially if you want to use an educational assistance program.
+3. **Set the timeline** for when training ends and the new role starts.
+4. **Schedule the paperwork** so payroll and any required reporting reflect the change.
 
 ## How to tell whether training is paying off
 
-Most owners never measure this, so the program either survives on gut feeling or gets cut at the first slow month. A few numbers settle the question.
+A few simple measures can show whether training is working:
 
-- **Overtime hours.** Compare overtime on the crew before and after the new skill is in place. If a trained foreman lets you cut 15 overtime hours a week at time-and-a-half, that is real money.
-- **Job margin.** Look at gross margin on jobs where the trained employee ran the work versus similar earlier jobs. Better scheduling and less rework show up here.
-- **Retention.** Track how many crew members you have kept year over year and what each departure used to cost you.
-- **Revenue you could take.** Count the bids you can now accept because someone on staff can do the work.
+- **Overtime hours.** Compare overtime before and after the new skill is in place.
+- **Job or location margin.** Construction owners can look at job costing, property managers at expenses per property, and restaurant owners at labor and cost of goods sold.
+- **Retention.** Track how long team members stay.
+- **New opportunities.** Note the work you can now take on because someone on staff has the skill.
 
-This is easier when your books are set up for it. Code training costs to their own account, and tag labor and job costs by project so you can see profitability by job. That is how bookkeeping built around job costing turns a vague hunch into a clear before-and-after picture. It also helps when you are deciding which customers and jobs are worth the crew time, a topic we cover in our post on [firing unprofitable customers](/resources/its-not-you-its-your-margins-how-to-break-up-with-unprofitab).
+This is easier when your books are set up for it. Giving training costs their own account and tracking labor by job, property, or location makes the before-and-after picture clear. That is where our monthly bookkeeping and advisory support come in.
 
 ## Common Questions
 
@@ -127,4 +118,4 @@ It can. A new classification can change the wage and benefit rate you owe on pub
 
 ## Talk through the numbers before you post the next job
 
-If you are weighing a hire against a training plan, we can run the real figures for your company: what each path costs, how it is treated for tax, and what it does to payroll and certified reporting. We work with construction owners in Port Chester and across the tri-state area, and the conversation starts with how your crews actually work. [Reach out through our contact page](/contact) and we will sit down with your numbers.
+If you are weighing a hire against a training plan, our team can look at your numbers with you, including bookkeeping, payroll, and tax. We work with construction, real estate, and restaurant, bar, and pub owners in Port Chester and across the tri-state area, and we start by listening to how your business runs. [Book a conversation about your team plan](/contact) and we will take it from there.
