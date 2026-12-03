@@ -18,7 +18,7 @@ answer_block: "A balanced investment portfolio can drift from its original targe
 faq_block: [{"question":"How often should I review my portfolio?","answer":"Many people review their allocation on a regular schedule, such as annually, or after major life or market changes. The right rhythm depends on your goals, your holdings, and how often you add new money, so it's a good question for your CPA and investment advisor."},{"question":"Does rebalancing have tax consequences?","answer":"It can, depending on the type of account. Rebalancing inside retirement accounts is generally treated differently than selling in a taxable brokerage account. Your CPA can walk through how this applies to your situation."},{"question":"What's the difference between diversification and asset allocation?","answer":"Asset allocation is your split across major categories like stocks, bonds, cash, and real estate. Diversification is how your holdings are spread within each category. Both help shape how a portfolio responds to market changes."},{"question":"Can a CPA help with rebalancing, or do I need an investment advisor?","answer":"Both roles matter and work well together. An investment advisor typically handles investment selection and trades. A CPA looks at the tax side of those decisions and how they fit with your tax planning, business income, and year-end strategy."}]
 ---
 
-*By Stephen P. Pryor, CPA, Port Chester accountant providing accounting, tax and advisory services to businesses and individuals throughout New York, New Jersey, Connecticut and across the country.*
+*By Stephen P. Pryor, CPA, a Port Chester accounting firm providing accounting, tax and advisory services to businesses and individuals throughout New York, New Jersey, and Connecticut.*
 
 A slow cooker rewards you for walking away. A portfolio works a little differently. Over time, the mix of stocks, bonds, and cash you started with can shift as markets move. One sector runs hot, another stalls, and a portfolio built for moderate risk can gradually become more aggressive. That drift doesn't show up as a bill. It shows up as a risk level that may no longer match what you intended.
 
@@ -45,7 +45,7 @@ In a taxable brokerage account, selling an investment to bring your mix back in 
 - How gains and losses across the portfolio fit together in the same calendar year
 - Whether the timing of larger trades fits your income for the year
 
-This kind of decision fits naturally into a year-round tax planning conversation. 
+This kind of decision fits naturally into a year-round tax planning conversation.
 
 ## Diversification and asset allocation solve different problems
 
