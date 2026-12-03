@@ -99,32 +99,6 @@ The first pass is a simple exercise. The next step is deciding what the answer m
 
 That is where our [advisory services](/what-we-do/advisory) come in. As a small business accountant serving Port Chester and the tri-state area, our team works with construction businesses, real estate owners and property managers, restaurants, bars and pubs, and service firms. We listen first, learn how your business runs, and help you plan from there.
 
-## FAQs
-
-**How often should a small business review customer profitability?**
-
-Many owners find a yearly review helpful, and some prefer to check in more often if they have many recurring customers. It is also a good idea to review before changing prices, taking on a large project, or adding staff. Your accountant can suggest a rhythm that fits your business.
-
-**What does customer profitability analysis look like for a restaurant, bar, or pub?**
-
-For hospitality, the "customer" may be a group, an event, a catering client, or a type of booking rather than one person. The idea is the same: compare what each brings in with what it takes to serve, including staffing, discounts, and card processing fees.
-
-**How does this apply to real estate businesses?**
-
-For property owners, managers, and brokers, it can mean looking at each property, tenant, or client relationship. Compare income with the time, repairs, and follow-up each one requires, then use that to guide where you focus.
-
-**Do hidden costs matter for contractors?**
-
-Yes. Unbilled extras, retainage, slow payment, and administrative work such as certified payroll on public works contracts all take time and cash. Including them gives a fuller picture of each customer.
-
-**Can I run a customer profitability report in QuickBooks?**
-
-Often, yes, if your income and expenses are coded by customer. The reports are only as helpful as your coding and reconciliations, and hidden costs usually need to be added separately. Our team can help set this up.
-
-**Is this article financial or tax advice?**
-
-No. It is a general overview meant to help you start asking useful questions. Every business is different, so please review pricing, contract, and tax decisions with your own advisor.
-
 ## See which customers support your business
 
 If you would like a clearer view of where your results come from, our team can walk through a customer profitability review with you. We start with your existing books, learn how your business and billing work, and explain what we find in plain English. [Book a customer profitability review](/contact) with our Port Chester office.
