@@ -16,6 +16,7 @@ secondary_keywords: ["most profitable customers", "unprofitable customers small 
 canonical_url: https://pryorcpa.com/resources/how-to-audit-customer-profitability
 schema_markup: "BlogPosting"
 answer_block: "To run a customer profitability analysis, start with revenue by customer, subtract the direct costs of serving them, then account for hidden costs like unbilled extras, slow payment, and administrative time. Compare customers by the profit they leave behind, not just the revenue they bring in, and use what you learn to adjust pricing, terms, or focus. Your CPA can help tailor the approach to your business."
+faq_block: [{"question":"How often should a small business review customer profitability?","answer":"Many owners find a yearly review helpful, and some prefer to check in more often if they have many recurring customers. It is also a good idea to review before changing prices, taking on a large project, or adding staff. Your accountant can suggest a rhythm that fits your business."},{"question":"What does customer profitability analysis look like for a restaurant, bar, or pub?","answer":"For hospitality, the \"customer\" may be a group, an event, a catering client, or a type of booking rather than one person. The idea is the same: compare what each brings in with what it takes to serve, including staffing, discounts, and card processing fees."},{"question":"How does this apply to real estate businesses?","answer":"For property owners, managers, and brokers, it can mean looking at each property, tenant, or client relationship. Compare income with the time, repairs, and follow-up each one requires, then use that to guide where you focus."},{"question":"Do hidden costs matter for contractors?","answer":"Yes. Unbilled extras, retainage, slow payment, and administrative work such as certified payroll on public works contracts all take time and cash. Including them gives a fuller picture of each customer, and it can show which jobs and which customers really support your business."},{"question":"Can I run a customer profitability report in QuickBooks?","answer":"Often, yes, if your income and expenses are coded by customer. The reports are only as helpful as your coding and reconciliations, and hidden costs usually need to be added separately. Our team can help set this up so the numbers you rely on are accurate."},{"question":"Is this article financial or tax advice?","answer":"No. It is a general overview meant to help you start asking useful questions. Every business is different, so please review pricing, contract, and tax decisions with your own advisor before you make changes."}]
 ---
 Most business owners can tell you which customer or project was the biggest last year. It is harder to say which one left the most behind once everything is counted. Those are not always the same answer. A large customer can end up contributing less than a smaller one once you factor in the extra time, the waiting on payment, and the little extras that never make it onto an invoice.
 
@@ -127,3 +128,24 @@ No. It is a general overview meant to help you start asking useful questions. Ev
 ## See which customers support your business
 
 If you would like a clearer view of where your results come from, our team can walk through a customer profitability review with you. We start with your existing books, learn how your business and billing work, and explain what we find in plain English. [Book a customer profitability review](/contact) with our Port Chester office.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: How often should a small business review customer profitability?**
+A: Many owners find a yearly review helpful, and some prefer to check in more often if they have many recurring customers. It is also a good idea to review before changing prices, taking on a large project, or adding staff. Your accountant can suggest a rhythm that fits your business.
+
+**Q: What does customer profitability analysis look like for a restaurant, bar, or pub?**
+A: For hospitality, the "customer" may be a group, an event, a catering client, or a type of booking rather than one person. The idea is the same: compare what each brings in with what it takes to serve, including staffing, discounts, and card processing fees.
+
+**Q: How does this apply to real estate businesses?**
+A: For property owners, managers, and brokers, it can mean looking at each property, tenant, or client relationship. Compare income with the time, repairs, and follow-up each one requires, then use that to guide where you focus.
+
+**Q: Do hidden costs matter for contractors?**
+A: Yes. Unbilled extras, retainage, slow payment, and administrative work such as certified payroll on public works contracts all take time and cash. Including them gives a fuller picture of each customer, and it can show which jobs and which customers really support your business.
+
+**Q: Can I run a customer profitability report in QuickBooks?**
+A: Often, yes, if your income and expenses are coded by customer. The reports are only as helpful as your coding and reconciliations, and hidden costs usually need to be added separately. Our team can help set this up so the numbers you rely on are accurate.
+
+**Q: Is this article financial or tax advice?**
+A: No. It is a general overview meant to help you start asking useful questions. Every business is different, so please review pricing, contract, and tax decisions with your own advisor before you make changes.
