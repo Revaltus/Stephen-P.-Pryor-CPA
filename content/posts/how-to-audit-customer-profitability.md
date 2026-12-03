@@ -1,148 +1,129 @@
 ---
-title: "How to Audit Customer Profitability in Your Construction Business"
+title: "How Small Businesses Can Find Their Most Profitable Customers"
 slug: how-to-audit-customer-profitability
 date: 2026-12-02
 content_type: blog
 author: "Stephen P. Pryor, CPA"
-excerpt: "Revenue is not profit, and some of your biggest customers may be your least profitable. Here is a simple, contractor-specific way to find out who really pays you."
+excerpt: "Revenue and profit are not the same thing. Here is a simple way for contractors, real estate businesses, restaurants, bars, pubs, and service businesses to see which customers truly support their business."
 image: contractor-reviewing-blueprints-job-site.jpg
 image_alt: "Contractor in a hard hat reviewing blueprints on a construction site"
-tags: ["Construction", "Profitability", "Advisory", "Job Costing"]
+tags: ["Small Business", "Construction", "Real Estate", "Restaurants", "Profitability", "Advisory"]
 categories: [c-8ac9bc]
-meta_title: "Customer Profitability Analysis for Construction | Pryor CPA"
-meta_description: "Learn customer profitability analysis for construction: sort customers into good, bad, and ugly, find hidden costs, and decide to reprice or walk away."
+meta_title: "Customer Profitability Analysis for Small Business | Pryor CPA"
+meta_description: "A plain-spoken guide to customer profitability analysis for small business, with ideas for construction, real estate, restaurants, bars, pubs, and service firms."
 target_keyword: "customer profitability analysis"
-secondary_keywords: ["most profitable customers", "unprofitable customers small business", "customer profitability report", "client profitability analysis", "customer profitability analysis for construction"]
+secondary_keywords: ["most profitable customers", "unprofitable customers small business", "customer profitability report", "client profitability analysis", "small business accountant Port Chester NY"]
 canonical_url: https://pryorcpa.com/resources/how-to-audit-customer-profitability
 schema_markup: "BlogPosting"
-answer_block: "To run a customer profitability analysis, take revenue by customer, subtract direct job costs, then subtract hidden costs like unbilled change orders, slow payment, retainage carrying costs, and admin time. Rank customers by profit dollars and margin, then sort them into good, bad, and ugly. Reprice or tighten terms on the bad, and exit the ones that stay negative."
+answer_block: "To run a customer profitability analysis, start with revenue by customer, subtract the direct costs of serving them, then account for hidden costs like unbilled extras, slow payment, and administrative time. Compare customers by the profit they leave behind, not just the revenue they bring in, and use what you learn to adjust pricing, terms, or focus. Your CPA can help tailor the approach to your business."
 ---
-Most contractors can tell you which job was the biggest last year. Far fewer can tell you which customer actually left money in the bank account. Those are rarely the same answer. A customer who sends $600,000 of work your way can easily earn you less than the one who sends $400,000, once you count the change orders you ate, the retainage you waited on, and the Friday afternoons your project manager spent chasing an approval.
+Most business owners can tell you which customer or project was the biggest last year. It is harder to say which one left the most behind once everything is counted. Those are not always the same answer. A large customer can end up contributing less than a smaller one once you factor in the extra time, the waiting on payment, and the little extras that never make it onto an invoice.
 
-This post walks through a simple customer profitability analysis built for construction businesses. You can do a first pass with the data already sitting in your accounting file.
+This post walks through a simple way to look at customer profitability. It includes ideas for construction, real estate, restaurants, bars and pubs, and service businesses. It is a general overview, so talk with your own tax or accounting advisor before changing prices or terms.
 
-## Why revenue hides which customers make you money
+## Why revenue is only part of the story
 
-Revenue is the number everyone watches because it is the easiest one to see. It shows up on the first line of the profit and loss statement, in the bank deposits, and in the way you describe your business at a barbecue. Profit by customer is buried, because a standard P&L lumps every job together.
+Revenue is the number everyone watches because it is the easiest one to see. It sits on the first line of the profit and loss statement and in your bank deposits. Profit by customer is harder to see, because a standard P&L combines everything into one picture.
 
-Construction makes this worse than most industries. Your costs are spread across crews, subs, materials, equipment, insurance, and overhead, and they land on different jobs at different times. A job that looks fine at the signing stage can turn into a loser by month four, and nobody notices until the year-end numbers come in.
+That is true in almost every industry. Costs are spread across people, materials, rent, equipment, insurance, and overhead, and they land on different customers at different times. It is also easy to track costs by project or by menu item and still miss the pattern across a single customer. Looking at the whole relationship, not just one invoice at a time, is what makes the picture clearer.
 
-If you track costs by job but not by customer, you also miss the pattern. One developer might send you five projects a year, and each one runs a little over. Each job looks like a one-off. Together, they are a trend.
+## The hidden costs that rarely show up on an invoice
 
-## The hidden costs that never show up on the invoice
+Direct costs like labor, materials, and food and beverage supplies are the easy part to see. The hidden costs are the ones that quietly shape your results. Here is what they can look like in each of the industries we work with:
 
-Direct job costs (labor, materials, subcontractors) are the easy part. The hidden costs are what turn a decent-looking margin into a thin one. For contractors, they usually fall into five buckets:
+- **Construction:** Extra work that was agreed to in conversation but never written up as a change order, retainage that ties up cash after the work is done, and extra paperwork such as pay applications, lien waivers, and certified payroll and prevailing wage reporting on public works contracts.
+- **Real estate:** Tenants or owners who need extra management time, repairs and turnover that take more attention than expected, and slow rent or fee collection that affects your cash flow.
+- **Restaurants, bars, and pubs:** Heavy discounting or comped items for certain groups, large event bookings that need extra staffing, and card processing fees that vary by how guests pay.
+- **Service businesses:** Clients who need frequent revisions, last-minute requests, or extra meetings, and invoices that take a long time to be paid.
 
-- **Unbilled extras.** The owner asks for an extra outlet run or a tile upgrade, you say "sure, no problem," and it never makes it onto a written change order.
-- **Slow payment.** A 75-day payer costs you real money in line-of-credit interest, delayed payroll cushions, and supplier terms you can't use.
-- **Retainage and holdbacks.** Retainage held at 5 to 10 percent of the contract and released months after the work is done ties up cash you already spent.
-- **Rework and callbacks.** Punch-list loops with a picky owner or a disorganized GC can double the labor on the last 10 percent of the job.
-- **Administrative drag.** Pay applications, lien waivers, extra insurance certificates, and for public works customers, certified payroll and prevailing wage reporting all take hours that nobody bills.
+Across all of them, slow payment and administrative time are worth a look. They do not appear as a line on the invoice, but they affect how much your team has left for other work.
 
-Public works deserves a note. Prevailing wage and certified payroll work can be perfectly good business, but only if the bid includes the higher wage rates and the paperwork time. If it doesn't, the customer looks profitable on the estimate and loses money in the field.
+The practical approach is simple: add these costs back to each customer and see what the picture looks like.
 
-The [AICPA & CIMA management accounting resources](https://www.aicpa-cima.com/resources/landing/management-accounting) are a good place to read more on how cost allocation works. For a contractor, though, the practical version is simpler: add the hidden costs back to each customer and see what's left.
+## A simple way to build your customer view
 
-## A margin-by-customer walkthrough
-
-Here is how it works with a made-up but realistic example. Say a Port Chester contractor with $1.3 million in annual revenue works for three main customers: a repeat general contractor on residential remodels in Westchester, a developer building a small multifamily project, and a smaller GC who keeps coming back.
+You do not need special software. You need organized books and a steady habit. Start with revenue by customer, subtract the direct costs of serving them, then add the hidden costs you can reasonably estimate from your files and calendar.
 
 ![Contractor at a desk reviewing invoices and job costs on a laptop](/content-assets/contractor-reviewing-invoices-laptop.jpg)
 
-Start with revenue by customer. Subtract the direct job costs. Then subtract the hidden costs you can reasonably estimate from your job files and your calendar.
+Here is a sequence many owners find helpful:
 
-| Customer | Revenue | Direct job costs | Hidden costs | True profit | True margin |
-|---|---|---|---|---|---|
-| Repeat remodel GC | $400,000 | $290,000 | $12,000 | $98,000 | 24.5% |
-| Multifamily developer | $600,000 | $498,000 | $54,000 | $48,000 | 8.0% |
-| Smaller GC | $300,000 | $282,000 | $33,000 | -$15,000 | -5.0% |
-| **Total** | **$1,300,000** | **$1,070,000** | **$99,000** | **$131,000** | **10.1%** |
+1. **Tag every invoice and bill by customer.** In QuickBooks, that usually means setting up customers and jobs, plus classes for overhead.
+2. **Reconcile monthly.** A customer report is only as reliable as the bank and credit card reconciliations behind it.
+3. **Pull profitability by customer** for the last year or two.
+4. **Add the hidden costs.** Your receivables aging shows payment timing, your change order or event log shows unbilled extras, and a quick look at staff time shows administrative effort.
+5. **Compare customers by the profit they leave behind,** not just the revenue they bring in. A smaller customer can be worth more than a larger one.
 
-Look at what the table says. The remodel GC is 31 percent of revenue and about 75 percent of profit. The developer is the biggest customer by far and earns an 8 percent margin, which leaves almost no room for a bad month. The smaller GC loses $15,000 a year, and that is before counting the stress.
+## Sorting customers into three groups
 
-The hidden costs on the developer's line break down roughly like this: $30,000 of change-order work never billed, $12,000 in carrying cost from slow payment and retainage, and $12,000 in project manager time on pay applications and revisions. None of those numbers were visible on a standard P&L.
+Once you have a view of each customer, sorting them is the easy part. Here is a hypothetical example, not a real client story. Imagine a small business with three main customers.
 
-## Sorting customers into the good, the bad, and the ugly
+- **Strong fit.** One customer pays on time, sends repeat work, and rarely needs extras. This is the relationship to protect and prioritize.
+- **Worth adjusting.** A second customer is the largest by revenue, but extras go unbilled and payment is slow. The relationship is good, and the terms may simply need a refresh.
+- **Needs a closer look.** A third customer takes a lot of time and attention for the return. It may call for new terms, a different scope, or a conversation about whether it is still the right fit.
 
-Once you have a margin for each customer, sorting them is the easy part.
+Sorting has a second benefit. Once you know where your results come from, decisions about hiring, scheduling, and where to spend your marketing time get easier.
 
-**The good** have healthy margins, pay within 30 days, and send repeat work. In our example, that is the remodel GC. These are the customers you protect, schedule first, and call before they call you.
+## Signs a customer deserves a closer look
 
-**The bad** have thin margins, but the problem is fixable. The developer is the classic case. The work is steady and the relationship is solid, but the terms are leaking money. If you had billed that $30,000 of change orders, profit on the job would have gone from $48,000 to $78,000. Bad customers get repriced or put on tighter terms.
+You can often spot patterns before you run a single report. Look for these:
 
-**The ugly** are net drains. Margin is negative or close to it, payment is slow, and the work ties up crews that could be earning more elsewhere. The smaller GC is the example. The goal is to fix the terms or exit.
+- Extra work agreed to by text or in conversation but never put in writing
+- Invoices that are regularly paid well after the due date
+- Scope that keeps growing while the price stays the same
+- Projects, events, or engagements that repeatedly take more staff time than planned
+- Tenants or owners who need frequent, unplanned attention
+- Large group bookings or discounts that stretch your staffing and margins
+- One customer that makes up a big share of your revenue, which can affect cash flow if they leave
 
-This sorting has a second payoff. Once you know where your profit comes from, staffing decisions get easier. If the remodel GC generates three-quarters of your profit, you know which customer to hire the next carpenter for, and which customer's schedule should never be squeezed by a bigger, lower-margin job.
+If several of these sound familiar for one customer, it may be worth a closer review before your next quote, lease, or booking.
 
-## Red flags to watch for in your own job files
+Organized books make this easier. Our [bookkeeping service](/what-we-do/outsourced-accounting/bookkeeping) includes monthly reconciliation as part of one fixed monthly fee, and our secure online platform lets you check your financial data between meetings.
 
-You can spot most problem customers before you run a single formula. Look for these:
+## What to do with what you learn
 
-- Change orders that are discussed by text message but not signed
-- Invoices consistently paid 60 or more days after the due date
-- Estimates that were revised downward after award, with the scope left the same
-- Jobs that repeatedly finish over budget on labor hours
-- A pay application process that requires three revisions every month
-- A customer who accounts for more than 40 percent of revenue (one lost job can break your cash flow)
-- Jobs where the final 5 to 10 percent takes a third of the schedule
+Most customer relationships can be improved with a conversation. Options owners often consider include:
 
-If three or more of these ring true for one customer, that customer deserves a line-by-line margin check before the next bid goes out.
+- Putting extras in writing before the work begins
+- Asking for deposits or clearer payment terms
+- Adjusting scope or pricing on future work
+- Setting aside more capacity for the customers who fit your business best
+- In some cases, choosing to part ways respectfully
 
-## How to run the analysis in your own books
-
-You don't need special software. You need clean books and a consistent habit. Here is the sequence.
-
-1. **Tag every invoice and bill by customer and job.** In QuickBooks, that usually means customer and sub-customer (job) structure, plus classes for overhead.
-2. **Reconcile monthly.** A margin report is only as good as the underlying bank and credit card reconciliation. If a $14,000 supplier bill is sitting uncoded, the report will lie to you.
-3. **Pull job profitability by customer** for the last 12 to 24 months.
-4. **Add the hidden costs.** Use your accounts receivable aging for payment delays, your change order log for unbilled work, and a quick estimate of staff hours for admin drag.
-5. **Rank by profit dollars and by margin.** Both matter. A small customer with a 30 percent margin can be worth more than a big one at 6 percent.
-
-This is the kind of thing our [bookkeeping service](/what-we-do/outsourced-accounting/bookkeeping) is built around, with monthly reconciliation and job-level coding for contractors included in one fixed monthly fee. Because you also have secure online access to your financial data, you can check the numbers between meetings instead of waiting for a report.
-
-## Reprice first, offboard second
-
-Not every unprofitable customer needs to go. Most can be fixed, and fixing is usually cheaper than replacing them.
-
-**Reprice or retighten terms when:**
-
-- The customer is steady and pays eventually
-- The problem is mostly process, such as unsigned change orders
-- A modest price increase or deposit would bring the margin to 12 to 15 percent
-
-For the developer in our example, the costs total $552,000. To earn a 15 percent margin on the same work, the price would need to rise about 8 percent. That is a real conversation, but it is a lot easier than finding a new $600,000 customer. A written change order policy, a 10 percent deposit, and net-15 terms on extras can do some of that work without touching the base price.
-
-**Offboard when:**
-
-- The margin is negative even after repricing
-- The customer refuses written change orders or reasonable payment terms
-- The work consistently takes crews away from your better customers
-- The relationship costs you more in stress and cash than it earns
-
-With the smaller GC, a good first move is a short, direct conversation: new terms, new pricing, or a graceful goodbye. Declining their next bid is often the best raise you can give yourself. For a deeper look at how to have that conversation, see our post on [how contractors can fire unprofitable customers](/resources/its-not-you-its-your-margins-how-to-break-up-with-unprofitab).
-
-One caution. Don't drop a customer the same quarter you run the numbers. Check that the data is clean, confirm the hidden costs are real, and make sure your cash flow can handle the revenue gap while you replace it.
+Whichever way you go, give yourself time. Confirm that the data is clean and that your cash flow can handle any change before you act. Pricing and contract decisions depend on your situation, so it is wise to review them with your advisor and, where needed, an attorney.
 
 ## Where advisory support fits
 
-The first pass is a spreadsheet exercise. The harder part is deciding what to do with the answer: how much to raise prices, which customers to chase, whether to hire, and how a change in your customer mix affects your tax picture and your estimated payments.
+The first pass is a simple exercise. The next step is deciding what the answer means for your business, including pricing, hiring, and how a change in your customer mix may affect your tax picture.
 
-That is where our [advisory services](/what-we-do/advisory) come in. We look at your job costs, payment timing, and payroll by customer, then help you set pricing and terms that fit how your business actually runs. For contractors across Westchester and Fairfield County, the answer often starts with the same three questions: who pays on time, who changes the scope, and who is worth the next crew hire.
+That is where our [advisory services](/what-we-do/advisory) come in. As a small business accountant serving Port Chester and the tri-state area, our team works with construction businesses, real estate owners and property managers, restaurants, bars and pubs, and service firms. We listen first, learn how your business runs, and help you plan from there.
 
 ## Common Questions
 
-**How often should a contractor run a customer profitability analysis?**
+**How often should a small business review customer profitability?**
 
-Once a year at minimum, and ideally every quarter if you have more than a handful of recurring customers. A quarterly check catches slow-payment and change-order problems while they are still small. Run it again any time you plan to raise prices, bid on a large job, or add crew.
+Many owners find a yearly review helpful, and some prefer to check in more often if they have many recurring customers. It is also a good idea to review before changing prices, taking on a large project, or adding staff. Your accountant can suggest a rhythm that fits your business.
 
-**What is a good profit margin by customer for a construction company?**
+**What does customer profitability analysis look like for a restaurant, bar, or pub?**
 
-It depends on the trade and the job type, but many small contractors aim for a net margin per customer of roughly 10 to 15 percent after hidden costs. Anything consistently under 5 percent is a warning sign. Anything negative is a customer you are paying to work for.
+For hospitality, the "customer" may be a group, an event, a catering client, or a type of booking rather than one person. The idea is the same: compare what each brings in with what it takes to serve, including staffing, discounts, and card processing fees.
+
+**How does this apply to real estate businesses?**
+
+For property owners, managers, and brokers, it can mean looking at each property, tenant, or client relationship. Compare income with the time, repairs, and follow-up each one requires, then use that to guide where you focus.
+
+**Do hidden costs matter for contractors?**
+
+Yes. Unbilled extras, retainage, slow payment, and administrative work such as certified payroll on public works contracts all take time and cash. Including them gives a fuller picture of each customer.
 
 **Can I run a customer profitability report in QuickBooks?**
 
-Yes, if your income and expenses are coded by customer and job. QuickBooks has profitability reports by customer, but they are only as accurate as your coding and reconciliations. Hidden costs like unbilled change orders and slow-pay carrying costs usually need to be added manually or through a spreadsheet.
+Often, yes, if your income and expenses are coded by customer. The reports are only as helpful as your coding and reconciliations, and hidden costs usually need to be added separately. Our team can help set this up.
 
-## Find out which customers pay you
+**Is this article financial or tax advice?**
 
-If you want a clear answer on which customers are building your business and which are quietly draining it, we can run a customer profitability review with you. We start with your existing books, learn how your jobs and billing really work, and walk you through the results in plain English. [Contact our Port Chester office](/contact) to set up a review.
+No. It is a general overview meant to help you start asking useful questions. Every business is different, so please review pricing, contract, and tax decisions with your own advisor.
+
+## See which customers support your business
+
+If you would like a clearer view of where your results come from, our team can walk through a customer profitability review with you. We start with your existing books, learn how your business and billing work, and explain what we find in plain English. [Book a customer profitability review](/contact) with our Port Chester office.
