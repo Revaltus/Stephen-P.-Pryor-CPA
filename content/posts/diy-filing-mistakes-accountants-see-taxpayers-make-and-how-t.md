@@ -16,6 +16,7 @@ secondary_keywords: ["common tax filing mistakes", "tax software errors", "self-
 canonical_url: https://pryorcpa.com/resources/diy-filing-mistakes-accountants-see-taxpayers-make-and-how-t
 schema_markup: "FAQPage"
 answer_block: "Tax software checks arithmetic but not judgment, so self-prepared personal returns most often need a second look on filing status, income reporting, deductions and credits, estimated payments, basis, side income, and amended returns. A CPA second-opinion review before filing helps catch these."
+faq_block: [{"question":"Is tax software enough for my personal return?","answer":"For a simple return, such as one job and standard deductions, software can work well. If you have self-employment income, investments, a rental, or income from more than one state, software will accept your entries but won't tell you what you left out. A second look can add peace of mind."},{"question":"When should I get help with my taxes?","answer":"Consider help when your situation changes: starting side work, selling property or investments, buying or selling a home, working in another state, getting married, or receiving an IRS notice. Each of these can change your return in ways the software's questions may not bring up."},{"question":"Can I fix a return I already filed?","answer":"Yes. Form 1040-X is used to amend a return, and time limits apply. It helps to confirm what needs to change before you send it in. A CPA second-opinion review can walk you through the corrected figures and the next steps."},{"question":"What is filing status and why does it matter?","answer":"Your filing status reflects your marital status and household, and it affects your standard deduction and which credits are available. Software generally accepts the status you choose without comparing options. Reviewing every status you could legitimately use helps you file with confidence."},{"question":"Do I have to report side income if I don't get a form?","answer":"Income from side work, online sales, or payment apps is generally reportable whether or not a form arrives. Software often asks only about forms you received, so it helps to compare your bank deposits with the income on your return. Organized monthly records make this easier."},{"question":"Why do estimated tax payments matter?","answer":"If part of your income has no tax withheld, such as freelance, rental, or investment income, you may be expected to make payments during the year. Penalties can apply when payments fall short. A tax plan with projections helps you set amounts, and our team can send estimate payment reminders."},{"question":"What is basis, and why does it matter when I sell something?","answer":"Basis is generally what you paid for an investment or property, adjusted for things like improvements or reinvested dividends. It helps determine how much of a sale is taxable. Keeping purchase records and brokerage statements makes it much easier to report a sale accurately."},{"question":"What does a second-opinion tax review include?","answer":"Our team reviews your self-prepared return with you before you file, looking at filing status, income reporting, deductions and credits, estimated payments, and basis. We explain anything worth a closer look and can support you with year-round tax planning and projections afterward."}]
 ---
 Tax software is very good at arithmetic. It will add up your forms correctly every time. What it won't do is ask whether your filing status fits your household, whether a side gig changes your return, or whether the estimated payments you made match what you earned. Most DIY tax filing mistakes are not math errors. They are judgment calls the software never raises, and people in Port Chester and across Westchester run into them when life gets more complicated than a single paycheck.
 
@@ -122,3 +123,30 @@ Yes. Form 1040-X lets you amend, generally within three years of filing. Have th
 ## Get a second set of eyes before you file
 
 If you've already prepared your own return, or you're about to, our team can review it with you before it goes out and walk you through anything worth a closer look. Contact Stephen P. Pryor, CPA in Port Chester at [/contact](/contact) to set up a second-opinion review, an amended return check, or year-round tax planning built around your life.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Is tax software enough for my personal return?**
+A: For a simple return, such as one job and standard deductions, software can work well. If you have self-employment income, investments, a rental, or income from more than one state, software will accept your entries but won't tell you what you left out. A second look can add peace of mind.
+
+**Q: When should I get help with my taxes?**
+A: Consider help when your situation changes: starting side work, selling property or investments, buying or selling a home, working in another state, getting married, or receiving an IRS notice. Each of these can change your return in ways the software's questions may not bring up.
+
+**Q: Can I fix a return I already filed?**
+A: Yes. Form 1040-X is used to amend a return, and time limits apply. It helps to confirm what needs to change before you send it in. A CPA second-opinion review can walk you through the corrected figures and the next steps.
+
+**Q: What is filing status and why does it matter?**
+A: Your filing status reflects your marital status and household, and it affects your standard deduction and which credits are available. Software generally accepts the status you choose without comparing options. Reviewing every status you could legitimately use helps you file with confidence.
+
+**Q: Do I have to report side income if I don't get a form?**
+A: Income from side work, online sales, or payment apps is generally reportable whether or not a form arrives. Software often asks only about forms you received, so it helps to compare your bank deposits with the income on your return. Organized monthly records make this easier.
+
+**Q: Why do estimated tax payments matter?**
+A: If part of your income has no tax withheld, such as freelance, rental, or investment income, you may be expected to make payments during the year. Penalties can apply when payments fall short. A tax plan with projections helps you set amounts, and our team can send estimate payment reminders.
+
+**Q: What is basis, and why does it matter when I sell something?**
+A: Basis is generally what you paid for an investment or property, adjusted for things like improvements or reinvested dividends. It helps determine how much of a sale is taxable. Keeping purchase records and brokerage statements makes it much easier to report a sale accurately.
+
+**Q: What does a second-opinion tax review include?**
+A: Our team reviews your self-prepared return with you before you file, looking at filing status, income reporting, deductions and credits, estimated payments, and basis. We explain anything worth a closer look and can support you with year-round tax planning and projections afterward.
