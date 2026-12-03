@@ -28,7 +28,7 @@ When the market is tight, speed matters most. Overtime gets approved quickly, wa
 
 - **[Construction](/specialties/construction/):** Crews, subs, and overtime can be planned around your job schedule instead of last-minute needs.
 - **[Real estate](/specialties/real-estate/):** Property managers, leasing teams, and maintenance help can be staffed and classified with more care.
-- **[Restaurants, bars, and pubs](/bars-and-restaurants):** Seasonal and weekend scheduling, tipped staff, and overtime can be set up to fit your busy and slow periods.
+- **[Restaurants, bars, and pubs](/specialties/restaurants/):** Seasonal and weekend scheduling, tipped staff, and overtime can be set up to fit your busy and slow periods.
 - **Other service businesses:** Hiring pace and payroll budgets can follow your real revenue.
 
 ## Compare overtime with a new hire before your busy season
@@ -60,7 +60,7 @@ Here are hypothetical examples of how the questions differ by industry:
 
 - **[Construction](/specialties/construction/):** A laborer who works only for one company, uses its tools, and follows its foreman's direction looks different from a licensed sub who carries his own insurance and works for several builders.
 - **[Real estate](/specialties/real-estate/):** A building's regular maintenance help may be set up differently from an outside vendor who serves many properties.
-- **[Restaurants, bars, and pubs](/bars-and-restaurants):** Kitchen, bar, and floor staff, including tipped employees, each come with their own payroll and reporting requirements.
+- **[Restaurants, bars, and pubs](/specialties/restaurants/):** Kitchen, bar, and floor staff, including tipped employees, each come with their own payroll and reporting requirements.
 
 A helpful step is to review each working relationship, keep current insurance certificates and W-9s for true outside vendors, and document your reasoning. Our team can walk through this with you.
 
