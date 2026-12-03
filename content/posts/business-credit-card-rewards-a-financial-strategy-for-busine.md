@@ -19,7 +19,7 @@ faq_block: [{"question":"Are business credit card rewards taxable?","answer":"Ge
 ---
 
 
-*By Stephen P. Pryor, CPA, Port Chester accountant providing accounting, tax and advisory services to businesses and individuals throughout New York, New Jersey, Connecticut and across the country.*
+*By Stephen P. Pryor, CPA, a Port Chester accounting firm providing accounting, tax and advisory services to businesses and individuals throughout New York, New Jersey, and Connecticut.*
 
 If you run a construction company, a rental property portfolio, or a bar in NYC, you've probably wondered the same three things about your business credit card: are the rewards taxable, is this even the right card for how I spend, and how do I keep this from making a mess of my books at tax time. Those questions come up constantly during bookkeeping onboarding and tax planning meetings, and the answers matter more than most owners realize. A credit card rewards program isn't a bonus sitting off to the side of your finances. Used well, it's part of your cash-flow strategy. Used carelessly, it becomes a bookkeeping headache and, in some cases, a tax problem.
 
