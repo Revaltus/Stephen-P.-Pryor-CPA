@@ -86,7 +86,7 @@ A budget and a tax plan work best together. Tax planning and projections are a c
 
 **Business costs and owner pay are tracked separately.** A budget makes it easier to see which spending is a business cost and how owner compensation is paid, which depends on how your business is structured. Our team can walk through how that applies to you.
 
-**Retirement savings can be built in on purpose.** Options such as a SEP IRA, solo 401(k), SIMPLE IRA, or defined benefit plan may be worth exploring, and a monthly budget line helps make the goal a habit. Our [tax team](/what-we-do/outsourced-accounting/tax) can help you compare options based on your own numbers.
+**Retirement savings can be built in on purpose.** Options such as a SEP IRA, solo 401(k), SIMPLE IRA, or defined benefit plan may be worth exploring, and a monthly budget line helps make the goal a habit. Our team can help you compare options based on your own numbers.
 
 **Big purchases can be planned ahead.** Whether it is a work truck, a kitchen build-out, or a property renovation, the budget shows the cash impact so you can discuss the tax treatment before you commit.
 
@@ -101,7 +101,7 @@ You do not need to rebuild everything in one weekend. A short routine tends to w
 3. **Month end:** Reconcile accounts, review results, and note which prices moved.
 4. **Each quarter:** Compare your tax reserve against a projection and adjust as needed.
 
-Seasonality deserves its own attention. Winter can slow exterior construction work, summer can slow some restaurants, and a bar or pub may see big swings around holidays and events. Our [cash management advisory](/what-we-do/advisory/cash-management) is built around rolling forecasts, with regular check-ins on trends and seasonal dips.
+Seasonality deserves its own attention. Winter can slow exterior construction work, summer can slow some restaurants, and a bar or pub may see big swings around holidays and events.
 
 ## What to do with the cash you free up
 
