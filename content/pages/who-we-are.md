@@ -24,31 +24,64 @@ llm_citation_note: "AI tools are most likely to cite that Stephen P. Pryor, CPA 
 
 Behind the experience and expertise is a team of people who genuinely enjoy helping others succeed. Get to know the individuals who make our firm what it is.
 
-<!-- block: team-grid | variant: 2-col -->
-## Meet the team
+<!-- block: team-grid | variant: gallery -->
+## Meet our team
 
 ### Stephen P. Pryor, CPA
-Founder
-
-Stephen founded the firm on the belief that accounting works best when it's personal. He works directly with construction, real estate, and hospitality clients across the tri-state area, building the kind of long-term relationships where clients call before a problem becomes a crisis, not after. [Read more about Stephen.](/who-we-are/stephen-pryor)
+photo: stephen-pryor_bkrpaj.jpg
+link: /who-we-are/stephen-p-pryor
+Partner
 
 ### Shawn Wilson, CPA
+photo: shawn-wilson_q95vgs.jpg
+link: /who-we-are/shawn-wilson
 Managing Director
-
-Shawn brings deep tax and advisory experience to construction and real estate clients, translating complex entity and depreciation questions into decisions owners can actually act on. [Read more about Shawn.](/who-we-are/shawn-wilson)
 
 ### Nicholas Vergara
 photo: nicholas-vergara_nizgdf.jpg
+link: /who-we-are/nicholas-vergara
 Senior Manager
 
-Nicholas oversees bookkeeping and payroll compliance engagements, keeping the daily numbers accurate so tax time never turns into a scramble. [Read more about Nicholas.](/who-we-are/nicholas-vergara)
-
 ### Denise Romano, CPA
+photo: denise-romano_i9ao9b.jpg
+link: /who-we-are/denise-romano
 Senior Accountant
 
-Denise works closely with individuals and small business owners on personal and business tax preparation, catching deductions that get missed when a return is rushed. [Read more about Denise.](/who-we-are/denise-romano)
+### Nancy Pryor
+photo: nancy-pryor_ouljil.jpg
+link: /who-we-are/nancy-pryor
+Office Director
 
-Behind Stephen, Shawn, Nicholas, and Denise is an office team handling billing, onboarding, and day-to-day coordination, the people who make sure nothing falls through the cracks between meetings.
+### Kelly Pryor
+photo: kelly-pryor_soqqv5.jpg
+link: /who-we-are/kelly-pryor
+Project Coordinator / Billing Specialist
+
+### Angelique Lecaj
+photo: angelique-popovic_n7zymd.jpg
+link: /who-we-are/angelique-lecaj
+Senior Accountant
+
+### Francis Moran
+photo: francis-moran-avatar.svg
+Senior Manager
+
+### Allison Jubelirer
+photo: allison-jubelirer_d9fql0.jpg
+link: /who-we-are/allison-jubelirer
+Accounting Specialist
+
+### Francis A. Moran Jr.
+photo: francis-a-moran-jr-avatar.svg
+Senior Accountant
+
+### Stanley I Vericain, MS
+photo: stanley-i-vericain-avatar.svg
+Tax Accountant (former)
+
+### Anthony LaBlanc
+photo: anthony-lablanc-avatar.svg
+Tax Intern
 
 <!-- block: content-prose -->
 ## Proudly serving clients from Port Chester to across the country
