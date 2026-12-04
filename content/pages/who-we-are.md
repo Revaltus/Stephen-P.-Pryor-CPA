@@ -64,6 +64,7 @@ Senior Accountant
 
 ### Francis Moran
 photo: francis-moran-avatar.svg
+link: /who-we-are/francis-moran
 Senior Manager
 
 ### Allison Jubelirer
