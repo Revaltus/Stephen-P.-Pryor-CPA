@@ -29,7 +29,7 @@ Behind the experience and expertise is a team of people who genuinely enjoy help
 
 ### Stephen P. Pryor, CPA
 photo: stephen-pryor_bkrpaj.jpg
-link: /who-we-are/stephen-p-pryor
+link: /who-we-are/stephen-pryor
 Partner
 
 ### Shawn Wilson, CPA
@@ -70,18 +70,6 @@ Senior Manager
 photo: allison-jubelirer_d9fql0.jpg
 link: /who-we-are/allison-jubelirer
 Accounting Specialist
-
-### Francis A. Moran Jr.
-photo: francis-a-moran-jr-avatar.svg
-Senior Accountant
-
-### Stanley I Vericain, MS
-photo: stanley-i-vericain-avatar.svg
-Tax Accountant (former)
-
-### Anthony LaBlanc
-photo: anthony-lablanc-avatar.svg
-Tax Intern
 
 <!-- block: content-prose -->
 ## Proudly serving clients from Port Chester to across the country
