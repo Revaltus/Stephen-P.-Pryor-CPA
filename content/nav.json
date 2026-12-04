@@ -41,11 +41,6 @@
       "url": "/who-we-are",
       "children": [
         {
-          "label": "Stephen P. Pryor, CPA",
-          "url": "/who-we-are/stephen-p-pryor",
-          "sideNavOnly": true
-        },
-        {
           "label": "Shawn Wilson, CPA",
           "url": "/who-we-are/shawn-wilson",
           "sideNavOnly": true
