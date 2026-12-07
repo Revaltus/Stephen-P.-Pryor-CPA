@@ -111,7 +111,7 @@ The IRS [filing page](https://www.irs.gov/filing) is a good starting point for t
 
 ## Get a second set of eyes before you file
 
-If you've already prepared your own return, or you're about to, our team can review it with you before it goes out and walk you through anything worth a closer look. Contact Stephen P. Pryor, CPA in Port Chester to set up a second-opinion review, an amended return check, or year-round tax planning built around your life.
+If you've already prepared your own return, or you're about to, our team can review it with you before it goes out and walk you through anything worth a closer look. [Contact](/contact) Stephen P. Pryor, CPA in Port Chester to set up a second-opinion review, an amended return check, or year-round tax planning built around your life.
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions
