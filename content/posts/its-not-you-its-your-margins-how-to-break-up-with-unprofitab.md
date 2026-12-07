@@ -41,7 +41,7 @@ Job-cost reports show margin by job. A customer profitability review looks at ma
 
 Here is a hypothetical. A remodel job looks like your best performer on the job report. But once you account for many hours of revisions, messages, and rework, it may rank much lower. Meanwhile, your largest customer by revenue may leave less behind than you expected, while tying up your cash for long stretches. Seeing this clearly is what lets you decide with confidence.
 
-This kind of review is only as good as your bookkeeping. When costs are coded to jobs and customers every month, the picture is clear. That is why [monthly bookkeeping with job-cost tracking](/what-we-do/outsourced-accounting/bookkeeping) is central to how our team supports contractors.
+This kind of review is only as good as your bookkeeping. When costs are coded to jobs and customers every month, the picture is clear. That is why monthly bookkeeping with job-cost tracking is central to how our team supports contractors.
 
 ## Set a floor before you set a feeling
 
