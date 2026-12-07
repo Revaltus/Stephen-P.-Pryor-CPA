@@ -69,7 +69,7 @@ Software finds the deductions you describe. It doesn't know what you forgot to m
 - Education-related credits
 - Home office or vehicle costs tied to self-employed work, with records that hold up
 
-Retirement savings deserve their own look. Contributions can change your tax picture, and our [retirement plan analysis](/what-we-do/advisory/retirement-plan-analysis) compares the plan types so you can choose with confidence. The IRS [credits and deductions page](https://www.irs.gov/credits-deductions) is also a helpful checklist if you want to scan for gaps yourself.
+Retirement savings deserve their own look. Contributions can change your tax picture, and our retirement plan analysis compares the plan types so you can choose with confidence. The IRS [credits and deductions page](https://www.irs.gov/credits-deductions) is also a helpful checklist if you want to scan for gaps yourself.
 
 **How to catch it:** Before you file, read last year's return next to this year's. If something disappeared and your circumstances didn't change, it's worth a second look.
 
@@ -111,7 +111,7 @@ The IRS [filing page](https://www.irs.gov/filing) is a good starting point for t
 
 ## Get a second set of eyes before you file
 
-If you've already prepared your own return, or you're about to, our team can review it with you before it goes out and walk you through anything worth a closer look. Contact Stephen P. Pryor, CPA in Port Chester at [/contact](/contact) to set up a second-opinion review, an amended return check, or year-round tax planning built around your life.
+If you've already prepared your own return, or you're about to, our team can review it with you before it goes out and walk you through anything worth a closer look. Contact Stephen P. Pryor, CPA in Port Chester to set up a second-opinion review, an amended return check, or year-round tax planning built around your life.
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions
