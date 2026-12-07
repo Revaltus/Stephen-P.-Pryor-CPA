@@ -75,8 +75,6 @@ Our team uses this same big-picture lens when business owners in construction, r
 
 If you're weighing a purchase against renting and want a supportive second set of eyes, [book a home-buying tax planning conversation](/contact) with our team. We'll listen to your goals and talk through how the decision fits your tax picture.
 
-*This article is general information and not tax, legal, or financial advice. Rules and limits change, so confirm current requirements with the IRS or a qualified professional before making decisions.*
-
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions
 

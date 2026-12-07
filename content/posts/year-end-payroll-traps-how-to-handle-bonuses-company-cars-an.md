@@ -100,7 +100,7 @@ The IRS also keeps a plain overview of [employment taxes for small businesses](h
 
 ## What this looks like with a fixed monthly fee
 
-Part of why year-end feels like a scramble is that payroll, bookkeeping, and tax sit in three places. A bonus approved on the job site never reaches the person who files the quarterly return. Our [payroll compliance service](/what-we-do/outsourced-accounting/payroll) bundles bookkeeping, tax, and payroll filing into one fixed monthly fee, so the person who sees your bonus also sees the books and the filing calendar. If you work on public contracts, certified payroll and prevailing wage reports come from the same data. You can see how this fits contractors on our [construction page](/specialties/construction).
+Part of why year-end feels like a scramble is that payroll, bookkeeping, and tax sit in three places. A bonus approved on the job site never reaches the person who files the quarterly return. Our payroll compliance service bundles bookkeeping, tax, and payroll filing into one fixed monthly fee, so the person who sees your bonus also sees the books and the filing calendar. If you work on public contracts, certified payroll and prevailing wage reports come from the same data. You can see how this fits contractors on our [construction page](/specialties/construction).
 
 ## Get your payroll reviewed before December
 

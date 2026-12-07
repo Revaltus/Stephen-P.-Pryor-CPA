@@ -48,7 +48,7 @@ Start with these accounts and work through each one for every month of the year:
 
 Watch for the things that quietly throw a reconciliation off. Deposits sitting in transit at year-end, checks written to suppliers that haven't cleared, duplicate bank feed entries in QuickBooks, and a customer payment applied to the wrong invoice are the usual suspects. If a number won't tie out, flag it early, while the details are still fresh.
 
-Our [bookkeeping service](/what-we-do/outsourced-accounting/bookkeeping) is built around this kind of monthly reconciliation of bank, credit card, and electronic transactions into QuickBooks, so year-end is a review.
+Our bookkeeping service is built around this kind of monthly reconciliation of bank, credit card, and electronic transactions into QuickBooks, so year-end is a review.
 
 ## Separate personal spending from the business
 
@@ -89,7 +89,7 @@ If you pay employees or outside help, the paperwork all comes due in January.
 
 **Payroll.** Reconcile your payroll reports to your books. Wages, withholdings, and employer taxes in the ledger should match your quarterly Form 941 filings and your New York quarterly filings. W-2s are also generally due January 31, so any employee address changes or classification questions should be settled before the last payroll of the year.
 
-Our [payroll team](/what-we-do/outsourced-accounting/payroll) handles payroll tax filings plus W-2 and 1099 processing, so those records line up with the books.
+Our team handles payroll tax filings plus W-2 and 1099 processing, so those records line up with the books.
 
 Owner retirement contributions are the last piece. Some plan deadlines arrive well before December, so ask your CPA which ones apply to your business.
 

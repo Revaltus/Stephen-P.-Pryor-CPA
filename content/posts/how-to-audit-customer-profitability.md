@@ -38,7 +38,6 @@ Direct costs like labor, materials, and food and beverage supplies are the easy 
 - **Construction:** Extra work that was agreed to in conversation but never written up as a change order, retainage that ties up cash after the work is done, and extra paperwork such as pay applications, lien waivers, and certified payroll and prevailing wage reporting on public works contracts.
 - **Real estate:** Tenants or owners who need extra management time, repairs and turnover that take more attention than expected, and slow rent or fee collection that affects your cash flow.
 - **Restaurants, bars, and pubs:** Heavy discounting or comped items for certain groups, large event bookings that need extra staffing, and card processing fees that vary by how guests pay.
-- **Service businesses:** Clients who need frequent revisions, last-minute requests, or extra meetings, and invoices that take a long time to be paid.
 
 Across all of them, slow payment and administrative time are worth a look. They do not appear as a line on the invoice, but they affect how much your team has left for other work.
 
@@ -104,7 +103,7 @@ That is where our [advisory services](/what-we-do/advisory) come in. As a small 
 
 ## See which customers support your business
 
-If you would like a clearer view of where your results come from, our team can walk through a customer profitability review with you. We start with your existing books, learn how your business and billing work, and explain what we find in plain English. [Book a customer profitability review](/contact) with our Port Chester office.
+If you would like a clearer view of where your results come from, our team can walk through a customer profitability review with you. We start with your existing books, learn how your business and billing work, and explain what we find in plain English. [Book a time to talk with our team.](/contact)
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions

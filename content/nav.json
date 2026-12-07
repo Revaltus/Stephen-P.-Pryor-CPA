@@ -38,7 +38,54 @@
     },
     {
       "label": "Who We Are",
-      "url": "/who-we-are"
+      "url": "/who-we-are",
+      "children": [
+        {
+          "label": "Shawn Wilson, CPA",
+          "url": "/who-we-are/shawn-wilson",
+          "sideNavOnly": true
+        },
+        {
+          "label": "Nicholas Vergara",
+          "url": "/who-we-are/nicholas-vergara",
+          "sideNavOnly": true
+        },
+        {
+          "label": "Denise Romano, CPA",
+          "url": "/who-we-are/denise-romano",
+          "sideNavOnly": true
+        },
+        {
+          "label": "Nancy Pryor",
+          "url": "/who-we-are/nancy-pryor",
+          "sideNavOnly": true
+        },
+        {
+          "label": "Kelly Pryor",
+          "url": "/who-we-are/kelly-pryor",
+          "sideNavOnly": true
+        },
+        {
+          "label": "Angelique Lecaj",
+          "url": "/who-we-are/angelique-lecaj",
+          "sideNavOnly": true
+        },
+        {
+          "label": "Allison Jubelirer",
+          "url": "/who-we-are/allison-jubelirer",
+          "sideNavOnly": true
+        },
+        {
+          "label": "Stephen P. Pryor, CPA",
+          "url": "/who-we-are/stephen-pryor",
+          "sideNavOnly": true
+        },
+        {
+          "label": "Francis Moran",
+          "url": "/who-we-are/francis-moran",
+          "sideNavOnly": true
+        }
+      ]
     },
     {
       "label": "Resources",

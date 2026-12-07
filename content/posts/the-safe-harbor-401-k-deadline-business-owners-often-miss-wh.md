@@ -72,9 +72,11 @@ Construction payroll has features that general plan-provider material may not ad
 
 **Union employees.** Workers covered by a collective bargaining agreement that provides for retirement benefits can generally be excluded from your 401(k) and from testing. Union pension or annuity contributions are a separate obligation, so it helps to coordinate them with your plan.
 
-**Public works.** On prevailing wage jobs, certain bona fide fringe benefit contributions may count toward the fringe portion of the required wage rate, provided they are handled properly on certified payroll. Our [payroll compliance team](/what-we-do/outsourced-accounting/payroll) supports contractors on public works contracts and can walk through how a plan fits before you set your contribution approach.
+**Public works.** On prevailing wage jobs, certain bona fide fringe benefit contributions may count toward the fringe portion of the required wage rate, provided they are handled properly on certified payroll. Certified payroll and prevailing wage compliance are worth sorting out before you set your contribution approach.
 
-**Multiple entities.** Many contractor owners run a construction company, a separate equipment or real estate entity, and sometimes a management company. Related businesses can be treated as one employer for plan purposes, which affects who must be covered. Our team provides multi-entity tax planning and cash-flow consulting for owners of construction and hospitality businesses, and this is one of the first things we review.
+**Multiple entities.** Many contractor owners run a construction company, a separate equipment or real estate entity, and sometimes a management company. Related businesses can be treated as one employer for plan purposes, which affects who must be covered. This is worth mapping out before you choose a plan design.
+
+Every contractor's mix of crews, union agreements, public jobs, and entities is different. [Contact our team](/contact) to talk through your situation, and we will help you sort out what applies to you.
 
 ## SECURE 2.0 changes to check before you adopt
 
@@ -90,7 +92,7 @@ The safe harbor contribution can generally work alongside these provisions, but 
 
 ## A fall checklist for contractors
 
-A simple order of operations our team can walk through with construction clients in a [retirement plan analysis](/what-we-do/advisory/retirement-plan-analysis) meeting:
+A simple order of operations our team can walk through with construction clients in a retirement plan analysis meeting:
 
 1. **Early fall:** Run a projected deferral test using year-to-date payroll.
 2. **Mid fall:** Compare the match and the nonelective using your actual crew participation and headcount.
@@ -98,7 +100,7 @@ A simple order of operations our team can walk through with construction clients
 4. **Before year-end:** Review the owner's deferral total against the current limit, including any catch-up.
 5. **Before your return due date:** Deposit the employer contribution and confirm the deduction on the business return.
 
-This fits with the rest of your tax picture. The employer contribution is a business deduction that can affect estimated payments, and it interacts with your entity choice. For more on how the pieces connect for contractors, see our [construction CPA page](/specialties/construction).
+This fits with the rest of your tax picture. The employer contribution is a business deduction that can affect estimated payments, and it interacts with your entity choice. For more on how the pieces connect for contractors, see our [construction page](/specialties/construction).
 
 ## Common Questions
 

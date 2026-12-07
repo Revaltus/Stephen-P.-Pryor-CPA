@@ -52,7 +52,7 @@ A subscription review is most useful when it leads to a decision, not just a spr
 
 A one-time cleanup feels great, but new subscriptions naturally appear over time. Team members find helpful tools, and free trials convert to paid plans. A regular, short review cycle tends to work better than one big cleanup.
 
-For businesses, consider tying the review to your bookkeeping close. If your books are reconciled monthly, that's a natural moment to look for new or duplicate recurring charges. For individuals, a yearly review timed to tax planning season can fit nicely, and the [AICPA-CIMA](https://www.aicpa-cima.com/resources/landing/personal-financial-planning) offers general personal financial planning resources on managing recurring costs against long-term goals.
+For businesses, consider tying the review to your bookkeeping close. If your books are reconciled monthly, that's a natural moment to look for new or duplicate recurring charges. For individuals, a yearly review timed to tax planning season can fit nicely.
 
 Consistency matters more than frequency. A restaurant owner who reviews software costs on a regular schedule, or a household that checks recurring charges at tax time, is in a good position to notice overlap early. The right rhythm is the one you'll keep.
 
