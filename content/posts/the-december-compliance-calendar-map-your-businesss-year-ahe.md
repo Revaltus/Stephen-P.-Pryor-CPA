@@ -79,7 +79,7 @@ Put each expiration date on the calendar with a reminder set a few months ahead.
 
 This is where the details matter most. If you run a business entity in New York, New Jersey, or Connecticut, each state has its own report schedule. New York LLCs file a biennial statement, New Jersey entities file an annual report, and Connecticut has its own annual report. If you work across state lines, you may have more than one.
 
-Payroll adds another layer. Federal and state payroll returns, year-end wage statements, and unemployment filings all have fixed dates, and each state you have employees in adds its own rules. Our [payroll compliance support](/what-we-do/outsourced-accounting/payroll) covers payroll tax filings across New York, New Jersey, and Connecticut, including employers with multiple locations or seasonal swings.
+Payroll adds another layer. Federal and state payroll returns, year-end wage statements, and unemployment filings all have fixed dates, and each state you have employees in adds its own rules. Our outsourced accounting services include payroll compliance support which covers payroll tax filings across New York, New Jersey, and Connecticut, including employers with multiple locations or seasonal swings.
 
 Here is a general picture of what early in the year can look like for a business with employees and a pass-through entity:
 
