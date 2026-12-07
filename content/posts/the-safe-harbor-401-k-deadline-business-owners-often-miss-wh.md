@@ -92,7 +92,7 @@ The safe harbor contribution can generally work alongside these provisions, but 
 
 ## A fall checklist for contractors
 
-A simple order of operations our team can walk through with construction clients in a [retirement plan analysis](/what-we-do/advisory/retirement-plan-analysis) meeting:
+A simple order of operations our team can walk through with construction clients in a retirement plan analysis meeting:
 
 1. **Early fall:** Run a projected deferral test using year-to-date payroll.
 2. **Mid fall:** Compare the match and the nonelective using your actual crew participation and headcount.
@@ -100,7 +100,7 @@ A simple order of operations our team can walk through with construction clients
 4. **Before year-end:** Review the owner's deferral total against the current limit, including any catch-up.
 5. **Before your return due date:** Deposit the employer contribution and confirm the deduction on the business return.
 
-This fits with the rest of your tax picture. The employer contribution is a business deduction that can affect estimated payments, and it interacts with your entity choice. For more on how the pieces connect for contractors, see our [construction CPA page](/specialties/construction).
+This fits with the rest of your tax picture. The employer contribution is a business deduction that can affect estimated payments, and it interacts with your entity choice. For more on how the pieces connect for contractors, see our [construction page](/specialties/construction).
 
 ## Common Questions
 
