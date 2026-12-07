@@ -76,7 +76,7 @@ Construction payroll has features that general plan-provider material may not ad
 
 **Multiple entities.** Many contractor owners run a construction company, a separate equipment or real estate entity, and sometimes a management company. Related businesses can be treated as one employer for plan purposes, which affects who must be covered. This is worth mapping out before you choose a plan design.
 
-Every contractor's mix of crews, union agreements, public jobs, and entities is different. Contact our [payroll compliance team](/what-we-do/outsourced-accounting/payroll) to discuss your situation, and we will help you sort out what applies to you.
+Every contractor's mix of crews, union agreements, public jobs, and entities is different. [Contact our team](/contact) to talk through your situation, and we will help you sort out what applies to you.
 
 ## SECURE 2.0 changes to check before you adopt
 
