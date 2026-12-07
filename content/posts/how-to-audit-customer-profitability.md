@@ -103,7 +103,7 @@ That is where our [advisory services](/what-we-do/advisory) come in. As a small 
 
 ## See which customers support your business
 
-If you would like a clearer view of where your results come from, our team can walk through a customer profitability review with you. We start with your existing books, learn how your business and billing work, and explain what we find in plain English. [Book a ](/contact)time to talk with our team.
+If you would like a clearer view of where your results come from, our team can walk through a customer profitability review with you. We start with your existing books, learn how your business and billing work, and explain what we find in plain English. [Book a time to talk with our team.](/contact)
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions
