@@ -72,9 +72,11 @@ Construction payroll has features that general plan-provider material may not ad
 
 **Union employees.** Workers covered by a collective bargaining agreement that provides for retirement benefits can generally be excluded from your 401(k) and from testing. Union pension or annuity contributions are a separate obligation, so it helps to coordinate them with your plan.
 
-**Public works.** On prevailing wage jobs, certain bona fide fringe benefit contributions may count toward the fringe portion of the required wage rate, provided they are handled properly on certified payroll. Our [payroll compliance team](/what-we-do/outsourced-accounting/payroll) supports contractors on public works contracts and can walk through how a plan fits before you set your contribution approach.
+**Public works.** On prevailing wage jobs, certain bona fide fringe benefit contributions may count toward the fringe portion of the required wage rate, provided they are handled properly on certified payroll. Certified payroll and prevailing wage compliance are worth sorting out before you set your contribution approach.
 
-**Multiple entities.** Many contractor owners run a construction company, a separate equipment or real estate entity, and sometimes a management company. Related businesses can be treated as one employer for plan purposes, which affects who must be covered. Our team provides multi-entity tax planning and cash-flow consulting for owners of construction and hospitality businesses, and this is one of the first things we review.
+**Multiple entities.** Many contractor owners run a construction company, a separate equipment or real estate entity, and sometimes a management company. Related businesses can be treated as one employer for plan purposes, which affects who must be covered. This is worth mapping out before you choose a plan design.
+
+Every contractor's mix of crews, union agreements, public jobs, and entities is different. Contact our [payroll compliance team](/what-we-do/outsourced-accounting/payroll) to discuss your situation, and we will help you sort out what applies to you.
 
 ## SECURE 2.0 changes to check before you adopt
 
