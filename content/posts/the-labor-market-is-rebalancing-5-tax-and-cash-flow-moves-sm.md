@@ -32,7 +32,6 @@ When the market is tight, speed matters most. Overtime gets approved quickly, wa
 - [**Construction**](/specialties/construction/)**:** Crews, subs, and overtime can be planned around your job schedule instead of last-minute needs.
 - [**Real estate**](/specialties/real-estate/)**:** Property managers, leasing teams, and maintenance help can be staffed and classified with more care.
 - [**Restaurants, bars, and pubs**](/specialties/restaurants/)**:** Seasonal and weekend scheduling, tipped staff, and overtime can be set up to fit your busy and slow periods.
-- **Other service businesses:** Hiring pace and payroll budgets can follow your real revenue.
 
 ## Compare overtime with a new hire before your busy season
 
