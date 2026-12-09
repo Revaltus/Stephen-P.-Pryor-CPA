@@ -5,8 +5,8 @@ date: 2026-08-31
 content_type: blog
 author: "Stephen P. Pryor, CPA"
 excerpt: "Business credit card rewards aren't just a perk. Learn how to match your card to your actual spending, keep rewards out of tax trouble, and use points as a real cash-flow tool."
-image: business-owner-reviewing-credit-card-statement.jpg
-image_alt: "Small business owner reviewing a credit card rewards statement at a desk"
+image: business-credit-card-rewards.jpg
+image_alt: "Small business owner reviewing a credit card rewards statement on their laptop."
 tags: ["credit cards", "tax planning", "cash flow", "bookkeeping"]
 meta_title: "Business Credit Card Rewards Strategy | Port Chester CPA"
 meta_description: "Learn if business credit card rewards are taxable, how to pick the right card for your spending, and how to reconcile points with your bookkeeping."
