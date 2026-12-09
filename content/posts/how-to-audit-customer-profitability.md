@@ -5,8 +5,8 @@ date: 2026-12-02
 content_type: blog
 author: "Stephen P. Pryor, CPA"
 excerpt: "Revenue and profit are not the same thing. Here is a simple way for contractors, real estate businesses, restaurants, bars, pubs, and service businesses to see which customers truly support their business."
-image: contractor-reviewing-blueprints-job-site.jpg
-image_alt: "Contractor in a hard hat reviewing blueprints on a construction site"
+image: how-to-audit.jpg
+image_alt: "Two carpenters review documents on a laptop in a shop."
 tags: ["Small Business", "Construction", "Real Estate", "Restaurants", "Profitability", "Advisory"]
 categories: [c-8ac9bc]
 meta_title: "Customer Profitability Analysis for Small Business | Pryor CPA"
@@ -46,8 +46,6 @@ The practical approach is simple: add these costs back to each customer and see 
 ## A simple way to build your customer view
 
 You do not need special software. You need organized books and a steady habit. Start with revenue by customer, subtract the direct costs of serving them, then add the hidden costs you can reasonably estimate from your files and calendar.
-
-![Contractor at a desk reviewing invoices and job costs on a laptop](/content-assets/contractor-reviewing-invoices-laptop.jpg)
 
 Here is a sequence many owners find helpful:
 
