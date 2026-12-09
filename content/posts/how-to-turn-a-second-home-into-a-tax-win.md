@@ -5,7 +5,7 @@ date: 2026-09-22
 content_type: blog
 author: "Stephen P. Pryor, CPA"
 excerpt: "The IRS looks at how many days you use your second home, not what your mortgage calls it. Here's a plain-English look at how the 14-day rule works."
-image: lake-house-vacation-property-exterior.jpg
+image: second-home.jpg
 image_alt: "A lakeside vacation home exterior representing a second home that could qualify for rental tax treatment"
 tags: ["Real Estate", "Individual Tax", "Tax Planning"]
 meta_title: "Second Home Tax Rules: The IRS 14-Day Test Explained"
