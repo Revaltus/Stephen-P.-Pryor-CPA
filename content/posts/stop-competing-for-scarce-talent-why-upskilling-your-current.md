@@ -5,8 +5,8 @@ date: 2026-12-02
 content_type: blog
 author: "Stephen P. Pryor, CPA"
 excerpt: "Hiring is tough for every small business. A Port Chester CPA firm explains how to think about the cost, tax treatment, and payoff of training the team you already have, whether you run a construction company, rental properties, or a bar or restaurant."
-image: construction-crew-training-on-job-site.jpg
-image_alt: "Construction foreman showing a crew member how to use a tool on a job site"
+image: upskilling.jpg
+image_alt: "Team sits in a meeting in a modern office boardroom."
 tags: ["Construction", "Real Estate", "Restaurants", "Payroll", "Tax Planning", "Hiring"]
 categories: [c-8ac9bc]
 meta_title: "Upskilling Employees Labor Shortage: Small Business Guide"
@@ -77,8 +77,6 @@ The goal is to line up the promotion date, the classification, and the paperwork
 ## Pick one skill gap and one person to start
 
 You do not need a company-wide academy. One skill gap and one person is a great place to begin.
-
-![Experienced carpenter coaching an apprentice on a framing project](/content-assets/apprentice-carpenter-learning-with-mentor.jpg)
 
 Think about where the shortage affects your business most. It might be a foreman who can run a job independently, a property manager who can handle vendor and tenant issues, or a shift manager who can open and close a bar or restaurant with confidence.
 
