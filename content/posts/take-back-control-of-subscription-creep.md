@@ -5,8 +5,8 @@ date: 2026-08-31
 content_type: blog
 author: "Stephen P. Pryor, CPA"
 excerpt: "Small recurring charges can add up quietly for individuals and small businesses alike. A simple, regular subscription review helps you keep the tools you value and let go of the rest."
-image: recurring-subscription-charges-review.jpg
-image_alt: "Person reviewing monthly bank statements and recurring charges on a laptop at a kitchen table"
+image: subscription-creep.jpg
+image_alt: "Person reviewing monthly bank statements and recurring charges on a mobile phone"
 tags: ["budgeting", "expense management", "small business finance"]
 meta_title: "Subscription Creep: How to Audit Recurring Costs"
 meta_description: "Subscription creep can quietly stretch household and business budgets. Learn a simple subscription review routine for construction, real estate, bars and restaurants, and households."
