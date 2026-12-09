@@ -5,8 +5,8 @@ date: 2026-08-31
 content_type: blog
 author: "Stephen P. Pryor, CPA"
 excerpt: "Most pet expenses aren't deductible, but guard dogs, service animals, and legitimate breeding operations can qualify under narrow IRS rules. Here's where the line actually falls."
-image: guard-dog-construction-site.jpg
-image_alt: "A trained dog standing watch at a fenced construction site at dusk"
+image: working-dog.jpg
+image_alt: "A golden retriever sits on the floor next to its owner who is working on their laptop."
 tags: ["Tax Planning", "Small Business Tax", "Construction", "Individual Tax"]
 meta_title: "Dog Care Tax Deduction: What the IRS Actually Allows"
 meta_description: "Can you deduct your dog? Almost never, but guard dogs, service animals, and working dogs sometimes qualify. A Port Chester CPA explains the IRS rules."
