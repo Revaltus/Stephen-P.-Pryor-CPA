@@ -5,8 +5,8 @@ date: 2026-08-31
 content_type: blog
 author: "Stephen P. Pryor, CPA"
 excerpt: "Renting or buying is about more than a feeling. Here's a plain-spoken look at the costs, the tax questions, and the timeline to think through before you sign anything."
-image: family-reviewing-finances-at-kitchen-table.jpg
-image_alt: "A couple reviewing financial documents and a calculator at their kitchen table while considering buying a home"
+image: rent-or-buy-home.jpg
+image_alt: "A couple tours a home with a realtor and they consider buying or renting the home."
 tags: ["financial planning", "homeownership", "individual tax planning"]
 meta_title: "Buy vs Rent a Home: The Financial Math Explained"
 meta_description: "Is renting better than buying? A Port Chester, NY CPA walks through the costs, tax questions, and break-even timeline to weigh before you decide."

@@ -5,8 +5,8 @@ date: 2026-12-02
 content_type: blog
 author: "Stephen P. Pryor, CPA"
 excerpt: "Tax software checks your math, not your judgment. Here are seven areas worth double-checking on a self-prepared personal return, and how to review each one before you file."
-image: contractor-reviewing-tax-paperwork-at-desk.jpg
-image_alt: "A person sitting at a desk reviewing tax paperwork and a laptop before filing a return"
+image: diy-filing-mistakes.jpg
+image_alt: "A person sitting at a desk reviewing tax paperwork before filing a return"
 tags: ["Tax Planning", "Individual Tax", "Self-Employed"]
 categories: [c-8ac9bc, c-bf6c23]
 meta_title: "DIY Tax Filing Mistakes Individuals Make (and Fixes)"

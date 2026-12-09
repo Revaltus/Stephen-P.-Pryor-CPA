@@ -5,7 +5,7 @@ date: 2026-08-31
 content_type: blog
 author: "Stephen P. Pryor, CPA"
 excerpt: "An emergency fund helps, but HSAs, FSAs, and the medical expense deduction do the real work of blunting the financial damage of a health crisis."
-image: hsa-medical-savings-planning.jpg
+image: medical-debt.jpg
 image_alt: "Person reviewing medical bills and financial paperwork at a kitchen table"
 tags: ["tax planning", "HSA", "individual tax", "financial planning"]
 meta_title: "How to Plan for Unexpected Medical Expenses | CPA Guide"

@@ -5,8 +5,8 @@ date: 2026-11-24
 content_type: blog
 author: "Stephen P. Pryor, CPA"
 excerpt: "Safe harbor 401(k) decisions are easiest in the fall, well before year-end. Here is how timing, match versus nonelective contributions, and SECURE 2.0 fit into planning for Port Chester contractors."
-image: contractor-reviewing-401k-plan-paperwork.jpg
-image_alt: "Construction business owner reviewing retirement plan paperwork at a desk"
+image: 401k-plan.jpg
+image_alt: "Mobile phone displaying the IRS website with 401k information."
 tags: ["401(k) planning", "construction", "year-end tax planning", "retirement plans"]
 categories: [c-8ac9bc, c-bf6c23]
 meta_title: "Safe Harbor 401(k) Deadline for Contractors | Port Chester CPA"
@@ -65,8 +65,6 @@ Providers and payroll systems have their own cutoffs, and plan documents sometim
 ## Seasonal crews, union hours, and prevailing wage jobs
 
 Construction payroll has features that general plan-provider material may not address. They can affect who is covered, what you owe, and how contributions are treated on public jobs.
-
-![Construction crew working on a job site](/content-assets/construction-crew-on-job-site.jpg)
 
 **Seasonal and part-time workers.** Eligibility rules decide who is in the test and who receives the safe harbor contribution. Under the SECURE Act and SECURE 2.0, long-term part-time employees may become eligible to defer after meeting certain hour requirements over consecutive years. If you bring a crew on each spring, tracking hours helps you stay ahead of this.
 

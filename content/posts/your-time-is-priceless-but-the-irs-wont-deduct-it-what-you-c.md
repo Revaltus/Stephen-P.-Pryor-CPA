@@ -5,8 +5,8 @@ date: 2026-08-31
 content_type: blog
 author: "Stephen P. Pryor, CPA"
 excerpt: "You can't deduct your time spent volunteering, but many of the out-of-pocket costs, from mileage to materials, are fully deductible if you keep the right records."
-image: volunteer-loading-donation-boxes.jpg
-image_alt: "Volunteers loading boxes of donated supplies into a car for a community charity project"
+image: volunteering.jpg
+image_alt: "Volunteers loading boxes of donated food for a charity project."
 tags: ["tax planning", "charitable deductions", "individual tax"]
 meta_title: "Tax Deductions for Volunteering: What Qualifies"
 meta_description: "Volunteer time isn't deductible, but mileage, supplies, and unreimbursed costs often are. A Port Chester, NY CPA explains the IRS rules and recordkeeping."

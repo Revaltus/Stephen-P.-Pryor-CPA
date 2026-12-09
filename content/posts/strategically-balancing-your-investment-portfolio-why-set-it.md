@@ -5,7 +5,7 @@ date: 2026-08-31
 content_type: blog
 author: "Stephen P. Pryor, CPA"
 excerpt: "A balanced investment portfolio can shift over time. Here's how drift, changing goals, and the tax side of rebalancing fit into a year-round planning conversation with your CPA."
-image: reviewing-investment-portfolio-documents.jpg
+image: investment-portfolio.jpg
 image_alt: "Person reviewing investment portfolio statements and charts at a desk"
 tags: ["investment portfolio", "tax planning", "advisory services"]
 meta_title: "Balanced Investment Portfolio: A CPA's Rebalancing Guide"

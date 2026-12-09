@@ -5,8 +5,8 @@ date: 2026-08-31
 content_type: blog
 author: "Stephen P. Pryor, CPA"
 excerpt: "Insurance coverage works best when it reflects your net worth, income, and business risk. Here's how to think through personal and business coverage before you talk with a licensed insurance professional."
-image: family-reviewing-financial-documents-at-table.jpg
-image_alt: "A family reviewing financial and insurance documents together at a kitchen table"
+image: insuring-where-it-counts.jpg
+image_alt: "A man reviews financial and insurance documents at a kitchen table"
 tags: ["insurance planning", "risk management", "financial planning", "business advisory"]
 meta_title: "How Much Insurance Coverage Do You Need? | CPA Guide"
 meta_description: "Learn how to think about insurance coverage in terms of your net worth, income, and business risk. A Port Chester, NY CPA team explains a simple, risk-based approach."

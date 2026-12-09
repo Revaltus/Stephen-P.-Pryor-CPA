@@ -5,8 +5,8 @@ date: 2026-08-31
 content_type: blog
 author: "Stephen P. Pryor, CPA"
 excerpt: "A Port Chester CPA explains how cash flow, mileage, vehicle type, and Section 179 rules can shape your lease-vs-buy decision, beyond the monthly payment."
-image: contractor-and-realtor-comparing-vehicles.jpg
-image_alt: "Small business owner standing next to a work truck while considering a vehicle lease or purchase decision"
+image: auto-lease-vs-buy.jpg
+image_alt: "Small business owner standing next to a car while considering a vehicle lease or purchase decision"
 tags: ["tax planning", "business vehicles", "Section 179", "small business tax"]
 meta_title: "Lease vs Buy a Car: A CPA's Framework for Owners"
 meta_description: "Weighing lease vs buy a car for your business? A Port Chester, NY CPA explains the cash flow, mileage, and Section 179 questions to talk through first."

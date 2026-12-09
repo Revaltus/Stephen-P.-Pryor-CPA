@@ -5,8 +5,8 @@ date: 2026-08-31
 content_type: blog
 author: "Stephen P. Pryor, CPA"
 excerpt: "Long-term care is one of the most important expenses to plan for. See how insurance, VA benefits, and savings can work together so a health event doesn't become a financial one."
-image: adult-child-discussing-finances-with-senior-parent.jpg
-image_alt: "An adult daughter reviewing financial documents with her aging father at the kitchen table"
+image: long-term-care.jpg
+image_alt: "An advisor discusses options with a senior couple at a kitchen table"
 tags: ["Individual Tax Planning", "Retirement Planning", "Elder Care Finance"]
 meta_title: "Long-Term Care Planning Costs: A CPA's Guide"
 meta_description: "Learn how long-term care insurance, VA Aid and Attendance benefits, and personal savings can work together, and why starting the planning conversation early gives your family more options."

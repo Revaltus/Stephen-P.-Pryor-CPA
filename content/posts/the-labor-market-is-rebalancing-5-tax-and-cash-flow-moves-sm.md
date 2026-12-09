@@ -5,8 +5,8 @@ date: 2026-12-02
 content_type: blog
 author: "Stephen P. Pryor, CPA"
 excerpt: "As the labor market settles, small businesses in construction, real estate, and restaurants have more options on hiring, overtime, and credits. Here is how to plan each choice with confidence."
-image: construction-crew-working-on-job-site.jpg
-image_alt: "A construction crew framing a building on a job site"
+image: labor-market.jpg
+image_alt: "A long line of potential new employees waiting to enter an office building."
 tags: ["Payroll", "Construction", "Real Estate", "Restaurants", "Tax Planning", "Cash Flow"]
 categories: [c-8ac9bc]
 meta_title: "Labor Market Tax Strategy for Small Business | Pryor CPA"
@@ -69,8 +69,6 @@ A helpful step is to review each working relationship, keep current insurance ce
 ## Budget payroll as a cash flow line
 
 A balanced labor market does not mean wages stop rising. It means changes can be easier to see coming, so you can plan for them. Whether you are bidding a job, setting menu prices, or budgeting for property operations, it helps to know what labor will really cost.
-
-![A contractor reviewing payroll figures on a laptop at a desk](/content-assets/contractor-reviewing-payroll-on-laptop.jpg)
 
 A workable payroll budget includes:
 

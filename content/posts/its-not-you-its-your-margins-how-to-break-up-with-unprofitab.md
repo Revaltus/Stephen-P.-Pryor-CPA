@@ -5,7 +5,7 @@ date: 2026-11-24
 content_type: blog
 author: "Stephen P. Pryor, CPA"
 excerpt: "Some of your biggest customers may be your least profitable. Here is how construction owners can find the real margin by customer, end the bad relationships, and win better terms from vendors."
-image: contractor-meeting-client-on-jobsite.jpg
+image: contractor.jpg
 image_alt: "A general contractor discussing project terms with a client on a residential construction site"
 tags: ["Construction", "Profit Margins", "Cash Flow", "Vendor Contracts"]
 categories: [c-8ac9bc]
@@ -84,8 +84,6 @@ Retainage deserves attention too. Track it separately rather than blending it in
 ## Renegotiate vendor contracts before you cancel them
 
 Customers are only half of your margin. Materials, equipment rentals, subcontractors, insurance, software, and dumpster services make up much of your direct costs, and it is worth checking in on those terms from time to time.
-
-![Stacks of lumber and building materials at a supply yard](/content-assets/lumber-yard-building-supplies.jpg)
 
 Start with a simple list. Pull a year of spending by vendor from QuickBooks and sort it from highest to lowest. The vendors at the top are usually the best ones to talk with first.
 

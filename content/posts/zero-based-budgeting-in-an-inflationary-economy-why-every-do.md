@@ -5,8 +5,8 @@ date: 2026-12-02
 content_type: blog
 author: "Stephen P. Pryor, CPA"
 excerpt: "When costs keep shifting, a fresh budget each month can bring clarity. Here is how small businesses in construction, real estate, restaurants, and bars and pubs can build a zero-based budget that connects to their books and tax planning."
-image: contractor-reviewing-monthly-budget-on-laptop.jpg
-image_alt: "A contractor sitting at a desk reviewing a monthly budget on a laptop next to blueprints"
+image: budgeting.jpg
+image_alt: "A restaurant manager discusses numbers with two workers while looking at a tablet."
 tags: ["budgeting", "small business", "construction", "real estate", "restaurants", "bars and pubs", "cash flow", "tax planning"]
 categories: [c-8ac9bc]
 meta_title: "Zero-Based Budgeting for Small Businesses"
@@ -67,8 +67,6 @@ In a finished budget, the tax reserve and savings sit right next to the supplier
 ## Use job costing to keep every line honest
 
 A zero-based budget works best when it is built on current, organized numbers. Your bookkeeping provides them.
-
-![Stacks of framing lumber at a residential construction site](/content-assets/lumber-stacked-at-construction-site.jpg)
 
 Here is what that can look like in each industry:
 

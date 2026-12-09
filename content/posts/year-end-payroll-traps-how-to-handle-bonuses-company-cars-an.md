@@ -5,8 +5,8 @@ date: 2026-12-02
 content_type: blog
 author: "Stephen P. Pryor, CPA"
 excerpt: "A short payroll review before the year closes can make January much smoother. Here is how Port Chester contractors can approach bonuses, personal use of company trucks, and W-2 data."
-image: contractor-reviewing-payroll-paperwork-office.jpg
-image_alt: "Construction company owner reviewing payroll paperwork at a desk in a job trailer office"
+image: construction-payroll.jpg
+image_alt: "Construction workers lined up at a team meeting."
 tags: ["Payroll", "Construction", "Year-End Planning", "W-2"]
 categories: [c-8ac9bc]
 meta_title: "Year-End Payroll Checklist for Construction Companies"
@@ -52,8 +52,6 @@ New York state and local withholding on supplemental pay follows its own rules, 
 ## Company trucks and personal use on the W-2
 
 This is the issue that surprises contractors most. When an employee uses a company vehicle for personal driving, including the commute in many cases, the value of that personal use is a taxable fringe benefit. It belongs on the W-2, and the rules sit in [IRS Publication 15-B](https://www.irs.gov/forms-pubs/about-publication-15-b).
-
-![Contractor's work pickup truck with ladder rack parked at a construction site](/content-assets/company-pickup-truck-job-site.jpg)
 
 Picture a superintendent who takes the pickup home each night, or an owner who uses the truck as a primary vehicle. Situations like these can involve personal use. The business can often deduct vehicle costs, but the personal share is generally treated as pay.
 
