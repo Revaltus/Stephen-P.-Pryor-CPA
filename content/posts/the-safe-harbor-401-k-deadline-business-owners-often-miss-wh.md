@@ -16,7 +16,7 @@ secondary_keywords: ["safe harbor 401(k) notice requirements", "401(k) year-end 
 canonical_url: https://pryorcpa.com/resources/the-safe-harbor-401-k-deadline-business-owners-often-miss-wh
 schema_markup: "FAQPage"
 answer_block: "Safe harbor 401(k) timing depends on the contribution type. A safe harbor match generally needs an employee notice before the plan year begins, while a nonelective safe harbor can often be adopted later, with the window narrowing as year-end approaches. Because deferrals come from actual paychecks, reviewing your plan in the fall gives you the most options. Confirm exact dates with your plan provider and the IRS."
-faq_block: [{"question":"What is the safe harbor 401(k) deadline?","answer":"It depends on the contribution type. A safe harbor match generally needs an employee notice before the plan year begins. A nonelective safe harbor can often be adopted later in the plan year, with the window closing shortly before year-end. Because dates vary by plan and provider, confirm yours with your plan documents and current IRS guidance."},{"question":"Do I need to send a notice for a nonelective safe harbor plan?","answer":"Generally no. The SECURE Act removed the annual notice requirement for plans that use only the nonelective safe harbor contribution. Employees must still be able to make or change their elections, and plans with a safe harbor match generally still need the notice. Check your plan document for any added requirements."},{"question":"Can I still set up a safe harbor plan late in the year?","answer":"For a brand-new plan, the options narrow as year-end approaches, because a new plan generally needs a minimum amount of time in its first plan year. An existing plan may have limited late-adoption choices. Reviewing your plan in the fall keeps more of them open."},{"question":"What is the difference between a safe harbor match and a nonelective contribution?","answer":"A safe harbor match is based on what each employee chooses to defer, so only participating employees receive it. A nonelective contribution goes to every eligible employee whether or not they defer. Our team can compare both using your actual payroll and participation."},{"question":"How do seasonal crews and union employees affect a 401(k) plan?","answer":"Seasonal and part-time employees may become eligible to defer after meeting certain hour requirements over consecutive years, so tracking hours is helpful. Employees covered by a collective bargaining agreement that provides retirement benefits can generally be excluded from the plan and testing. Union contributions are a separate obligation to coordinate."},{"question":"Can a 401(k) contribution count on prevailing wage jobs?","answer":"Certain bona fide fringe benefit contributions may count toward the fringe portion of the required wage rate on public works jobs, provided they are handled properly on certified payroll. Our payroll compliance team supports contractors with certified payroll and can review how a plan fits."},{"question":"Which SECURE 2.0 changes should contractors review?","answer":"Topics worth reviewing include automatic enrollment for many new plans, startup credits for smaller employers, Roth catch-up requirements for certain higher-paid employees, enhanced catch-up at certain ages, and flexibility for owner-only businesses. Effective dates and limits change, so confirm each against current IRS guidance."},{"question":"Who can help a Port Chester contractor plan a safe harbor 401(k)?","answer":"Our Port Chester CPA firm works with construction businesses across New York, New Jersey, and Connecticut on retirement plan analysis, payroll compliance, and year-end tax planning. A short fall meeting can help you compare options before your plan's cutoffs arrive."}]
+faq_block: [{"question":"What is the safe harbor 401(k) deadline?","answer":"It depends on the contribution type. For a calendar-year plan, a safe harbor match needs an employee notice 30 to 90 days before the year begins. A 3% nonelective can generally be adopted until about 30 days before year-end (around December 1), and a 4% nonelective can qualify after that. Confirm dates with your plan documents and current IRS guidance."},{"question":"Do I need to send a notice for a nonelective safe harbor plan?","answer":"Generally no. The SECURE Act removed the annual notice requirement for plans that use only the nonelective safe harbor contribution. Employees must still be able to make or change their elections, and plans with a safe harbor match generally still need the notice. Check your plan document for any added requirements."},{"question":"Can I still set up a safe harbor plan late in the year?","answer":"For a brand-new plan, usually not by December. A new plan generally needs about three months in its first plan year, so October 1 is a typical cutoff. An existing plan can often still add the 3% nonelective until about December 1, or the 4% nonelective after that. That is why the fall is the planning window."},{"question":"What is the difference between a safe harbor match and a nonelective contribution?","answer":"A safe harbor match is based on what each employee chooses to defer, so only participating employees receive it. A nonelective contribution goes to every eligible employee whether or not they defer. Our team can compare both using your actual payroll and participation."},{"question":"How do seasonal crews and union employees affect a 401(k) plan?","answer":"Seasonal and part-time employees may become eligible to defer after meeting certain hour requirements over consecutive years, so tracking hours is helpful. Employees covered by a collective bargaining agreement that provides retirement benefits can generally be excluded from the plan and testing. Union contributions are a separate obligation to coordinate."},{"question":"Can a 401(k) contribution count on prevailing wage jobs?","answer":"Certain bona fide fringe benefit contributions may count toward the fringe portion of the required wage rate on public works jobs, provided they are handled properly on certified payroll. Our payroll compliance team supports contractors with certified payroll and can review how a plan fits."},{"question":"Which SECURE 2.0 changes should contractors review?","answer":"Topics worth reviewing include automatic enrollment for many new plans, startup credits for smaller employers, Roth catch-up requirements for certain higher-paid employees, enhanced catch-up at certain ages, and flexibility for owner-only businesses. Effective dates and limits change, so confirm each against current IRS guidance."},{"question":"Who can help a Port Chester contractor plan a safe harbor 401(k)?","answer":"Our Port Chester CPA firm works with construction businesses across New York, New Jersey, and Connecticut on retirement plan analysis, payroll compliance, and year-end tax planning. A short fall meeting can help you compare options before your plan's cutoffs arrive."}]
 ---
 
 *By Stephen P. Pryor, CPA, a Port Chester accounting firm providing accounting, tax and advisory services to businesses and individuals throughout New York, New Jersey, and Connecticut.*
@@ -58,8 +58,6 @@ The notice and adoption rules are worth a close look early. The general picture 
 - **Brand-new plans:** A new plan generally needs a minimum amount of time in its first plan year to qualify, so earlier setup gives you more room.
 - **Funding and deduction:** Employer contributions are generally deductible for the year if deposited by the tax return due date, including extensions. Employee deferrals still come out of paychecks during the year.
 
-Because deferrals come from actual payrolls, the plan year is a real constraint, and starting your review in the fall keeps your options open.
-
 Providers and payroll systems have their own cutoffs, and plan documents sometimes need to be amended before you act. Please check your plan document, your provider's deadlines, and current IRS guidance before relying on any date.
 
 ## Seasonal crews, union hours, and prevailing wage jobs
@@ -74,7 +72,7 @@ Construction payroll has features that general plan-provider material may not ad
 
 **Multiple entities.** Many contractor owners run a construction company, a separate equipment or real estate entity, and sometimes a management company. Related businesses can be treated as one employer for plan purposes, which affects who must be covered. This is worth mapping out before you choose a plan design.
 
-Every contractor's mix of crews, union agreements, public jobs, and entities is different. [Contact our team](/contact) to talk through your situation, and we will help you sort out what applies to you.
+Every contractor's mix of crews, union agreements, public jobs, and entities is different, so it helps to map yours out before choosing a plan design.
 
 ## SECURE 2.0 changes to check before you adopt
 
@@ -86,7 +84,7 @@ SECURE 2.0 added several rules that touch plan design. Effective dates and limit
 - **Enhanced catch-up for a specific age band.** A higher catch-up limit applies at certain ages, which can change how much you plan to contribute.
 - **Owner-only businesses.** A newer rule gives sole proprietors with no employees (other than a spouse) added flexibility on first-year deferrals. It does not apply once you have employees.
 
-The safe harbor contribution can generally work alongside these provisions, but they affect your plan document, payroll setup, and timeline. Starting in the fall gives everyone room to do it well.
+The safe harbor contribution can generally work alongside these provisions, but they affect your plan document, payroll setup, and timeline.
 
 ## A fall checklist for contractors
 
@@ -100,20 +98,6 @@ A simple order of operations our team can walk through with construction clients
 
 This fits with the rest of your tax picture. The employer contribution is a business deduction that can affect estimated payments, and it interacts with your entity choice. For more on how the pieces connect for contractors, see our [construction page](/specialties/construction).
 
-## Common Questions
-
-**What is the safe harbor 401(k) deadline?**
-
-For a calendar-year plan, match plans need a notice 30 to 90 days before the year begins. A 3% nonelective safe harbor can generally be adopted until about 30 days before year-end (around December 1). After that, a 4% nonelective can still qualify, up to the end of the following plan year.
-
-**Do I need to send a notice for a nonelective safe harbor plan?**
-
-No. The SECURE Act removed the annual notice requirement for plans that use only the nonelective safe harbor contribution. Employees must still have a chance to make or change their elections, and plans with a safe harbor match still need the notice. Check your plan document in case it adds its own requirements.
-
-**Can I still set up a safe harbor plan in December?**
-
-For a brand-new plan, usually not. A new plan generally needs three months in its first plan year, so October 1 is a typical cutoff. An existing plan can still add the 3% nonelective until about December 1, or the 4% nonelective after that, which is why the fall is the planning window.
-
 ## Talk before the window closes
 
 If you run a construction business in Port Chester or anywhere in the New York, New Jersey, and Connecticut area, a short fall meeting can help you decide whether a safe harbor plan fits your business. Bring a recent payroll summary and your current plan document if you have one. Reach out through our [contact page](/contact) and our team will walk through the testing projection and the match versus nonelective comparison with you before your plan's cutoffs arrive.
@@ -122,13 +106,13 @@ If you run a construction business in Port Chester or anywhere in the New York, 
 ## Frequently Asked Questions
 
 **Q: What is the safe harbor 401(k) deadline?**
-A: It depends on the contribution type. A safe harbor match generally needs an employee notice before the plan year begins. A nonelective safe harbor can often be adopted later in the plan year, with the window closing shortly before year-end. Because dates vary by plan and provider, confirm yours with your plan documents and current IRS guidance.
+A: It depends on the contribution type. For a calendar-year plan, a safe harbor match needs an employee notice 30 to 90 days before the year begins. A 3% nonelective can generally be adopted until about 30 days before year-end (around December 1), and a 4% nonelective can qualify after that. Confirm dates with your plan documents and current IRS guidance.
 
 **Q: Do I need to send a notice for a nonelective safe harbor plan?**
 A: Generally no. The SECURE Act removed the annual notice requirement for plans that use only the nonelective safe harbor contribution. Employees must still be able to make or change their elections, and plans with a safe harbor match generally still need the notice. Check your plan document for any added requirements.
 
 **Q: Can I still set up a safe harbor plan late in the year?**
-A: For a brand-new plan, the options narrow as year-end approaches, because a new plan generally needs a minimum amount of time in its first plan year. An existing plan may have limited late-adoption choices. Reviewing your plan in the fall keeps more of them open.
+A: For a brand-new plan, usually not by December. A new plan generally needs about three months in its first plan year, so October 1 is a typical cutoff. An existing plan can often still add the 3% nonelective until about December 1, or the 4% nonelective after that. That is why the fall is the planning window.
 
 **Q: What is the difference between a safe harbor match and a nonelective contribution?**
 A: A safe harbor match is based on what each employee chooses to defer, so only participating employees receive it. A nonelective contribution goes to every eligible employee whether or not they defer. Our team can compare both using your actual payroll and participation.
