@@ -87,24 +87,6 @@ Retirement plans come with their own timing and notice requirements, so earlier 
 
 Bonuses and employee perks, such as personal use of a company vehicle, can also affect payroll reporting. Talking them through ahead of year-end helps keep your payroll records clean.
 
-## Common Questions
-
-**What is a labor market tax strategy for a small business?**
-
-It is a plan that connects hiring, wages, and worker classification to your tax return and cash flow. In practice, that means comparing overtime against new hires, claiming credits like the Work Opportunity Tax Credit at the time of hire, and budgeting payroll with all employer costs included. The goal is fewer surprises in April and fewer cash gaps on Fridays.
-
-**How much is the Work Opportunity Tax Credit worth?**
-
-For most eligible hires, it is up to $2,400 per person, which is 40 percent of the first $6,000 in wages after 400 hours worked. Employees who work 120 to 399 hours generate 25 percent, or $1,500. Certain veterans can reach $9,600. You must file Form 8850 within 28 days of the start date, and the credit's authorization has to be confirmed for the year of hire.
-
-**Should a contractor hire or pay overtime?**
-
-Compare the loaded cost per hour of each option, then check your backlog. In our example, an overtime hour costs about $56.52 and a new hire's straight-time hour costs about $34.45 before insurance and benefits. The new hire only wins if you can keep that person busy, so the answer depends on how many weeks of signed work you have.
-
-**Can I pay my crew as 1099 contractors to save money?**
-
-Only if they truly run independent businesses. New York presumes construction workers are employees unless you meet a strict test, and misclassification can bring back payroll taxes, penalties, and workers' comp liability. If someone works only for you, on your schedule, with your tools, plan to put that person on payroll.
-
 ## Talk to a Port Chester CPA about your payroll plan
 
 If you run a construction company, real estate business, restaurant, bar, or pub in Port Chester or anywhere in the tri-state area, we would be glad to sit down and talk through your hiring plans, possible credits, and how payroll fits your cash forecast. Our fixed monthly fee bundles bookkeeping, payroll compliance, and tax, so these questions get answered during the year, with a team that listens first. [Contact Stephen P. Pryor, CPA](/contact) to schedule a conversation.
