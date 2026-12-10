@@ -34,11 +34,11 @@ Each of these is a financial event that could have a burnout cause. Nothing on a
 
 Every industry has its own version of the burnout tax.
 
-In [construction](/industries/construction), the owner who's also running crews, chasing draws, and doing estimates at night tends to let job costing slide. Without accurate cost tracking per project, it's harder to know which jobs are profitable in time to adjust pricing on the next one. When you're tired, paperwork is the first thing to slide, yet it's what helps you see the difference between a busy year and a profitable one.
+In [construction](/specialties/construction), the owner who's also running crews, chasing draws, and doing estimates at night tends to let job costing slide. Without accurate cost tracking per project, it's harder to know which jobs are profitable in time to adjust pricing on the next one. When you're tired, paperwork is the first thing to slide, yet it's what helps you see the difference between a busy year and a profitable one.
 
-In [real estate](/industries/real-estate), burnout usually shows up as deferred decisions: the cost segregation study that never gets scheduled, the 1031 exchange timeline that gets tight because planning started late, the depreciation schedule that hasn't been reviewed since the property was purchased. These items can wait quietly until a deadline gets close, so it helps to have a team keeping them on the calendar. Tax rules on these topics change, so it's worth reviewing your situation with a tax professional.
+In [real estate](/specialties/real-estate), burnout usually shows up as deferred decisions: the cost segregation study that never gets scheduled, the 1031 exchange timeline that gets tight because planning started late, the depreciation schedule that hasn't been reviewed since the property was purchased. These items can wait quietly until a deadline gets close, so it helps to have a team keeping them on the calendar. Tax rules on these topics change, so it's worth reviewing your situation with a tax professional.
 
-In [bars and restaurants](/industries/restaurants), the pattern is the most physical. Owners work the floor, cover for no-show staff, handle cash at close, and still try to review sales tax and tip reporting compliance the next morning. Margins in this business are thin to begin with. When you're stretched thin, it's harder to spot where money may be leaking until the quarter's numbers arrive.
+In [bars and restaurants](/specialties/restaurants), the pattern is the most physical. Owners work the floor, cover for no-show staff, handle cash at close, and still try to review sales tax and tip reporting compliance the next morning. Margins in this business are thin to begin with. When you're stretched thin, it's harder to spot where money may be leaking until the quarter's numbers arrive.
 
 ## The financial warning signs come before the personal ones
 
