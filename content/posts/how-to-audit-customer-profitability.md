@@ -79,7 +79,7 @@ You can often spot patterns before you run a single report. Look for these:
 
 If several of these sound familiar for one customer, it may be worth a closer review before your next quote, lease, or booking.
 
-Organized books make this easier. Our [bookkeeping service](/what-we-do/outsourced-accounting/bookkeeping) includes monthly reconciliation as part of one fixed monthly fee, and our secure online platform lets you check your financial data between meetings.
+Organized books make this easier. Our [Outsourced Accounting service](/what-we-do/outsourced-accounting) includes bookkeeping with monthly reconciliation as part of one fixed monthly fee, and our secure online platform lets you check your financial data between meetings.
 
 ## What to do with what you learn
 
