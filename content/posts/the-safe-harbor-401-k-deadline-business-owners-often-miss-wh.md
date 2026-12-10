@@ -58,8 +58,6 @@ The notice and adoption rules are worth a close look early. The general picture 
 - **Brand-new plans:** A new plan generally needs a minimum amount of time in its first plan year to qualify, so earlier setup gives you more room.
 - **Funding and deduction:** Employer contributions are generally deductible for the year if deposited by the tax return due date, including extensions. Employee deferrals still come out of paychecks during the year.
 
-Because deferrals come from actual payrolls, the plan year is a real constraint, and starting your review in the fall keeps your options open.
-
 Providers and payroll systems have their own cutoffs, and plan documents sometimes need to be amended before you act. Please check your plan document, your provider's deadlines, and current IRS guidance before relying on any date.
 
 ## Seasonal crews, union hours, and prevailing wage jobs
@@ -74,7 +72,7 @@ Construction payroll has features that general plan-provider material may not ad
 
 **Multiple entities.** Many contractor owners run a construction company, a separate equipment or real estate entity, and sometimes a management company. Related businesses can be treated as one employer for plan purposes, which affects who must be covered. This is worth mapping out before you choose a plan design.
 
-Every contractor's mix of crews, union agreements, public jobs, and entities is different. [Contact our team](/contact) to talk through your situation, and we will help you sort out what applies to you.
+Every contractor's mix of crews, union agreements, public jobs, and entities is different, so it helps to map yours out before choosing a plan design.
 
 ## SECURE 2.0 changes to check before you adopt
 
@@ -86,7 +84,7 @@ SECURE 2.0 added several rules that touch plan design. Effective dates and limit
 - **Enhanced catch-up for a specific age band.** A higher catch-up limit applies at certain ages, which can change how much you plan to contribute.
 - **Owner-only businesses.** A newer rule gives sole proprietors with no employees (other than a spouse) added flexibility on first-year deferrals. It does not apply once you have employees.
 
-The safe harbor contribution can generally work alongside these provisions, but they affect your plan document, payroll setup, and timeline. Starting in the fall gives everyone room to do it well.
+The safe harbor contribution can generally work alongside these provisions, but they affect your plan document, payroll setup, and timeline.
 
 ## A fall checklist for contractors
 
@@ -99,20 +97,6 @@ A simple order of operations our team can walk through with construction clients
 5. **Before your return due date:** Deposit the employer contribution and confirm the deduction on the business return.
 
 This fits with the rest of your tax picture. The employer contribution is a business deduction that can affect estimated payments, and it interacts with your entity choice. For more on how the pieces connect for contractors, see our [construction page](/specialties/construction).
-
-## Common Questions
-
-**What is the safe harbor 401(k) deadline?**
-
-For a calendar-year plan, match plans need a notice 30 to 90 days before the year begins. A 3% nonelective safe harbor can generally be adopted until about 30 days before year-end (around December 1). After that, a 4% nonelective can still qualify, up to the end of the following plan year.
-
-**Do I need to send a notice for a nonelective safe harbor plan?**
-
-No. The SECURE Act removed the annual notice requirement for plans that use only the nonelective safe harbor contribution. Employees must still have a chance to make or change their elections, and plans with a safe harbor match still need the notice. Check your plan document in case it adds its own requirements.
-
-**Can I still set up a safe harbor plan in December?**
-
-For a brand-new plan, usually not. A new plan generally needs three months in its first plan year, so October 1 is a typical cutoff. An existing plan can still add the 3% nonelective until about December 1, or the 4% nonelective after that, which is why the fall is the planning window.
 
 ## Talk before the window closes
 
