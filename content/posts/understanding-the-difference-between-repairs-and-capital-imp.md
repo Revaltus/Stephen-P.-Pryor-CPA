@@ -1,7 +1,7 @@
 ---
 title: "Repair or Capital Improvement?"
 slug: understanding-the-difference-between-repairs-and-capital-imp
-date: 2026-12-28
+date: 2027-01-01
 content_type: article
 author: "Stephen P. Pryor, CPA"
 excerpt: "A small patch and a full replacement can be treated very differently on a tax return. Here is a practical framework for telling repairs from capital improvements, plus the safe harbors that can simplify the decision."
