@@ -16,6 +16,7 @@ secondary_keywords: ["owner compensation and distributions", "business partner a
 canonical_url: https://pryorcpa.com/resources/the-meeting-business-owners-must-have-to-kick-off-the-new-ye
 schema_markup: "FAQPage"
 answer_block: "A January business owner meeting is a 90-minute session held in the first two weeks of the year where owners and partners review last year's results, set measurable targets, settle owner pay and distributions, and agree on purchases and deadlines. Bring a profit and loss statement, balance sheet, cash flow summary, receivable and payable aging, and payroll summaries. End with a one-page action list that gives each task an owner and a date."
+faq_block: [{"question":"How long should a January business owner meeting take?","answer":"Plan on 90 minutes to two hours. That is enough time to review last year's results, set targets, talk through owner pay, discuss major purchases, and write an action list. If you have several partners or multiple entities, consider two shorter sessions, one on performance and one on pay and structure."},{"question":"Why hold the meeting in the first two weeks of January?","answer":"December's books are usually reconciled by then, and several tax dates, such as the fourth-quarter estimated payment and W-2 and 1099-NEC deadlines, arrive soon after. Meeting early leaves room to adjust plans. Dates can shift, so confirm current deadlines on irs.gov or with your CPA."},{"question":"Do all partners need to attend?","answer":"Ideally, yes. Owner pay, distributions, and large purchases affect every partner's tax return and cash. When someone is missing, decisions often get reopened later. If a partner truly cannot attend, share the agenda and the numbers ahead of time and send them the written action list afterward."},{"question":"What should I bring to the meeting?","answer":"Bring a profit and loss statement compared with last year, a balance sheet, a cash flow summary, receivable and payable aging, payroll summaries, a list of planned purchases, and owner pay history. Your bookkeeper can usually prepare these a few days ahead if your books are current."},{"question":"How are owners paid, and why does it come up in this meeting?","answer":"It depends on how the business is taxed. S-corporation owners who work in the business are generally expected to receive reasonable compensation through payroll, partners may receive guaranteed payments or draws, and sole proprietors take draws. Discuss your situation with your CPA before making changes."},{"question":"What should the written action list include?","answer":"Each item should have an owner, a deadline, and a clear way to know it is done. Typical items include confirming estimated tax payments, reviewing owner pay options, following up on overdue receivables, and deciding on planned purchases. Schedule a short follow-up meeting before everyone leaves the room."},{"question":"Can my CPA help me prepare for the meeting?","answer":"Yes. Our team can help gather reports, review the tax effect of owner pay and purchases, and join the meeting to answer questions in real time. Our bookkeeping, payroll, and tax work is bundled for one fixed monthly fee, and your data stays organized in a secure online platform."}]
 ---
 January is crowded. Payroll is due, tax forms are on their way, customers need answers, and it is easy to start the new year without stepping back to look at how the last one went. Then things pick up, and the big money decisions, like what you pay yourself and what to buy, get made on the fly between everything else.
 
@@ -122,3 +123,27 @@ Put that follow-up on the calendar before anyone leaves the room. It is the mome
 ## Book your January meeting before the calendar fills up
 
 If you would like help bringing the numbers, the tax perspective, and a little accountability, our team is glad to join you. Our bookkeeping, payroll, and tax work is bundled for one fixed monthly fee, so your data is already organized in your secure online platform when you sit down. [Schedule your January planning meeting](/contact) and leave with a plan you can follow.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: How long should a January business owner meeting take?**
+A: Plan on 90 minutes to two hours. That is enough time to review last year's results, set targets, talk through owner pay, discuss major purchases, and write an action list. If you have several partners or multiple entities, consider two shorter sessions, one on performance and one on pay and structure.
+
+**Q: Why hold the meeting in the first two weeks of January?**
+A: December's books are usually reconciled by then, and several tax dates, such as the fourth-quarter estimated payment and W-2 and 1099-NEC deadlines, arrive soon after. Meeting early leaves room to adjust plans. Dates can shift, so confirm current deadlines on irs.gov or with your CPA.
+
+**Q: Do all partners need to attend?**
+A: Ideally, yes. Owner pay, distributions, and large purchases affect every partner's tax return and cash. When someone is missing, decisions often get reopened later. If a partner truly cannot attend, share the agenda and the numbers ahead of time and send them the written action list afterward.
+
+**Q: What should I bring to the meeting?**
+A: Bring a profit and loss statement compared with last year, a balance sheet, a cash flow summary, receivable and payable aging, payroll summaries, a list of planned purchases, and owner pay history. Your bookkeeper can usually prepare these a few days ahead if your books are current.
+
+**Q: How are owners paid, and why does it come up in this meeting?**
+A: It depends on how the business is taxed. S-corporation owners who work in the business are generally expected to receive reasonable compensation through payroll, partners may receive guaranteed payments or draws, and sole proprietors take draws. Discuss your situation with your CPA before making changes.
+
+**Q: What should the written action list include?**
+A: Each item should have an owner, a deadline, and a clear way to know it is done. Typical items include confirming estimated tax payments, reviewing owner pay options, following up on overdue receivables, and deciding on planned purchases. Schedule a short follow-up meeting before everyone leaves the room.
+
+**Q: Can my CPA help me prepare for the meeting?**
+A: Yes. Our team can help gather reports, review the tax effect of owner pay and purchases, and join the meeting to answer questions in real time. Our bookkeeping, payroll, and tax work is bundled for one fixed monthly fee, and your data stays organized in a secure online platform.
