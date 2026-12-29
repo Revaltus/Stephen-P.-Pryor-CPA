@@ -40,7 +40,7 @@ Your CPA can join to bring the tax perspective. Our team can help talk through w
 
 The meeting is only as good as the paperwork behind it. Ask your bookkeeper to have these ready a few days ahead.
 
-| Item to bring | Why it matters in construction |
+| Item to bring | Why it matters |
 |---|---|
 | Profit and loss statement, compared to last year | Shows whether growth turned into profit |
 | Balance sheet | A snapshot of what the business owns and owes |
@@ -56,7 +56,7 @@ If your books are not fully caught up, that is a perfectly good first agenda ite
 
 Spend about 20 minutes on a simple question: what worked last year, and what did not?
 
-Look at revenue, expenses, and profit, and compare them with what you expected. Which products, services, or customers contributed most? Where did costs grow faster than sales? Some answers may surprise you, and that is useful information, not a judgment on anyone's work.
+Look at revenue, expenses, and profit, and compare them with what you expected. Which products, services, or customers contributed most? Where did costs grow faster than sales? Every answer, expected or not, is useful information for planning the year ahead.
 
 For each major area, write down three things: what you expected, what actually happened, and the biggest reason for the difference. Those notes become the starting point for this year's plan.
 
@@ -77,7 +77,7 @@ The [SBA's planning guidance](https://www.sba.gov/business-guide/plan-your-busin
 
 ## Settle owner pay and distributions before the year starts
 
-This is a topic many owners put off, and it helps to settle it early. Plan about 20 minutes.
+Owner pay touches both your personal finances and the business, so it is worth talking through early. Plan about 20 minutes.
 
 ![Calculator and financial reports on a desk during an owner pay review](/content-assets/calculator-and-financial-documents-desk.jpg)
 
@@ -87,7 +87,7 @@ How owners are paid depends on how the business is taxed, so confirm the details
 - **Partnership or multi-member LLC:** owners may receive guaranteed payments and draws. Each partner is generally taxed on their share of profit whether or not cash leaves the company.
 - **Sole proprietor or single-member LLC:** owner draws are not wages. Net profit is generally subject to income tax and self-employment tax.
 
-Hypothetically, an ownership group might decide how much to pay through payroll, schedule distributions on a regular cadence, and leave a portion in the business as working capital. Tying distributions to your cash target helps avoid a surprise later in the year.
+Hypothetically, an ownership group might decide how much to pay through payroll, schedule distributions on a regular cadence, and leave a portion in the business as working capital. Connecting distributions to your cash target can make the year easier to plan.
 
 Two other things belong in this conversation. First, basis: distributions beyond an owner's basis can have tax consequences, so it helps to confirm the figure before a large draw. Second, entity structure. If the business has changed since it was formed, it may be time to revisit it. Our [entity type analysis](/what-we-do/advisory/entity-type-analysis) service compares the options using your actual numbers.
 
