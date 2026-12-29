@@ -1,11 +1,11 @@
 ---
 title: "The business meeting to hold in the first two weeks of the year"
 slug: the-meeting-business-owners-must-have-to-kick-off-the-new-ye
-date: 2026-12-28
+date: 2027-01-01
 content_type: blog
 author: "Stephen P. Pryor, CPA"
 excerpt: "One 90-minute meeting in the first two weeks of January can review last year's results, set this year's targets, settle owner pay, and produce a written action list. Here is an agenda you can use."
-image: contractor-owners-planning-meeting-blueprints.jpg
+image: stephen-p-pryor-january-business-meeting.png
 image_alt: "Business owners reviewing documents together at a conference table"
 tags: ["Business planning", "Tax planning", "Owner pay", "January"]
 meta_title: "January Business Owner Meeting: First Two Weeks Agenda"
@@ -80,8 +80,6 @@ The [SBA's planning guidance](https://www.sba.gov/business-guide/plan-your-busin
 ## Settle owner pay and distributions before the year starts
 
 Owner pay touches both your personal finances and the business, so it is worth talking through early. Plan about 20 minutes.
-
-![Calculator and financial reports on a desk during an owner pay review](/content-assets/calculator-and-financial-documents-desk.jpg)
 
 How owners are paid depends on how the business is taxed, so confirm the details with your CPA before acting:
 
